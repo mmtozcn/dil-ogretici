@@ -1,0 +1,7 @@
+build/
+build-mac/
+dist/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+.DS_Store
