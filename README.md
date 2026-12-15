@@ -1,17 +1,77 @@
-# Dil Öğretici (ilk sürüm)
+# Dil Öğretici
 
-Ana ekranda bir İngilizce kelime/kalıp çıkar, altında iki Türkçe seçenek olur. Doğruyu seçince yeşil, yanlışta kırmızı gösterir ve filmlerde duyulabilecek bir örnek cümle verir. Puan, seri ve en iyi seri telefonda saklanır.
+Günlük konuşmada, filmlerde, oyunlarda ve internette sık geçen İngilizce kelime ve kalıpları, gün içinde küçük quiz'lerle öğreten bir uygulama ailesi. Mantık her yerde aynı: ekrana bir İngilizce kelime gelir, altında iki Türkçe seçenek olur, doğruyu seçersin. Cevaptan sonra gerçek kullanımdan bir örnek cümle ve Türkçesi gösterilir.
 
-## Açmak
-1. `DilOgretici.xcodeproj` dosyasına çift tıkla (Xcode 16 veya üstü gerekir).
-2. Sol üstte DilOgretici hedefini seç, Signing & Capabilities'te kendi Apple hesabını (Team) seç.
-3. Bir iPhone simülatörü ya da kabloyla bağlı iPhone'unu seçip ▶︎ (Cmd+R).
+| Uygulama | Nerede | Ne yapar |
+|---|---|---|
+| **iPhone** | `DilOgretici/` | Quiz, istatistikler, günlük hedef, akşam hatırlatıcısı, kendi kelime listeni yükleme |
+| **Widget'lar** | `DilOgreticiWidget/` | Kilit ekranında her açılışta yeni kelime; ana ekranda uygulamayı açmadan quiz |
+| **Mac** | `DilOgreticiMac/` | Menü çubuğunda dönen kelime, tıklayınca quiz paneli, ara ara sağ üstte beliren quiz |
+| **TV** (Google TV / Android TV) | `DilOgreticiTV/` | Film izlerken belirli aralıklarla filmi duraklatıp tam ekran 5 soruluk tur |
 
-## Dosyalar
-- `WordList.swift`: 80 konuşma dili kelime/kalıp (gonna, figure out, freak out, my bad…). Yeni kelime eklemek için buraya satır ekle.
-- `QuizViewModel.swift`: oyun mantığı (rastgele kelime, 1 doğru + 1 yanlış seçenek, puan).
-- `QuizView.swift`: ekran tasarımı.
+Hepsi aynı kelime listesini kullanır: 494 kelime/kalıp, her biri örnek cümle ve cümlenin Türkçesiyle (`Shared/`).
 
-## Sonraki adımlar
-- Kilit ekranı widget'ı (WidgetKit, App Group ile aynı kelime listesini paylaşır).
-- Yanlış bilinen kelimelerin daha sık sorulması.
+## Ekran görüntüleri
+
+| Mac menü paneli | Mac açılır quiz | TV quiz | TV tur sonu |
+|---|---|---|---|
+| ![](screenshots/panel-light.png) | ![](screenshots/popup-answered-light.png) | ![](screenshots/tv-quiz-fullscreen.png) | ![](screenshots/tv-quiz-summary.png) |
+
+## iPhone uygulaması ve widget'lar
+
+**Özellikler**
+- Quiz: bir doğru bir yanlış seçenek. Bazen ters yönde sorar (Türkçe gösterir, İngilizcesini sorar).
+- Akıllı tekrar: çok yanlış yaptığın kelimeler daha sık, iyi bildiklerin daha seyrek gelir (`Shared/WordPicker.swift`).
+- 🔊 İngilizce telaffuz, puan, seri, günlük hedef halkası ve kelime bazında istatistikler.
+- Akşam hatırlatıcısı (varsayılan 20:00); günlük hedef tutunca o günün bildirimi silinir.
+- **Liste** sekmesi: listeyi kopyala, bir yapay zekâya düzenlet, geri yapıştır. Biçim her satırda `ingilizce | türkçe | örnek cümle | cümlenin türkçesi`.
+- Kilit ekranı widget'ı: iOS widget'ı her ekran açılışında yenilemeye izin vermediği için her dakika yeni kelime gösteren bir zaman çizelgesi kullanır. Dokununca hemen sonraki kelimeye geçer.
+- Quiz widget'ı (küçük/orta): uygulamayı açmadan widget içinde cevaplanır.
+
+**Çalıştırma**
+1. `DilOgretici.xcodeproj` dosyasını Xcode 16 veya üstüyle aç (iOS 17+).
+2. `DilOgretici` hedefinde Signing & Capabilities'ten kendi Apple hesabını (Team) seç. Widget hedefi için de aynısını yap; ikisi App Group ile veri paylaşır (`Entitlements/`).
+3. Simülatör ya da kabloyla bağlı iPhone seçip ▶︎ (Cmd+R).
+
+## Mac uygulaması
+
+Dock'ta görünmez, menü çubuğunda yaşar.
+- Menü çubuğunda belirli aralıklarla değişen bir kelime (istersen Türkçesiyle).
+- Simgeye tıklayınca panel: kelimenin ayrıntısı, quiz, istatistikler, liste ve ayarlar.
+- Ara ara sağ üstte beliren küçük quiz penceresi. Odağı çalmaz; tam ekran video, oyun ya da sunum açıkken ve klavye/fare kullanılmıyorken çıkmaz.
+- Ayarlar: menü çubuğu görünümü, kelime değişim sıklığı, quiz sıklığı, rahatsız etme, günlük hedef, Mac açılınca başlat.
+
+**Çalıştırma:** Xcode'da `DilOgreticiMac` hedefini seçip ▶︎ (macOS 14+). Hazır DMG ve kurulum notları için `dist/KURULUM.txt` (dist klasörü repoya dahil değildir).
+
+## TV uygulaması (Google TV / Android TV)
+
+Film izlerken belirli aralıklarla (varsayılan 20 dk, 5–60 dk arası seçilebilir) oynayan filmi duraklatır ve tam ekran 5 soruluk bir tur açar. Netflix, YouTube ve Prime Video ile denendi.
+- Kumandayla seçilir; cevaptan sonra doğrusu, örnek cümle ve Türkçesi görünür. Sıradaki soruya ve filme dönmek için düğmeye basmak gerekir, kendiliğinden geçmez.
+- Tur sonunda kaç doğru yaptığını gösteren özet; "Filme dön" ile film kaldığı yerden devam eder. Geri tuşu turu her an bitirir.
+- Sesli okuma yalnızca "🔊 Dinle"ye basınca olur.
+- TV'deki **Dil Öğretici** uygulamasından: aç/kapat, sıklık, sesli okuma, film duraklatma, skor.
+- TV yeniden başlayınca kendiliğinden devam eder.
+
+Android Studio gerekmez; düz Java ve Android SDK araçlarıyla derlenir. Derleme, kurulum ve TCL TV'lerde gereken arka plan izinleri için: [`DilOgreticiTV/README.md`](DilOgreticiTV/README.md).
+
+## Kelime listesi
+
+- `Shared/WordList.swift`: ilk 80 konuşma kalıbı (gonna, figure out, my bad…).
+- `Shared/WordListMore.swift`, `Shared/WordListEveryday.swift`: ek kalıplar; oyun, internet/teknoloji ve günlük hayat.
+- `Shared/ExampleTranslations.swift`: örnek cümlelerin doğal Türkçe çevirileri.
+- TV uygulaması listeyi `DilOgreticiTV/assets/words.txt` dosyasından okur. Liste değişince güncellemek için:
+  ```bash
+  python3 DilOgreticiTV/tools/export_words.py
+  ```
+
+## Klasör yapısı
+
+```
+DilOgretici/            iPhone uygulaması (SwiftUI)
+DilOgreticiWidget/      Kilit ekranı ve ana ekran widget'ları (WidgetKit)
+DilOgreticiMac/         Mac menü çubuğu uygulaması (SwiftUI)
+Shared/                 Ortak kod: kelime listesi, seçici, istatistik, tema
+Entitlements/           App Group yetkileri
+DilOgreticiTV/          Google TV / Android TV uygulaması (Java)
+screenshots/            Ekran görüntüleri
+```

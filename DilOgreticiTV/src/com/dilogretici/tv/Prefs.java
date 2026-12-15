@@ -1,0 +1,39 @@
+package com.dilogretici.tv;
+
+import android.content.Context;
+import android.content.SharedPreferences;
+
+final class Prefs {
+    static final int[] INTERVALS = {5, 10, 15, 20, 30, 45, 60};
+
+    private static SharedPreferences p(Context c) {
+        return c.getSharedPreferences("dilogretici", Context.MODE_PRIVATE);
+    }
+
+    static boolean enabled(Context c) { return p(c).getBoolean("enabled", true); }
+    static void setEnabled(Context c, boolean v) { p(c).edit().putBoolean("enabled", v).apply(); }
+
+    static int intervalMinutes(Context c) { return p(c).getInt("interval", 20); }
+    static void setIntervalMinutes(Context c, int v) { p(c).edit().putInt("interval", v).apply(); }
+
+    static long nextAt(Context c) { return p(c).getLong("nextAt", 0); }
+    static void setNextAt(Context c, long v) { p(c).edit().putLong("nextAt", v).apply(); }
+
+    static boolean speech(Context c) { return p(c).getBoolean("speech", true); }
+    static void setSpeech(Context c, boolean v) { p(c).edit().putBoolean("speech", v).apply(); }
+
+    static boolean pause(Context c) { return p(c).getBoolean("pause", true); }
+    static void setPause(Context c, boolean v) { p(c).edit().putBoolean("pause", v).apply(); }
+
+    static int correct(Context c) { return p(c).getInt("correct", 0); }
+    static int wrong(Context c) { return p(c).getInt("wrong", 0); }
+    static int streak(Context c) { return p(c).getInt("streak", 0); }
+
+    static void record(Context c, boolean ok) {
+        SharedPreferences s = p(c);
+        s.edit()
+            .putInt(ok ? "correct" : "wrong", s.getInt(ok ? "correct" : "wrong", 0) + 1)
+            .putInt("streak", ok ? s.getInt("streak", 0) + 1 : 0)
+            .apply();
+    }
+}
