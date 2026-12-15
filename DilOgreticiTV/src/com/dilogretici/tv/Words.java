@@ -13,7 +13,9 @@ import java.util.Random;
 final class Words {
     static final class Word {
         final String english, turkish, example, exampleTR;
-        Word(String e, String t, String x, String xt) { english = e; turkish = t; example = x; exampleTR = xt; }
+        /** kelime, kalip ya da cumle (export_words.py yazar). */
+        final String kind;
+        Word(String e, String t, String x, String xt, String k) { english = e; turkish = t; example = x; exampleTR = xt; kind = k; }
     }
 
     static final class Question {
@@ -23,8 +25,17 @@ final class Words {
         Question(Word w, String wrong, Random r) {
             word = w;
             correctIndex = r.nextInt(2);
-            options[correctIndex] = w.turkish;
-            options[1 - correctIndex] = wrong;
+            // İki seçenek aynı biçimde görünsün (sondaki nokta yok, büyük/küçük harf aynı), yoksa cevap belli olur.
+            String a = trimDot(w.turkish), b = trimDot(wrong);
+            if (startsUpper(a) != startsUpper(b)) { a = capFirst(a); b = capFirst(b); }
+            options[correctIndex] = a;
+            options[1 - correctIndex] = b;
+        }
+
+        private static String trimDot(String s) { return s.endsWith(".") && !s.endsWith("..") ? s.substring(0, s.length() - 1) : s; }
+        private static boolean startsUpper(String s) { return !s.isEmpty() && Character.isUpperCase(s.charAt(0)); }
+        private static String capFirst(String s) {
+            return s.isEmpty() ? s : s.substring(0, 1).toUpperCase(new java.util.Locale("tr", "TR")) + s.substring(1);
         }
     }
 
@@ -40,7 +51,8 @@ final class Words {
             while ((line = r.readLine()) != null) {
                 String[] p = line.split("\\|", -1);
                 if (p.length >= 2 && !p[0].isEmpty()) {
-                    list.add(new Word(p[0].trim(), p[1].trim(), p.length > 2 ? p[2].trim() : "", p.length > 3 ? p[3].trim() : ""));
+                    list.add(new Word(p[0].trim(), p[1].trim(), p.length > 2 ? p[2].trim() : "", p.length > 3 ? p[3].trim() : "",
+                        p.length > 4 && !p[4].trim().isEmpty() ? p[4].trim() : "kalip"));
                 }
             }
         } catch (Exception ignored) { }
@@ -48,12 +60,24 @@ final class Words {
         return list;
     }
 
-    static Question next(Context c) {
+    /** Seçili türdeki öğeler (Prefs.mode); "karisik" ya da o türden hiç yoksa tüm liste. */
+    static List<Word> pool(Context c, String kind) {
         List<Word> list = all(c);
+        if (kind == null || kind.equals(Prefs.MODE_MIXED)) return list;
+        List<Word> out = new ArrayList<>();
+        for (Word w : list) if (w.kind.equals(kind)) out.add(w);
+        return out.size() >= 2 ? out : list;
+    }
+
+    static Question next(Context c) {
+        List<Word> list = pool(c, Prefs.mode(c));
         Word w = list.get(random.nextInt(list.size()));
+        // Yanlış seçenek aynı türden olsun (cümleye cümle), yoksa cevap belli olur.
+        List<Word> same = pool(c, w.kind);
         Word other;
-        do { other = list.get(random.nextInt(list.size())); }
-        while (other.turkish.equalsIgnoreCase(w.turkish));
+        int tries = 0;
+        do { other = same.get(random.nextInt(same.size())); }
+        while (other.turkish.equalsIgnoreCase(w.turkish) && ++tries < 50);
         return new Question(w, other.turkish, random);
     }
 }

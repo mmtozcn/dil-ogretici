@@ -9,7 +9,9 @@ Günlük konuşmada, filmlerde, oyunlarda ve internette sık geçen İngilizce k
 | **Mac** | `DilOgreticiMac/` | Menü çubuğunda dönen kelime, tıklayınca quiz paneli, ara ara sağ üstte beliren quiz |
 | **TV** (Google TV / Android TV) | `DilOgreticiTV/` | Film izlerken belirli aralıklarla filmi duraklatıp tam ekran 5 soruluk tur |
 
-Hepsi aynı kelime listesini kullanır: 494 kelime/kalıp, her biri örnek cümle ve cümlenin Türkçesiyle (`Shared/`).
+Hepsi aynı listeyi kullanır: 681 öğe (226 kelime, 263 kalıp, 192 cümle), her biri örnek cümle ve cümlenin Türkçesiyle (`Shared/`).
+
+**Soru türü:** Karışık, Kelime, Kalıp ya da Cümle seçilebilir; sorular (ve kilit ekranı/menü çubuğu kelimesi) seçilen türden gelir. iPhone'da quiz ekranının üstünden (widget'lar da aynı ayarı kullanır), Mac'te panelden ya da Ayarlar'dan, TV'de ayar ekranındaki "Soru türü" düğmesinden değiştirilir.
 
 ## Ekran görüntüleri
 
@@ -58,7 +60,9 @@ Android Studio gerekmez; düz Java ve Android SDK araçlarıyla derlenir. Derlem
 
 - `Shared/WordList.swift`: ilk 80 konuşma kalıbı (gonna, figure out, my bad…).
 - `Shared/WordListMore.swift`, `Shared/WordListEveryday.swift`: ek kalıplar; oyun, internet/teknoloji ve günlük hayat.
+- `Shared/WordListSentences.swift`: günlük konuşmada kullanılan tam cümleler ve tek kelimeler.
 - `Shared/ExampleTranslations.swift`: örnek cümlelerin doğal Türkçe çevirileri.
+- `Shared/WordKind.swift`: tür (kelime / kalıp / cümle) İngilizcesinden tahmin edilir: tek kelime → kelime, `. ? !` ile biten ya da özneyle başlayan → cümle, gerisi kalıp. Tahminin tutmadığı öğeler aynı dosyadaki düzeltme listesindedir. Kendi yapıştırdığın listeye de aynı kural uygulanır.
 - TV uygulaması listeyi `DilOgreticiTV/assets/words.txt` dosyasından okur. Liste değişince güncellemek için:
   ```bash
   python3 DilOgreticiTV/tools/export_words.py

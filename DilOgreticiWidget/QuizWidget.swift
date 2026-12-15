@@ -95,7 +95,8 @@ struct QuizWidgetView: View {
                     Text(state.question.prompt)
                         .font(.system(size: 26, weight: .heavy, design: .rounded))
                         .heroTextStyle()
-                        .lineLimit(1)
+                        .lineLimit(2)
+                        .multilineTextAlignment(.center)
                         .minimumScaleFactor(0.5)
                 }
                 .padding(.horizontal, 14)
@@ -171,7 +172,7 @@ struct QuizWidgetView: View {
                     .foregroundStyle(look.text)
                     .multilineTextAlignment(.leading)
                     .lineLimit(2)
-                    .minimumScaleFactor(0.6)
+                    .minimumScaleFactor(0.5)
                 Spacer(minLength: 0)
             }
             .padding(.horizontal, 7)

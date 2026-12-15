@@ -1,5 +1,6 @@
 import SwiftUI
 import UIKit
+import WidgetKit
 
 /// Oyunun mantığı: hata yapılan kelimelere ağırlık vererek kelime seç, bazen ters yönde sor,
 /// bir doğru bir yanlış seçenek hazırla, cevabı kontrol et ve istatistiğe yaz.
@@ -23,8 +24,20 @@ final class QuizViewModel: ObservableObject {
     @Published private(set) var todayCount = DailyProgress.today
     @Published private(set) var dailyGoal = DailyProgress.goal
 
+    /// Soru türü (Karışık / Kelime / Kalıp / Cümle). Widget'lar da aynı ayarı kullanır.
+    @Published private(set) var mode = QuizMode.current
+
     init() {
         question = QuizQuestion.next()
+    }
+
+    func setMode(_ newMode: QuizMode) {
+        guard newMode != mode else { return }
+        mode = newMode
+        QuizMode.current = newMode
+        UISelectionFeedbackGenerator().selectionChanged()
+        next()
+        WidgetCenter.shared.reloadAllTimelines()
     }
 
     func refreshDaily() {

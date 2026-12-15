@@ -5,6 +5,18 @@ import android.content.SharedPreferences;
 
 final class Prefs {
     static final int[] INTERVALS = {5, 10, 15, 20, 30, 45, 60};
+    static final String MODE_MIXED = "karisik";
+    /** Soru türleri, sırayla: karışık, kelime, kalıp, cümle. */
+    static final String[] MODES = {MODE_MIXED, "kelime", "kalip", "cumle"};
+
+    static String modeTitle(String m) {
+        switch (m) {
+            case "kelime": return "Kelime";
+            case "kalip": return "Kalıp";
+            case "cumle": return "Cümle";
+            default: return "Karışık";
+        }
+    }
 
     private static SharedPreferences p(Context c) {
         return c.getSharedPreferences("dilogretici", Context.MODE_PRIVATE);
@@ -15,6 +27,9 @@ final class Prefs {
 
     static int intervalMinutes(Context c) { return p(c).getInt("interval", 20); }
     static void setIntervalMinutes(Context c, int v) { p(c).edit().putInt("interval", v).apply(); }
+
+    static String mode(Context c) { return p(c).getString("mode", MODE_MIXED); }
+    static void setMode(Context c, String v) { p(c).edit().putString("mode", v).apply(); }
 
     static long nextAt(Context c) { return p(c).getLong("nextAt", 0); }
     static void setNextAt(Context c, long v) { p(c).edit().putLong("nextAt", v).apply(); }

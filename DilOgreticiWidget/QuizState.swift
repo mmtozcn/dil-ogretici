@@ -29,7 +29,17 @@ struct QuizState: Codable, Equatable {
 
     static func load() -> QuizState {
         if let data = UserDefaults.standard.data(forKey: key),
-           let state = try? JSONDecoder().decode(QuizState.self, from: data) {
+           var state = try? JSONDecoder().decode(QuizState.self, from: data) {
+            // Soru türü uygulamadan değiştirildiyse cevaplanmamış eski soruyu yenile.
+            let mode = QuizMode.current
+            if !state.isAnswered, !mode.includes(state.question.word) {
+                state.question = QuizQuestion.next()
+                state.save()
+            }
+            if let pending = state.pending, !mode.includes(pending.word) {
+                state.pending = QuizQuestion.next()
+                state.save()
+            }
             return state
         }
         let fresh = QuizState(question: QuizQuestion.next())

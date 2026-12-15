@@ -1,494 +1,681 @@
-gonna|-ecek / -acak (going to)|I'm gonna grab some coffee.|Bir kahve alacağım.
-wanna|istemek (want to)|Wanna come with us?|Bizimle gelmek ister misin?
-gotta|-meli / zorunda olmak|I gotta go, see you later.|Gitmem lazım, sonra görüşürüz.
-figure out|çözmek, anlamak|We'll figure it out.|Bir yolunu buluruz.
-hang out|takılmak, vakit geçirmek|Let's hang out this weekend.|Bu hafta sonu takılalım.
-freak out|panik yapmak, çıldırmak|Don't freak out, it's fine.|Panik yapma, sorun yok.
-screw up|berbat etmek|I really screwed up this time.|Bu sefer gerçekten berbat ettim.
-mess up|batırmak, karıştırmak|Sorry, I messed up your order.|Kusura bakma, siparişini karıştırdım.
-come on|hadi / yapma ya|Come on, we're gonna be late!|Hadi, geç kalacağız!
-no way|olamaz / hayatta olmaz|No way! You met her?|Yok artık! Onunla tanıştın mı?
-I'm in|ben varım|Pizza tonight? I'm in.|Bu akşam pizza mı? Ben varım.
-my bad|benim hatam|Oh, my bad. I didn't see you.|Ay, benim hatam. Seni görmedim.
-hold on|bekle, bir saniye|Hold on, I'll be right back.|Bekle, hemen geliyorum.
-get it|anlamak|Do you get it now?|Şimdi anladın mı?
-hang on|dayan / bekle|Hang on, I'm coming!|Dayan, geliyorum!
-calm down|sakin ol|Calm down, just breathe.|Sakin ol, derin nefes al.
-knock it off|kes şunu|Knock it off, you two!|Kesin şunu ikiniz de!
-cut it out|kes artık|Cut it out, that's not funny.|Kes artık, hiç komik değil.
-chill|rahat ol, takılmak|Just chill, man.|Rahat ol be dostum.
-awkward|garip, utandırıcı|Well, this is awkward.|Eee, bu biraz garip oldu.
-weird|tuhaf|That guy is so weird.|O adam çok tuhaf.
-creepy|ürkütücü|This house is creepy.|Bu ev insanı ürpertiyor.
-gross|iğrenç|Ew, that's gross!|Iyy, iğrenç!
-awesome|harika|That was awesome!|Muhteşemdi!
-dude|dostum, kanka|Dude, what are you doing?|Kanka, ne yapıyorsun?
-buddy|ahbap|Thanks, buddy.|Sağ ol ahbap.
-guy|adam, herif|Who's that guy?|Şu adam kim?
-kid|çocuk / şaka yapmak|Are you kidding me?|Şaka mı yapıyorsun?
-deal|anlaştık|Fine. Deal.|Peki. Anlaştık.
-whatever|her neyse|Whatever, I don't care.|Neyse, umurumda değil.
-anyway|neyse|Anyway, where was I?|Neyse, nerede kalmıştım?
-seriously|cidden|Seriously? Again?|Cidden mi? Yine mi?
-totally|kesinlikle, tamamen|You're totally right.|Kesinlikle haklısın.
-pretty|oldukça|It's pretty good, actually.|Aslında gayet iyi.
-actually|aslında|Actually, I changed my mind.|Aslında fikrimi değiştirdim.
-basically|kısacası, temelde|Basically, we're broke.|Kısacası, meteliğe kurşun atıyoruz.
-pal|arkadaş (bazen tehditkâr)|Back off, pal.|Geri çekil, ahbap.
-get out of here|yok artık / defol|Get out of here! Really?|Hadi oradan! Gerçekten mi?
-what's up|naber|Hey, what's up?|Selam, naber?
-bail|ekmek, sözünden caymak|He bailed on us again.|Bizi yine ekti.
-broke|meteliksiz|I can't, I'm broke.|Gelemem, hiç param yok.
-busted|yakalandın|You're so busted!|Fena yakalandın!
-cops|polisler|Somebody call the cops!|Biri polisi arasın!
-a big deal|büyük mesele|It's not a big deal.|Büyütülecek bir şey değil.
-give up|vazgeçmek|Don't give up now.|Şimdi pes etme.
-show up|gelmek, ortaya çıkmak|He didn't show up.|Gelmedi.
-make up|barışmak / uydurmak|You made that up!|Bunu sen uydurdun!
-pick up|almak (birini) / açmak (telefon)|I'll pick you up at eight.|Seni sekizde alırım.
-run into|rastlamak|I ran into your mom yesterday.|Dün annene rastladım.
-look forward to|sabırsızlanmak|I'm looking forward to it.|İple çekiyorum.
-get over|atlatmak|You need to get over her.|Onu artık unutman lazım.
-blow it|fırsatı kaçırmak|Don't blow it this time.|Bu sefer fırsatı kaçırma.
-hit on|asılmak, flört etmek|Is he hitting on you?|Sana mı asılıyor?
-set up|tuzak kurmak / ayarlamak|It was a set up!|Bu bir tuzaktı!
-take off|çıkmak, ayrılmak|I'm gonna take off now.|Ben artık kaçıyorum.
-work out|işe yaramak / spor yapmak|It'll all work out.|Her şey yoluna girecek.
-you know|biliyor musun / işte|It's, you know, complicated.|Durum, işte, biraz karışık.
-I mean|yani|I mean, it's not bad.|Yani, fena değil.
-for real|gerçekten mi / cidden|For real? That's crazy.|Cidden mi? Bu çılgınca.
-I swear|yemin ederim|I swear I didn't do it.|Yemin ederim ben yapmadım.
-never mind|boş ver|Never mind, forget it.|Boş ver, unut gitsin.
-it's up to you|sana kalmış|Pizza or burger? It's up to you.|Pizza mı burger mi? Sana kalmış.
-you bet|tabii ki|You bet I'm coming!|Tabii ki geliyorum!
-I owe you|sana borçluyum|Thanks, I owe you one.|Sağ ol, sana bir borcum var.
-Shut up!|Kes sesini! / Yok artık!|Shut up! You got the job?|Yok artık! İşi aldın mı?
-sketchy|şüpheli, güvenilmez|This place looks sketchy.|Burası pek güven vermiyor.
-crap|saçmalık / kahretsin|Oh crap, I forgot my keys.|Hay aksi, anahtarlarımı unuttum.
-damn|kahretsin|Damn, that was close.|Of be, kıl payı kurtulduk.
-scared|korkmuş|Are you scared?|Korkuyor musun?
-sneak|gizlice girmek/çıkmak|Let's sneak out after dinner.|Yemekten sonra gizlice kaçalım.
-grab|kapmak, almak|Let's grab a bite.|Bir şeyler atıştıralım.
-a bite|bir şeyler yemek|Wanna grab a bite?|Bir şeyler yiyelim mi?
-stuff|şeyler, eşya|Get your stuff, we're leaving.|Eşyalarını al, gidiyoruz.
-thing is|mesele şu ki|Thing is, I like her.|Mesele şu ki ondan hoşlanıyorum.
-hassle|zahmet, uğraş|It's too much hassle.|Çok fazla uğraş.
-nuts|deli, kafayı yemiş|Are you nuts?|Kafayı mı yedin?
-cool|güzel, tamam|Cool, see you tomorrow.|Tamamdır, yarın görüşürüz.
-sucks|berbat, çok kötü|That really sucks.|Bu gerçekten berbat.
-make it|yetişmek, başarmak|We made it!|Başardık!
-trust me|güven bana|Trust me, it'll work.|Güven bana, işe yarayacak.
-I'm on it|hemen hallediyorum|Don't worry, I'm on it.|Merak etme, hemen hallediyorum.
-you're kidding|şaka yapıyorsun|You're kidding! She said yes?|Şaka yapıyorsun! Evet mi dedi?
-are you serious?|ciddi misin?|Are you serious? That's amazing.|Ciddi misin? Bu harika.
-no kidding|yok artık / ne diyorsun|No kidding? You quit your job?|Yok artık? İşinden mi ayrıldın?
-screw it|boş ver, siktir et|Screw it, let's just order pizza.|Boş ver, pizza söyleyelim.
-what the hell|ne oluyor ya / boş ver|What the hell is going on here?|Burada neler oluyor ya?
-give me a break|yapma ya, insaf|Give me a break, I just got here.|Yapma ya, daha yeni geldim.
-cut me some slack|biraz anlayış göster|Cut me some slack, it's my first day.|Biraz anlayış göster, daha ilk günüm.
-hang in there|dayan, pes etme|Hang in there, it'll get better.|Dayan, daha iyi olacak.
-keep it down|sesini alçalt|Keep it down, the baby's sleeping.|Sesini alçalt, bebek uyuyor.
-spill it|anlat hadi, dök içini|Okay, spill it. What happened?|Tamam, anlat hadi. Ne oldu?
-oh my god|aman tanrım|Oh my God, look at that!|Aman tanrım, şuna bak!
-big time|fena halde, çok|I messed up big time.|Fena halde batırdım.
-for sure|kesinlikle|I'll be there for sure.|Kesin orada olacağım.
-sure thing|tabii, ne demek|Sure thing, I'll call you later.|Tabii, seni sonra ararım.
-no problem|sorun değil|No problem, happy to help.|Sorun değil, ne demek.
-you got it|tamamdır, anlaştık|You got it, boss.|Tamamdır patron.
-got it|anladım|Got it, thanks.|Anladım, sağ ol.
-fair enough|haklısın, mantıklı|Fair enough, let's do it your way.|Haklısın, senin dediğin gibi yapalım.
-good call|iyi fikir, isabetli karar|Taking an umbrella was a good call.|Şemsiye almak iyi fikirdi.
-my pleasure|rica ederim, ne demek|Thanks! My pleasure.|Teşekkürler! Ne demek, rica ederim.
-no worries|dert etme|No worries, it happens.|Dert etme, olur öyle.
-all set|her şey hazır|We're all set, let's go.|Her şey hazır, gidelim.
-I'm good|gerek yok, iyiyim|More coffee? No, I'm good.|Biraz daha kahve? Yok, sağ ol.
-beats me|hiç bilmiyorum|Where's Tom? Beats me.|Tom nerede? Hiç bilmiyorum.
-who cares|kimin umurunda|Who cares what they think?|Ne düşündükleri kimin umurunda?
-so what|ne olmuş yani|So what if I'm late?|Geç kaldıysam ne olmuş yani?
-big deal|ne var bunda|You won a game. Big deal.|Bir maç kazandın. Ne var bunda?
-no big deal|önemli değil|Don't worry, it's no big deal.|Merak etme, önemli değil.
-good for you|aferin sana, sevindim|You got the job? Good for you!|İşi aldın mı? Çok sevindim!
-tell me about it|bana mı anlatıyorsun|This traffic is terrible. Tell me about it.|Bu trafik berbat. Bana mı anlatıyorsun.
-you wish|hayal et sen|You think I'll pay? You wish.|Ben mi ödeyeceğim? Hayal et sen.
-whatever you say|sen nasıl istersen|Fine, whatever you say.|Peki, sen nasıl istersen.
-I'm all ears|dinliyorum, anlat|Go ahead, I'm all ears.|Hadi anlat, dinliyorum.
-my treat|benden, ben ısmarlıyorum|Put your wallet away, my treat.|Cüzdanını kaldır, benden.
-it's on me|bu benden|Dinner's on me tonight.|Bu akşam yemek benden.
-I'm sorry?|efendim? pardon?|I'm sorry? I didn't catch that.|Efendim? Anlayamadım.
-come again?|ne dedin?|Come again? You did what?|Ne dedin? Ne yaptın?
-sounds good|olur, iyi fikir|Pizza at eight? Sounds good.|Sekizde pizza mı? Olur.
-deal with it|kabullen, idare et|It's not fair, but deal with it.|Adil değil ama kabullen.
-I get it|anlıyorum|I get it, you're busy.|Anlıyorum, meşgulsün.
-way to go|helal olsun|Way to go, champ!|Helal olsun şampiyon!
-nice try|iyi denemeydi (yemezler)|Nice try, but I'm not falling for it.|İyi denemeydi ama yemezler.
-get real|gerçekçi ol|Get real, we can't afford that.|Gerçekçi ol, buna paramız yetmez.
-I doubt it|sanmıyorum|Will he come? I doubt it.|Gelir mi? Sanmıyorum.
-that's it|bu kadar, tamam işte|That's it, I'm leaving.|Tamam, bu kadar, gidiyorum.
-here we go|başlıyoruz / yine başladık|Here we go again.|Yine başladık.
-there you go|işte oldu / buyrun|There you go, all fixed.|İşte, her şey düzeldi.
-you never know|belli olmaz|Buy a ticket, you never know.|Bir bilet al, belli olmaz.
-shoot|hay aksi / sor bakalım|Shoot, I forgot my keys.|Hay aksi, anahtarlarımı unuttum.
-yikes|eyvah, of|Yikes, that looks painful.|Eyvah, çok acıtmış gibi.
-oops|hay aksi|Oops, I spilled it.|Hay aksi, döktüm.
-ouch|ah, acıdı|Ouch! That hurt.|Ah! Acıdı.
-phew|oh be, oh|Phew, that was close.|Oh be, kıl payı kurtulduk.
-duh|tabii ki, belli değil mi|Is water wet? Duh.|Su ıslak mı? Yok artık, tabii ki.
-sort of|bir nevi, biraz|I sort of like him.|Ondan bir nevi hoşlanıyorum.
-kind of|biraz, bir bakıma|I'm kind of tired.|Biraz yorgunum.
-like|yani, şey (dolgu)|It was, like, really weird.|Şey, gerçekten çok tuhaftı.
-well|şey, peki|Well, I don't know.|Şey, bilmiyorum.
-so|eee, yani|So, what are we doing tonight?|Eee, bu akşam ne yapıyoruz?
-okay so|tamam bak|Okay so, here's the plan.|Tamam bak, plan şu.
-right?|değil mi?|It's crazy, right?|Çılgınca, değil mi?
-or something|falan|Let's grab a drink or something.|Bir şeyler içelim falan.
-and stuff|falan filan|We talked about work and stuff.|İş falan filan konuştuk.
-I guess|sanırım|I guess you're right.|Sanırım haklısın.
-I suppose|herhalde|I suppose we could try.|Herhalde deneyebiliriz.
-to be honest|açıkçası|To be honest, I don't like it.|Açıkçası hiç beğenmedim.
-no offense|alınma ama|No offense, but that's a bad idea.|Alınma ama bu kötü bir fikir.
-just saying|öylesine söylüyorum|It's a bit expensive. Just saying.|Biraz pahalı. Öylesine söylüyorum.
-by the way|bu arada|By the way, your mom called.|Bu arada annen aradı.
-speaking of|demişken|Speaking of food, I'm starving.|Yemek demişken, açlıktan ölüyorum.
-as a matter of fact|aslına bakarsan|As a matter of fact, I was there.|Aslına bakarsan ben oradaydım.
-the thing is|mesele şu ki|The thing is, I'm broke.|Mesele şu ki hiç param yok.
-at the end of the day|sonuçta|At the end of the day, it's your call.|Sonuçta karar senin.
-after all|ne de olsa|He's your brother, after all.|Ne de olsa o senin kardeşin.
-in a way|bir bakıma|In a way, she's right.|Bir bakıma haklı.
-more or less|aşağı yukarı|It's more or less finished.|Aşağı yukarı bitti.
-let me think|dur bir düşüneyim|Hmm, let me think.|Hmm, dur bir düşüneyim.
-how should I put it|nasıl desem|He's, how should I put it, different.|O, nasıl desem, biraz farklı.
-piece of cake|çocuk oyuncağı|The test was a piece of cake.|Sınav çocuk oyuncağıydı.
-out of the blue|birdenbire, durup dururken|She called me out of the blue.|Durup dururken beni aradı.
-break the ice|buzları eritmek|He told a joke to break the ice.|Buzları eritmek için bir şaka yaptı.
-hit the road|yola koyulmak|It's late, let's hit the road.|Geç oldu, yola koyulalım.
-hit the sack|yatmak, uyumak|I'm beat, I'm gonna hit the sack.|Bittim, yatmaya gidiyorum.
-call it a day|bugünlük bu kadar demek|We're done, let's call it a day.|İşimiz bitti, bugünlük bu kadar.
-on the same page|aynı fikirde olmak|Let's make sure we're on the same page.|Aynı şeyi düşündüğümüzden emin olalım.
-under the weather|keyifsiz, hasta|I'm a bit under the weather today.|Bugün biraz keyifsizim.
-once in a blue moon|kırk yılda bir|We go out once in a blue moon.|Kırk yılda bir dışarı çıkıyoruz.
-cost an arm and a leg|servete mal olmak|That car cost an arm and a leg.|O araba servete mal oldu.
-a piece of work|tam bir baş belası|Your boss is a real piece of work.|Patronun tam bir baş belası.
-bite the bullet|dişini sıkmak|Just bite the bullet and tell her.|Dişini sık ve ona söyle.
-get cold feet|son anda korkmak|He got cold feet before the wedding.|Düğünden önce son anda korktu.
-let the cat out of the bag|ağzından kaçırmak|Who let the cat out of the bag?|Kim ağzından kaçırdı?
-the last straw|bardağı taşıran son damla|That was the last straw.|Bu bardağı taşıran son damlaydı.
-spill the beans|ağzındaki baklayı çıkarmak|Come on, spill the beans!|Hadi, anlat artık!
-no hard feelings|kırgınlık yok|We're cool, no hard feelings.|Aramız iyi, kırgınlık yok.
-my lips are sealed|ağzım sıkıdır|Don't worry, my lips are sealed.|Merak etme, ağzım sıkıdır.
-break a leg|bol şans (sahne)|Break a leg tonight!|Bu akşam bol şans!
-in hot water|başı dertte|He's in hot water with his boss.|Patronuyla arası bozuk, başı dertte.
-pull someone's leg|biriyle dalga geçmek|Relax, I'm just pulling your leg.|Rahat ol, seninle dalga geçiyorum.
-keep an eye on|göz kulak olmak|Can you keep an eye on my bag?|Çantama göz kulak olur musun?
-a long shot|zayıf ihtimal|It's a long shot, but let's try.|Zayıf ihtimal ama deneyelim.
-by the book|kurallara göre|We do everything by the book.|Her şeyi kurallara göre yapıyoruz.
-on thin ice|ince buz üstünde, riskte|You're on thin ice, buddy.|Dikkat et dostum, ince buz üstündesin.
-the elephant in the room|herkesin bildiği ama konuşmadığı konu|Let's talk about the elephant in the room.|Herkesin bildiği ama konuşmadığı konuyu konuşalım.
-up in the air|belirsiz, havada|Our plans are still up in the air.|Planlarımız hâlâ belirsiz.
-get the hang of|alışmak, kapmak|You'll get the hang of it.|Zamanla alışırsın.
-in the middle of nowhere|ıssız bir yerde|We broke down in the middle of nowhere.|Issız bir yerde arabamız bozuldu.
-out of my mind|aklımı kaçırmak|I'm going out of my mind with worry.|Endişeden aklımı kaçıracağım.
-sleep on it|bir gece düşünmek|Don't decide now, sleep on it.|Şimdi karar verme, bir gece düşün.
-it's not rocket science|o kadar da zor değil|Come on, it's not rocket science.|Hadi ama, o kadar da zor değil.
-a no-brainer|düşünmeye gerek yok|Free pizza? That's a no-brainer.|Bedava pizza mı? Düşünmeye gerek yok.
-what goes around comes around|ne ekersen onu biçersin|Be nice. What goes around comes around.|İyi ol. Ne ekersen onu biçersin.
-better late than never|geç olsun güç olmasın|You came! Better late than never.|Geldin! Geç olsun, güç olmasın.
-long story short|uzun lafın kısası|Long story short, we got married.|Uzun lafın kısası, evlendik.
-back to square one|başa döndük|The plan failed, back to square one.|Plan tutmadı, başa döndük.
-the ball is in your court|top sende|I've done my part. The ball's in your court.|Ben üstüme düşeni yaptım. Top sende.
-figure it out|çözmek, halletmek|Don't worry, we'll figure it out.|Merak etme, bir yolunu buluruz.
-find out|öğrenmek, ortaya çıkarmak|I need to find out who did this.|Bunu kimin yaptığını öğrenmem lazım.
-hang up|telefonu kapatmak|Don't hang up on me!|Sakın telefonu yüzüme kapatma!
-pass out|bayılmak, sızmak|He passed out after the party.|Partiden sonra sızdı kaldı.
-throw up|kusmak|I think I'm gonna throw up.|Sanırım kusacağım.
-break up|ayrılmak|They broke up last month.|Geçen ay ayrıldılar.
-make out|öpüşmek|They were making out in the car.|Arabada öpüşüyorlardı.
-ask out|çıkma teklif etmek|He finally asked her out.|Sonunda ona çıkma teklif etti.
-show off|hava atmak|Stop showing off.|Hava atmayı bırak.
-back off|geri çekil, bulaşma|Back off, this is none of your business.|Bulaşma, bu seni ilgilendirmez.
-turn down|reddetmek / sesi kısmak|She turned down the offer.|Teklifi reddetti.
-look up|araştırmak / bakmak|I'll look it up online.|İnternetten bakarım.
-look out|dikkat et|Look out! A car!|Dikkat et! Araba!
-watch out|dikkat et|Watch out for that guy.|O adama dikkat et.
-check out|göz atmak / incelemek|Check out this video.|Şu videoya bir bak.
-hang around|takılmak, oyalanmak|We just hung around all day.|Bütün gün öylece takıldık.
-chill out|sakinleşmek|Chill out, it's not a big deal.|Sakin ol, büyütecek bir şey yok.
-cheer up|neşelen|Cheer up, it's Friday!|Neşelen, bugün cuma!
-hurry up|acele et|Hurry up, we're late!|Acele et, geç kaldık!
-shut up|kes sesini / yok artık|Shut up, that's not true!|Yok artık, olamaz!
-sit down|otur|Sit down and relax.|Otur ve rahatla.
-stick around|biraz daha kal|Stick around, the fun's just starting.|Biraz daha kal, eğlence yeni başlıyor.
-run out of|tükenmek, bitmek|We ran out of milk.|Sütümüz bitti.
-put up with|katlanmak|I can't put up with this anymore.|Buna artık katlanamıyorum.
-come up with|(fikir) bulmak|She came up with a great idea.|Harika bir fikir buldu.
-catch up|arayı kapatmak, hasret gidermek|Let's catch up over coffee.|Bir kahve içip hasret giderelim.
-get along|iyi geçinmek|Do you get along with your sister?|Kız kardeşinle iyi geçinir misin?
-fall for|aşık olmak / kanmak|I can't believe you fell for that.|Buna kandığına inanamıyorum.
-go through|yaşamak, atlatmak|She's going through a hard time.|Zor bir dönemden geçiyor.
-let down|hayal kırıklığına uğratmak|Don't let me down.|Beni hayal kırıklığına uğratma.
-figure on|hesaba katmak|I didn't figure on rain.|Yağmuru hesaba katmamıştım.
-drop by|uğramak|I'll drop by after work.|İşten sonra uğrarım.
-swing by|uğramak (kısa)|Can you swing by the store?|Markete bir uğrayabilir misin?
-end up|sonunda bir yere varmak|We ended up staying all night.|Sonunda bütün gece kaldık.
-turn out|ortaya çıkmak, sonuçlanmak|It turned out he was lying.|Meğer yalan söylüyormuş.
-mess with|bulaşmak, kafa bulmak|Don't mess with me.|Benimle uğraşma.
-kick out|kapı dışarı etmek|They kicked him out of the bar.|Onu bardan kapı dışarı ettiler.
-knock out|bayıltmak / çok yormak|That movie knocked me out.|O film beni bayılttı resmen.
-wrap up|toparlamak, bitirmek|Let's wrap this up.|Hadi şunu toparlayalım.
-cover for|birinin yerine idare etmek|Can you cover for me tomorrow?|Yarın beni idare edebilir misin?
-count on|güvenmek|You can count on me.|Bana güvenebilirsin.
-take it easy|rahat ol, sakin ol|Take it easy, man.|Rahat ol dostum.
-hold up|bekle bir dakika|Hold up, what did you say?|Dur bir dakika, ne dedin?
-move on|geride bırakmak|It's time to move on.|Artık geride bırakma zamanı.
-get away with|yanına kâr kalmak|You won't get away with this.|Bunu yanına bırakmam.
-look after|bakmak, ilgilenmek|Can you look after my dog?|Köpeğime bakabilir misin?
-pull over|kenara çekmek|Pull over, I need to get out.|Kenara çek, inmem lazım.
-zone out|dalıp gitmek|Sorry, I zoned out for a second.|Pardon, bir an dalmışım.
-sell out|satılmak, tükenmek|The tickets sold out in minutes.|Biletler birkaç dakikada tükendi.
-let's get out of here|hadi gidelim buradan|This party sucks. Let's get out of here.|Bu parti berbat. Hadi gidelim buradan.
-what's going on?|neler oluyor?|Hey, what's going on?|Selam, neler oluyor?
-how's it going?|nasıl gidiyor?|Hey man, how's it going?|Selam dostum, nasıl gidiyor?
-what's the matter?|sorun ne?|What's the matter? You look sad.|Sorun ne? Üzgün görünüyorsun.
-what are you up to?|ne yapıyorsun, ne işler?|What are you up to this weekend?|Bu hafta sonu ne yapıyorsun?
-long time no see|görüşmeyeli uzun zaman oldu|Long time no see! How are you?|Görüşmeyeli çok oldu! Nasılsın?
-see you around|görüşürüz|See you around, buddy.|Görüşürüz kanka.
-take care|kendine iyi bak|Bye, take care!|Görüşürüz, kendine iyi bak!
-catch you later|sonra görüşürüz|Gotta run, catch you later.|Koşmam lazım, sonra görüşürüz.
-I gotta go|gitmem lazım|Sorry, I gotta go.|Kusura bakma, gitmem lazım.
-I'm off|ben kaçtım|I'm off, see you tomorrow.|Ben kaçtım, yarın görüşürüz.
-I'm done|bitirdim / bıktım|I'm done with this job.|Bu işten bıktım.
-I'm starving|açlıktan ölüyorum|Let's eat, I'm starving.|Yemek yiyelim, açlıktan ölüyorum.
-I'm beat|çok yorgunum|I'm beat, I'm going to bed.|Çok yorgunum, yatmaya gidiyorum.
-I'm broke|meteliğe kurşun atıyorum|I can't go, I'm broke.|Gelemem, meteliğe kurşun atıyorum.
-I'm stuffed|patlayacağım, çok doydum|No dessert for me, I'm stuffed.|Bana tatlı yok, patlayacağım.
-I'm in trouble|başım belada|If Mom finds out, I'm in trouble.|Annem öğrenirse başım belada.
-I can't help it|elimde değil|I can't help it, I love chocolate.|Elimde değil, çikolataya bayılıyorum.
-I can't stand it|dayanamıyorum|I can't stand this noise.|Bu gürültüye dayanamıyorum.
-I don't buy it|yemem, inanmıyorum|He says he's sick. I don't buy it.|Hasta olduğunu söylüyor. Yemezler.
-I have no idea|hiçbir fikrim yok|I have no idea where he is.|Nerede olduğu hakkında hiçbir fikrim yok.
-I didn't mean it|öyle demek istemedim|I'm sorry, I didn't mean it.|Özür dilerim, öyle demek istemedim.
-I'll be right back|hemen dönerim|Wait here, I'll be right back.|Burada bekle, hemen dönerim.
-I'm just looking|sadece bakıyorum|Can I help you? I'm just looking.|Yardımcı olabilir miyim? Sadece bakıyorum.
-it's not a big deal|büyütecek bir şey değil|Relax, it's not a big deal.|Rahat ol, büyütecek bir şey değil.
-it's not your fault|senin suçun değil|Don't cry, it's not your fault.|Ağlama, senin suçun değil.
-it's about time|tam zamanı, nihayet|You're here! It's about time.|Geldin! Nihayet.
-it's a deal|anlaştık|Okay, it's a deal.|Tamam, anlaştık.
-it doesn't matter|fark etmez|It doesn't matter, forget it.|Fark etmez, unut gitsin.
-it's no use|faydası yok|It's no use, the door's locked.|Faydası yok, kapı kilitli.
-it's been a while|epey zaman oldu|Wow, it's been a while.|Vay, epey zaman olmuş.
-that makes sense|mantıklı|Oh, that makes sense now.|Haa, şimdi mantıklı geldi.
-that's the spirit|işte bu!|You'll try again? That's the spirit!|Tekrar mı deneyeceksin? İşte bu!
-that's not the point|mesele o değil|That's not the point.|Mesele o değil.
-that was close|kıl payı kurtulduk|Phew, that was close.|Oh be, kıl payı kurtulduk.
-that's what I'm saying|ben de onu diyorum|Exactly, that's what I'm saying.|Aynen, ben de onu diyorum.
-you look great|harika görünüyorsun|Wow, you look great!|Vay, harika görünüyorsun!
-you made my day|günümü güzelleştirdin|Thanks, you made my day.|Sağ ol, günümü güzelleştirdin.
-you don't say|yok canım (alaycı)|It's cold in winter? You don't say.|Kışın hava soğuk mu? Yok canım.
-you're right|haklısın|You're right, I'm sorry.|Haklısın, özür dilerim.
-you've got a point|haklılık payın var|Okay, you've got a point.|Tamam, haklılık payın var.
-you scared me|ödümü kopardın|Don't do that, you scared me!|Bir daha yapma, ödümü kopardın!
-you're welcome|rica ederim|Thanks! You're welcome.|Teşekkürler! Rica ederim.
-mind your own business|kendi işine bak|Mind your own business.|Sen kendi işine bak.
-none of your business|seni ilgilendirmez|Where was I? None of your business.|Nerede miydim? Seni ilgilendirmez.
-don't get me wrong|yanlış anlama|Don't get me wrong, I like her.|Yanlış anlama, ondan hoşlanıyorum.
-don't mention it|lafı bile olmaz|Thanks a lot! Don't mention it.|Çok sağ ol! Lafı bile olmaz.
-don't bother|zahmet etme|Don't bother, I'll do it myself.|Zahmet etme, kendim yaparım.
-don't push it|zorlama|You got a day off. Don't push it.|Bir gün izin aldın. Zorlama.
-don't worry about it|hiç dert etme|Don't worry about it, I'll pay.|Hiç dert etme, ben öderim.
-don't even think about it|aklından bile geçirme|Don't even think about it.|Aklından bile geçirme.
-let me know|haber ver|Let me know if you need anything.|Bir şeye ihtiyacın olursa haber ver.
-let's do this|hadi yapalım şunu|Alright, let's do this!|Pekâlâ, hadi yapalım şunu!
-let it go|boş ver, takma|Just let it go, man.|Boş ver dostum, takma.
-leave me alone|beni rahat bırak|Leave me alone!|Beni rahat bırak!
-get lost|kaybol, defol|Get lost, kid.|Kaybol ufaklık.
-get a life|kendine bir hayat bul|Stop texting me. Get a life.|Bana mesaj atmayı kes. Kendine bir hayat bul.
-get over it|aş artık, unut|It was years ago, get over it.|Yıllar önceydi, artık aş bunu.
-give it a shot|bir dene|Just give it a shot.|Bir dene bence.
-make yourself at home|evinde gibi ol|Come in, make yourself at home.|Gel içeri, evinde gibi ol.
-help yourself|buyur, kendin al|There's pizza in the kitchen, help yourself.|Mutfakta pizza var, kendin al.
-keep in touch|görüşelim, bağlantıyı koparmayalım|Keep in touch, okay?|Görüşelim ama, tamam mı?
-keep it up|böyle devam et|Great work, keep it up!|Harika iş, böyle devam!
-take your time|acele etme|Take your time, no rush.|Acele etme, hiç acelesi yok.
-no rush|acelesi yok|Finish it tomorrow, no rush.|Yarın bitirirsin, acelesi yok.
-in a sec|bir saniyeye|I'll be there in a sec.|Bir saniyeye oradayım.
-so far so good|şimdilik iyi|How's the new job? So far so good.|Yeni iş nasıl? Şimdilik iyi.
-same here|ben de|I'm tired. Same here.|Yorgunum. Ben de.
-me neither|ben de değil|I don't like it. Me neither.|Ben beğenmedim. Ben de beğenmedim.
-me too|ben de|I'm hungry. Me too.|Acıktım. Ben de.
-you too|sana da|Have a nice day! You too.|İyi günler! Sana da.
-good luck|bol şans|Good luck with the interview!|Mülakatında bol şans!
-bless you|çok yaşa|Achoo! Bless you.|Hapşu! Çok yaşa.
-cheers|şerefe / sağ ol|Cheers, mate!|Şerefe dostum!
-hooked|bağımlı, kafayı takmış|I'm totally hooked on this show.|Bu diziye fena bağlandım.
-pissed|çok sinirli|He's pissed at me.|Bana çok sinirli.
-wasted|sarhoş, kafası güzel|He was totally wasted last night.|Dün gece zil zurna sarhoştu.
-hammered|zil zurna sarhoş|We got hammered at the party.|Partide kafayı bulduk.
-loaded|çok zengin|Her dad is loaded.|Babası çok zengin.
-lame|sıkıcı, kötü|That joke was so lame.|O şaka çok yavandı.
-epic|efsane|That party was epic.|O parti efsaneydi.
-sick|(argo) müthiş|That trick was sick!|O hareket müthişti!
-legit|gerçek, sağlam|Is this website legit?|Bu site güvenilir mi?
-shady|şüpheli, güvenilmez|That guy looks shady.|O adam şüpheli görünüyor.
-clueless|hiçbir şeyden haberi yok|He's totally clueless.|Hiçbir şeyden haberi yok.
-cheesy|klişe, yapmacık|That movie was so cheesy.|O film çok klişeydi.
-bummed|moralim bozuk|I'm bummed I missed the show.|Konseri kaçırdığım için moralim bozuk.
-stoked|çok heyecanlı|I'm so stoked for the trip!|Gezi için çok heyecanlıyım!
-jerk|pislik, kaba herif|Don't be such a jerk.|Bu kadar kaba olma.
-loser|ezik|He's such a loser.|Tam bir ezik.
-nerd|inek, meraklı|I'm a total movie nerd.|Tam bir film meraklısıyım.
-crush|platonik aşk|I have a crush on her.|Ondan hoşlanıyorum.
-date|buluşma, randevu|I have a date tonight.|Bu akşam bir randevum var.
-ex|eski sevgili|I ran into my ex yesterday.|Dün eski sevgilime rastladım.
-roommate|ev arkadaşı|My roommate is so messy.|Ev arkadaşım çok dağınık.
-hangover|akşamdan kalmalık|I have a terrible hangover.|Berbat bir akşamdan kalmalığım var.
-rip-off|kazık|Twenty bucks for this? What a rip-off.|Bunun için yirmi dolar mı? Tam kazık.
-bucks|dolar (argo)|It costs fifty bucks.|Elli dolar tutuyor.
-a couple of|birkaç, iki üç|I'll be back in a couple of minutes.|Birkaç dakikaya dönerim.
-a bunch of|bir sürü|We have a bunch of stuff to do.|Yapacak bir sürü işimiz var.
-a little bit|birazcık|I'm a little bit nervous.|Biraz gerginim.
-respawn|yeniden doğmak (oyunda)|I'll respawn in five seconds.|Beş saniye içinde yeniden doğacağım.
-lag|gecikme, takılma|The game keeps lagging tonight.|Oyun bu akşam sürekli takılıyor.
-laggy|kasan, gecikmeli|The server is so laggy.|Sunucu fena kasıyor.
-nerf|zayıflatmak (oyunda)|They nerfed my favorite weapon.|En sevdiğim silahı zayıflattılar.
-buff|güçlendirmek (oyunda)|The healer got a huge buff.|Şifacı büyük bir güçlendirme aldı.
-grind|kasmak, durmadan tekrar etmek|I grinded all night to level up.|Seviye atlamak için bütün gece kastım.
-loot|ganimet, düşen eşya|Grab the loot before you leave.|Çıkmadan önce ganimeti topla.
-cooldown|bekleme süresi|My ultimate is on cooldown.|Ultim bekleme süresinde.
-spawn camping|doğma noktasında beklemek|Stop spawn camping, it's lame.|Doğma noktasında beklemeyi bırak, çok ucuz.
-carry the team|takımı sırtlamak|She carried the team that round.|O raundu takımı tek başına sırtladı.
-rage quit|sinirlenip oyunu bırakmak|He lost and rage quit.|Kaybedince sinirlenip oyunu bıraktı.
-GG|iyi oyundu|GG everyone, see you next match.|İyi oyundu herkese, sonraki maçta görüşürüz.
-AFK|klavye başında değil|Sorry, I was AFK for a minute.|Pardon, bir dakika başında değildim.
-patch notes|güncelleme notları|Did you read the patch notes?|Güncelleme notlarını okudun mu?
-level up|seviye atlamak|I finally leveled up!|Sonunda seviye atladım!
-boss fight|boss savaşı|This boss fight is impossible.|Bu boss savaşı imkânsız.
-side quest|yan görev|Let's skip the side quests for now.|Şimdilik yan görevleri geçelim.
-checkpoint|kayıt noktası|I died right before the checkpoint.|Kayıt noktasının hemen önünde öldüm.
-noob|acemi|Don't worry, I was a noob too.|Dert etme, ben de acemiydim.
-tryhard|aşırı kasan oyuncu|Chill, don't be such a tryhard.|Rahat ol, bu kadar kasma.
-clutch|son anda kurtarmak|That was an insane clutch!|Son anda inanılmaz kurtardın!
-teammate|takım arkadaşı|My teammates left the game.|Takım arkadaşlarım oyundan çıktı.
-matchmaking|eşleştirme|Matchmaking takes forever today.|Bugün eşleşme çok uzun sürüyor.
-ranked|dereceli (maç)|Wanna play some ranked?|Biraz dereceli atalım mı?
-queue up|sıraya girmek, maç aramak|Let's queue up together.|Beraber sıraya girelim.
-heal|iyileştirmek, can basmak|Can someone heal me?|Biri bana can basabilir mi?
-low HP|canı az|I'm low HP, cover me!|Canım az, beni koru!
-on my way|geliyorum, yoldayım|Hold on, I'm on my way.|Bekle, geliyorum.
-cover me|beni koru|Cover me, I'm going in.|Beni koru, giriyorum.
-flank|yandan dolanmak|They're trying to flank us.|Yandan dolanmaya çalışıyorlar.
-push|ilerlemek, saldırmak|Let's push the left side.|Sol taraftan ilerleyelim.
-fall back|geri çekilmek|Fall back, there are too many!|Geri çekilin, çok kalabalıklar!
-save point|kayıt noktası|Is there a save point nearby?|Yakınlarda kayıt noktası var mı?
-unlock|kilidini açmak|You unlock this skin at level 20.|Bu kostümü 20. seviyede açıyorsun.
-skin|kostüm, görünüm|I bought a new skin.|Yeni bir kostüm aldım.
-servers are down|sunucular çöktü|Can't play, the servers are down.|Oynayamıyorum, sunucular çökmüş.
-sign up|kaydolmak|Sign up with your email.|E-postanla kaydol.
-log in|giriş yapmak|I can't log in to my account.|Hesabıma giriş yapamıyorum.
-log out|çıkış yapmak|Don't forget to log out.|Çıkış yapmayı unutma.
-settings|ayarlar|You can change it in the settings.|Bunu ayarlardan değiştirebilirsin.
-update|güncelleme / güncellemek|Please update the app.|Lütfen uygulamayı güncelle.
-download|indirmek|Download the file and open it.|Dosyayı indirip aç.
-upload|yüklemek|Upload your photo here.|Fotoğrafını buraya yükle.
-terms and conditions|şartlar ve koşullar|Nobody reads the terms and conditions.|Şartlar ve koşulları kimse okumaz.
-subscribe|abone olmak|Subscribe for more videos.|Daha fazla video için abone ol.
-unsubscribe|abonelikten çıkmak|Click here to unsubscribe.|Abonelikten çıkmak için buraya tıkla.
-deadline|son teslim tarihi|The deadline is Friday.|Son teslim tarihi cuma.
-attachment|ek dosya|Check the attachment in my email.|E-postamdaki eke bak.
-feedback|geri bildirim|Thanks for your feedback.|Geri bildirimin için teşekkürler.
-troubleshoot|sorunu gidermek|Let's troubleshoot the connection.|Bağlantı sorununu çözelim.
-workaround|geçici çözüm|There's a workaround for this bug.|Bu hata için geçici bir çözüm var.
-issue|sorun, mesele|We fixed the login issue.|Giriş sorununu düzelttik.
-bug|hata (yazılım)|I found a bug in the game.|Oyunda bir hata buldum.
-requirement|gereksinim|What are the system requirements?|Sistem gereksinimleri neler?
-by default|varsayılan olarak|It's turned off by default.|Varsayılan olarak kapalı.
-optional|isteğe bağlı|This field is optional.|Bu alan isteğe bağlı.
-required|zorunlu|Your email is required.|E-posta adresin zorunlu.
-available|mevcut, müsait|The update is available now.|Güncelleme şu an mevcut.
-provide|sağlamak|Please provide your phone number.|Lütfen telefon numaranı gir.
-ensure|emin olmak, sağlamak|Ensure the device is charged.|Cihazın şarjlı olduğundan emin ol.
-however|ancak, fakat|It's cheap. However, it's slow.|Ucuz. Ancak yavaş.
-therefore|bu yüzden|It failed, therefore we restarted.|Başarısız oldu, bu yüzden yeniden başlattık.
-regarding|hakkında, ile ilgili|I have a question regarding my order.|Siparişimle ilgili bir sorum var.
-according to|-e göre|According to the docs, it's free.|Belgelere göre ücretsiz.
-instead|onun yerine|Use the app instead.|Onun yerine uygulamayı kullan.
-in order to|-mek için|Restart in order to finish the update.|Güncellemeyi bitirmek için yeniden başlat.
-as soon as possible|en kısa sürede|Please reply as soon as possible.|Lütfen en kısa sürede cevap ver.
-FYI|bilgin olsun|FYI, the meeting moved to 3.|Bilgin olsun, toplantı üçe alındı.
-ASAP|en kısa sürede|I need it ASAP.|Buna acilen ihtiyacım var.
-password|şifre|I forgot my password.|Şifremi unuttum.
-reset|sıfırlamak|Reset your password here.|Şifreni buradan sıfırla.
-account|hesap|Create a free account.|Ücretsiz bir hesap oluştur.
-profile|profil|Update your profile picture.|Profil fotoğrafını güncelle.
-notification|bildirim|Turn off notifications.|Bildirimleri kapat.
-privacy|gizlilik|Check your privacy settings.|Gizlilik ayarlarına bak.
-free trial|ücretsiz deneme|Start your free trial today.|Ücretsiz denemeni bugün başlat.
-cancel anytime|istediğin zaman iptal et|It's monthly, cancel anytime.|Aylık, istediğin zaman iptal edebilirsin.
-loading|yükleniyor|The page is still loading.|Sayfa hâlâ yükleniyor.
-error|hata|I keep getting an error.|Sürekli hata alıyorum.
-try again|tekrar dene|Something went wrong, try again.|Bir şeyler ters gitti, tekrar dene.
-screenshot|ekran görüntüsü|Send me a screenshot.|Bana bir ekran görüntüsü at.
-link|bağlantı|Click the link in the email.|E-postadaki bağlantıya tıkla.
-share|paylaşmak|Share it with your friends.|Arkadaşlarınla paylaş.
-search|aramak|Search for it on Google.|Google'da ara.
-tab|sekme|I have too many tabs open.|Çok fazla sekmem açık.
-shortcut|kısayol|What's the shortcut for copy?|Kopyalamanın kısayolu ne?
-file|dosya|Save the file first.|Önce dosyayı kaydet.
-folder|klasör|Put it in the shared folder.|Ortak klasöre koy.
-draft|taslak|I saved it as a draft.|Taslak olarak kaydettim.
-due date|son tarih|What's the due date?|Son tarih ne zaman?
-meeting|toplantı|I have a meeting at ten.|Saat onda toplantım var.
-schedule|program, planlamak|Let's schedule a call.|Bir görüşme ayarlayalım.
-reminder|hatırlatma|I'll set a reminder.|Bir hatırlatma kurarım.
-follow up|takip etmek, dönüş yapmak|I'll follow up next week.|Haftaya dönüş yaparım.
-out of office|ofis dışında|I'm out of office until Monday.|Pazartesiye kadar ofiste değilim.
-as mentioned|belirtildiği gibi|As mentioned, the office is closed.|Belirtildiği gibi ofis kapalı.
-please note|lütfen dikkat edin|Please note the new address.|Lütfen yeni adrese dikkat edin.
-in advance|şimdiden, önceden|Thanks in advance!|Şimdiden teşekkürler!
-run errands|ufak işleri halletmek|I need to run some errands.|Birkaç ufak işi halletmem lazım.
-grab groceries|market alışverişi yapmak|I'll grab groceries on the way home.|Eve dönerken market alışverişi yaparım.
-running late|gecikiyorum|Sorry, I'm running late.|Kusura bakma, biraz gecikiyorum.
-heads up|önceden haber, uyarı|Just a heads up, it's raining.|Haberin olsun, yağmur yağıyor.
-take a rain check|başka zamana ertelemek|Can I take a rain check on dinner?|Yemeği başka zamana erteleyebilir miyiz?
-appointment|randevu|I have a dentist appointment.|Dişçi randevum var.
-reservation|rezervasyon|I made a reservation for two.|İki kişilik rezervasyon yaptım.
-refund|para iadesi|Can I get a refund?|Paramı geri alabilir miyim?
-receipt|fiş, makbuz|Keep the receipt.|Fişi sakla.
-check in|giriş yapmak (otel vb.)|We can check in at 2 pm.|Saat ikide otele giriş yapabiliriz.
-checkout|ödeme adımı, kasa|Add it to your cart and go to checkout.|Sepete ekle ve ödemeye geç.
-to go|paket (götürmek için)|One coffee to go, please.|Bir kahve, paket lütfen.
-for here|burada (yemek için)|For here or to go?|Burada mı, paket mi?
-the bill|hesap|Can we get the bill, please?|Hesabı alabilir miyiz lütfen?
-tip|bahşiş|Don't forget the tip.|Bahşişi unutma.
-on sale|indirimde|These shoes are on sale.|Bu ayakkabılar indirimde.
-out of stock|stokta yok|Sorry, it's out of stock.|Kusura bakmayın, stokta kalmadı.
-rush hour|iş çıkış saati, trafik|Avoid the subway at rush hour.|İş çıkış saatinde metroya binme.
-commute|işe gidip gelmek|My commute takes an hour.|İşe gidip gelmem bir saat sürüyor.
-day off|izin günü|I'm taking a day off tomorrow.|Yarın izin alıyorum.
-weekend plans|hafta sonu planları|Any weekend plans?|Hafta sonu için bir planın var mı?
-sleep in|geç kalkmak|I'm gonna sleep in on Saturday.|Cumartesi geç kalkacağım.
-stay up|geç yatmak|I stayed up too late.|Çok geç yattım.
-work from home|evden çalışmak|I work from home on Fridays.|Cumaları evden çalışıyorum.
-pick you up|seni almak (arabayla)|I'll pick you up at eight.|Seni sekizde alırım.
-drop you off|seni bırakmak|I can drop you off at school.|Seni okula bırakabilirim.
-on the way|yolda|I'm on the way, five minutes.|Yoldayım, beş dakikaya oradayım.
-no rush at all|hiç acelesi yok|Reply whenever, no rush at all.|Ne zaman istersen cevap ver, hiç acelesi yok.
-what's the plan?|plan ne?|So, what's the plan for tonight?|Eee, bu akşam plan ne?
-sounds like a plan|anlaştık, iyi plan|Movie at nine? Sounds like a plan.|Dokuzda film mi? Anlaştık.
-I'll let you know|sana haber veririm|I'll let you know tomorrow.|Yarın sana haber veririm.
-keep me posted|beni haberdar et|Keep me posted on the results.|Sonuçlardan beni haberdar et.
-get back to you|sana dönüş yapmak|I'll get back to you soon.|Sana en kısa sürede dönerim.
-hang out later|sonra takılmak|Wanna hang out later?|Sonra takılmak ister misin?
-grab a coffee|kahve içmek|Let's grab a coffee sometime.|Bir ara kahve içelim.
-I'm full|doydum|No more, thanks. I'm full.|Yeter, teşekkürler. Doydum.
-leftovers|artık yemek|We're having leftovers tonight.|Bu akşam dünden kalanları yiyoruz.
-chores|ev işleri|I hate doing chores.|Ev işlerinden nefret ediyorum.
-laundry|çamaşır|I have to do the laundry.|Çamaşır yıkamam lazım.
-do the dishes|bulaşık yıkamak|It's your turn to do the dishes.|Bulaşık sırası sende.
-take out the trash|çöpü çıkarmak|Can you take out the trash?|Çöpü çıkarabilir misin?
-rent|kira|The rent is due on the first.|Kira ayın birinde ödeniyor.
-bills|faturalar|I paid all the bills.|Bütün faturaları ödedim.
-budget|bütçe|We're on a tight budget.|Bütçemiz çok kısıtlı.
-save up|para biriktirmek|I'm saving up for a new laptop.|Yeni bir laptop için para biriktiriyorum.
-afford|(parası) yetmek|I can't afford that.|Ona param yetmez.
-worth it|değer|It's expensive, but worth it.|Pahalı ama değer.
-not worth it|değmez|Trust me, it's not worth it.|Güven bana, değmez.
-how much is it?|ne kadar?|How much is it for two?|İki kişi için ne kadar?
+gonna|-ecek / -acak (going to)|I'm gonna grab some coffee.|Bir kahve alacağım.|kelime
+wanna|istemek (want to)|Wanna come with us?|Bizimle gelmek ister misin?|kelime
+gotta|-meli / zorunda olmak|I gotta go, see you later.|Gitmem lazım, sonra görüşürüz.|kelime
+figure out|çözmek, anlamak|We'll figure it out.|Bir yolunu buluruz.|kalip
+hang out|takılmak, vakit geçirmek|Let's hang out this weekend.|Bu hafta sonu takılalım.|kalip
+freak out|panik yapmak, çıldırmak|Don't freak out, it's fine.|Panik yapma, sorun yok.|kalip
+screw up|berbat etmek|I really screwed up this time.|Bu sefer gerçekten berbat ettim.|kalip
+mess up|batırmak, karıştırmak|Sorry, I messed up your order.|Kusura bakma, siparişini karıştırdım.|kalip
+come on|hadi / yapma ya|Come on, we're gonna be late!|Hadi, geç kalacağız!|kalip
+no way|olamaz / hayatta olmaz|No way! You met her?|Yok artık! Onunla tanıştın mı?|kalip
+I'm in|ben varım|Pizza tonight? I'm in.|Bu akşam pizza mı? Ben varım.|cumle
+my bad|benim hatam|Oh, my bad. I didn't see you.|Ay, benim hatam. Seni görmedim.|kalip
+hold on|bekle, bir saniye|Hold on, I'll be right back.|Bekle, hemen geliyorum.|kalip
+get it|anlamak|Do you get it now?|Şimdi anladın mı?|kalip
+hang on|dayan / bekle|Hang on, I'm coming!|Dayan, geliyorum!|kalip
+calm down|sakin ol|Calm down, just breathe.|Sakin ol, derin nefes al.|kalip
+knock it off|kes şunu|Knock it off, you two!|Kesin şunu ikiniz de!|kalip
+cut it out|kes artık|Cut it out, that's not funny.|Kes artık, hiç komik değil.|kalip
+chill|rahat ol, takılmak|Just chill, man.|Rahat ol be dostum.|kelime
+awkward|garip, utandırıcı|Well, this is awkward.|Eee, bu biraz garip oldu.|kelime
+weird|tuhaf|That guy is so weird.|O adam çok tuhaf.|kelime
+creepy|ürkütücü|This house is creepy.|Bu ev insanı ürpertiyor.|kelime
+gross|iğrenç|Ew, that's gross!|Iyy, iğrenç!|kelime
+awesome|harika|That was awesome!|Muhteşemdi!|kelime
+dude|dostum, kanka|Dude, what are you doing?|Kanka, ne yapıyorsun?|kelime
+buddy|ahbap|Thanks, buddy.|Sağ ol ahbap.|kelime
+guy|adam, herif|Who's that guy?|Şu adam kim?|kelime
+kid|çocuk / şaka yapmak|Are you kidding me?|Şaka mı yapıyorsun?|kelime
+deal|anlaştık|Fine. Deal.|Peki. Anlaştık.|kelime
+whatever|her neyse|Whatever, I don't care.|Neyse, umurumda değil.|kelime
+anyway|neyse|Anyway, where was I?|Neyse, nerede kalmıştım?|kelime
+seriously|cidden|Seriously? Again?|Cidden mi? Yine mi?|kelime
+totally|kesinlikle, tamamen|You're totally right.|Kesinlikle haklısın.|kelime
+pretty|oldukça|It's pretty good, actually.|Aslında gayet iyi.|kelime
+actually|aslında|Actually, I changed my mind.|Aslında fikrimi değiştirdim.|kelime
+basically|kısacası, temelde|Basically, we're broke.|Kısacası, meteliğe kurşun atıyoruz.|kelime
+pal|arkadaş (bazen tehditkâr)|Back off, pal.|Geri çekil, ahbap.|kelime
+get out of here|yok artık / defol|Get out of here! Really?|Hadi oradan! Gerçekten mi?|kalip
+what's up|naber|Hey, what's up?|Selam, naber?|kalip
+bail|ekmek, sözünden caymak|He bailed on us again.|Bizi yine ekti.|kelime
+broke|meteliksiz|I can't, I'm broke.|Gelemem, hiç param yok.|kelime
+busted|yakalandın|You're so busted!|Fena yakalandın!|kelime
+cops|polisler|Somebody call the cops!|Biri polisi arasın!|kelime
+a big deal|büyük mesele|It's not a big deal.|Büyütülecek bir şey değil.|kalip
+give up|vazgeçmek|Don't give up now.|Şimdi pes etme.|kalip
+show up|gelmek, ortaya çıkmak|He didn't show up.|Gelmedi.|kalip
+make up|barışmak / uydurmak|You made that up!|Bunu sen uydurdun!|kalip
+pick up|almak (birini) / açmak (telefon)|I'll pick you up at eight.|Seni sekizde alırım.|kalip
+run into|rastlamak|I ran into your mom yesterday.|Dün annene rastladım.|kalip
+look forward to|sabırsızlanmak|I'm looking forward to it.|İple çekiyorum.|kalip
+get over|atlatmak|You need to get over her.|Onu artık unutman lazım.|kalip
+blow it|fırsatı kaçırmak|Don't blow it this time.|Bu sefer fırsatı kaçırma.|kalip
+hit on|asılmak, flört etmek|Is he hitting on you?|Sana mı asılıyor?|kalip
+set up|tuzak kurmak / ayarlamak|It was a set up!|Bu bir tuzaktı!|kalip
+take off|çıkmak, ayrılmak|I'm gonna take off now.|Ben artık kaçıyorum.|kalip
+work out|işe yaramak / spor yapmak|It'll all work out.|Her şey yoluna girecek.|kalip
+you know|biliyor musun / işte|It's, you know, complicated.|Durum, işte, biraz karışık.|kalip
+I mean|yani|I mean, it's not bad.|Yani, fena değil.|kalip
+for real|gerçekten mi / cidden|For real? That's crazy.|Cidden mi? Bu çılgınca.|kalip
+I swear|yemin ederim|I swear I didn't do it.|Yemin ederim ben yapmadım.|kalip
+never mind|boş ver|Never mind, forget it.|Boş ver, unut gitsin.|kalip
+it's up to you|sana kalmış|Pizza or burger? It's up to you.|Pizza mı burger mi? Sana kalmış.|cumle
+you bet|tabii ki|You bet I'm coming!|Tabii ki geliyorum!|kalip
+I owe you|sana borçluyum|Thanks, I owe you one.|Sağ ol, sana bir borcum var.|cumle
+Shut up!|Kes sesini! / Yok artık!|Shut up! You got the job?|Yok artık! İşi aldın mı?|kalip
+sketchy|şüpheli, güvenilmez|This place looks sketchy.|Burası pek güven vermiyor.|kelime
+crap|saçmalık / kahretsin|Oh crap, I forgot my keys.|Hay aksi, anahtarlarımı unuttum.|kelime
+damn|kahretsin|Damn, that was close.|Of be, kıl payı kurtulduk.|kelime
+scared|korkmuş|Are you scared?|Korkuyor musun?|kelime
+sneak|gizlice girmek/çıkmak|Let's sneak out after dinner.|Yemekten sonra gizlice kaçalım.|kelime
+grab|kapmak, almak|Let's grab a bite.|Bir şeyler atıştıralım.|kelime
+a bite|bir şeyler yemek|Wanna grab a bite?|Bir şeyler yiyelim mi?|kalip
+stuff|şeyler, eşya|Get your stuff, we're leaving.|Eşyalarını al, gidiyoruz.|kelime
+thing is|mesele şu ki|Thing is, I like her.|Mesele şu ki ondan hoşlanıyorum.|kalip
+hassle|zahmet, uğraş|It's too much hassle.|Çok fazla uğraş.|kelime
+nuts|deli, kafayı yemiş|Are you nuts?|Kafayı mı yedin?|kelime
+cool|güzel, tamam|Cool, see you tomorrow.|Tamamdır, yarın görüşürüz.|kelime
+sucks|berbat, çok kötü|That really sucks.|Bu gerçekten berbat.|kelime
+make it|yetişmek, başarmak|We made it!|Başardık!|kalip
+trust me|güven bana|Trust me, it'll work.|Güven bana, işe yarayacak.|kalip
+I'm on it|hemen hallediyorum|Don't worry, I'm on it.|Merak etme, hemen hallediyorum.|cumle
+you're kidding|şaka yapıyorsun|You're kidding! She said yes?|Şaka yapıyorsun! Evet mi dedi?|kalip
+are you serious?|ciddi misin?|Are you serious? That's amazing.|Ciddi misin? Bu harika.|cumle
+no kidding|yok artık / ne diyorsun|No kidding? You quit your job?|Yok artık? İşinden mi ayrıldın?|kalip
+screw it|boş ver, siktir et|Screw it, let's just order pizza.|Boş ver, pizza söyleyelim.|kalip
+what the hell|ne oluyor ya / boş ver|What the hell is going on here?|Burada neler oluyor ya?|kalip
+give me a break|yapma ya, insaf|Give me a break, I just got here.|Yapma ya, daha yeni geldim.|kalip
+cut me some slack|biraz anlayış göster|Cut me some slack, it's my first day.|Biraz anlayış göster, daha ilk günüm.|kalip
+hang in there|dayan, pes etme|Hang in there, it'll get better.|Dayan, daha iyi olacak.|kalip
+keep it down|sesini alçalt|Keep it down, the baby's sleeping.|Sesini alçalt, bebek uyuyor.|kalip
+spill it|anlat hadi, dök içini|Okay, spill it. What happened?|Tamam, anlat hadi. Ne oldu?|kalip
+oh my god|aman tanrım|Oh my God, look at that!|Aman tanrım, şuna bak!|kalip
+big time|fena halde, çok|I messed up big time.|Fena halde batırdım.|kalip
+for sure|kesinlikle|I'll be there for sure.|Kesin orada olacağım.|kalip
+sure thing|tabii, ne demek|Sure thing, I'll call you later.|Tabii, seni sonra ararım.|kalip
+no problem|sorun değil|No problem, happy to help.|Sorun değil, ne demek.|kalip
+you got it|tamamdır, anlaştık|You got it, boss.|Tamamdır patron.|kalip
+got it|anladım|Got it, thanks.|Anladım, sağ ol.|kalip
+fair enough|haklısın, mantıklı|Fair enough, let's do it your way.|Haklısın, senin dediğin gibi yapalım.|kalip
+good call|iyi fikir, isabetli karar|Taking an umbrella was a good call.|Şemsiye almak iyi fikirdi.|kalip
+my pleasure|rica ederim, ne demek|Thanks! My pleasure.|Teşekkürler! Ne demek, rica ederim.|kalip
+no worries|dert etme|No worries, it happens.|Dert etme, olur öyle.|kalip
+all set|her şey hazır|We're all set, let's go.|Her şey hazır, gidelim.|kalip
+I'm good|gerek yok, iyiyim|More coffee? No, I'm good.|Biraz daha kahve? Yok, sağ ol.|cumle
+beats me|hiç bilmiyorum|Where's Tom? Beats me.|Tom nerede? Hiç bilmiyorum.|kalip
+who cares|kimin umurunda|Who cares what they think?|Ne düşündükleri kimin umurunda?|kalip
+so what|ne olmuş yani|So what if I'm late?|Geç kaldıysam ne olmuş yani?|kalip
+big deal|ne var bunda|You won a game. Big deal.|Bir maç kazandın. Ne var bunda?|kalip
+no big deal|önemli değil|Don't worry, it's no big deal.|Merak etme, önemli değil.|kalip
+good for you|aferin sana, sevindim|You got the job? Good for you!|İşi aldın mı? Çok sevindim!|kalip
+tell me about it|bana mı anlatıyorsun|This traffic is terrible. Tell me about it.|Bu trafik berbat. Bana mı anlatıyorsun.|kalip
+you wish|hayal et sen|You think I'll pay? You wish.|Ben mi ödeyeceğim? Hayal et sen.|kalip
+whatever you say|sen nasıl istersen|Fine, whatever you say.|Peki, sen nasıl istersen.|kalip
+I'm all ears|dinliyorum, anlat|Go ahead, I'm all ears.|Hadi anlat, dinliyorum.|cumle
+my treat|benden, ben ısmarlıyorum|Put your wallet away, my treat.|Cüzdanını kaldır, benden.|kalip
+it's on me|bu benden|Dinner's on me tonight.|Bu akşam yemek benden.|cumle
+I'm sorry?|efendim? pardon?|I'm sorry? I didn't catch that.|Efendim? Anlayamadım.|kalip
+come again?|ne dedin?|Come again? You did what?|Ne dedin? Ne yaptın?|kalip
+sounds good|olur, iyi fikir|Pizza at eight? Sounds good.|Sekizde pizza mı? Olur.|cumle
+deal with it|kabullen, idare et|It's not fair, but deal with it.|Adil değil ama kabullen.|kalip
+I get it|anlıyorum|I get it, you're busy.|Anlıyorum, meşgulsün.|cumle
+way to go|helal olsun|Way to go, champ!|Helal olsun şampiyon!|kalip
+nice try|iyi denemeydi (yemezler)|Nice try, but I'm not falling for it.|İyi denemeydi ama yemezler.|kalip
+get real|gerçekçi ol|Get real, we can't afford that.|Gerçekçi ol, buna paramız yetmez.|kalip
+I doubt it|sanmıyorum|Will he come? I doubt it.|Gelir mi? Sanmıyorum.|cumle
+that's it|bu kadar, tamam işte|That's it, I'm leaving.|Tamam, bu kadar, gidiyorum.|kalip
+here we go|başlıyoruz / yine başladık|Here we go again.|Yine başladık.|kalip
+there you go|işte oldu / buyrun|There you go, all fixed.|İşte, her şey düzeldi.|kalip
+you never know|belli olmaz|Buy a ticket, you never know.|Bir bilet al, belli olmaz.|cumle
+shoot|hay aksi / sor bakalım|Shoot, I forgot my keys.|Hay aksi, anahtarlarımı unuttum.|kelime
+yikes|eyvah, of|Yikes, that looks painful.|Eyvah, çok acıtmış gibi.|kelime
+oops|hay aksi|Oops, I spilled it.|Hay aksi, döktüm.|kelime
+ouch|ah, acıdı|Ouch! That hurt.|Ah! Acıdı.|kelime
+phew|oh be, oh|Phew, that was close.|Oh be, kıl payı kurtulduk.|kelime
+duh|tabii ki, belli değil mi|Is water wet? Duh.|Su ıslak mı? Yok artık, tabii ki.|kelime
+sort of|bir nevi, biraz|I sort of like him.|Ondan bir nevi hoşlanıyorum.|kalip
+kind of|biraz, bir bakıma|I'm kind of tired.|Biraz yorgunum.|kalip
+like|yani, şey (dolgu)|It was, like, really weird.|Şey, gerçekten çok tuhaftı.|kelime
+well|şey, peki|Well, I don't know.|Şey, bilmiyorum.|kelime
+so|eee, yani|So, what are we doing tonight?|Eee, bu akşam ne yapıyoruz?|kelime
+okay so|tamam bak|Okay so, here's the plan.|Tamam bak, plan şu.|kalip
+right?|değil mi?|It's crazy, right?|Çılgınca, değil mi?|kalip
+or something|falan|Let's grab a drink or something.|Bir şeyler içelim falan.|kalip
+and stuff|falan filan|We talked about work and stuff.|İş falan filan konuştuk.|kalip
+I guess|sanırım|I guess you're right.|Sanırım haklısın.|kalip
+I suppose|herhalde|I suppose we could try.|Herhalde deneyebiliriz.|kalip
+to be honest|açıkçası|To be honest, I don't like it.|Açıkçası hiç beğenmedim.|kalip
+no offense|alınma ama|No offense, but that's a bad idea.|Alınma ama bu kötü bir fikir.|kalip
+just saying|öylesine söylüyorum|It's a bit expensive. Just saying.|Biraz pahalı. Öylesine söylüyorum.|kalip
+by the way|bu arada|By the way, your mom called.|Bu arada annen aradı.|kalip
+speaking of|demişken|Speaking of food, I'm starving.|Yemek demişken, açlıktan ölüyorum.|kalip
+as a matter of fact|aslına bakarsan|As a matter of fact, I was there.|Aslına bakarsan ben oradaydım.|kalip
+the thing is|mesele şu ki|The thing is, I'm broke.|Mesele şu ki hiç param yok.|kalip
+at the end of the day|sonuçta|At the end of the day, it's your call.|Sonuçta karar senin.|kalip
+after all|ne de olsa|He's your brother, after all.|Ne de olsa o senin kardeşin.|kalip
+in a way|bir bakıma|In a way, she's right.|Bir bakıma haklı.|kalip
+more or less|aşağı yukarı|It's more or less finished.|Aşağı yukarı bitti.|kalip
+let me think|dur bir düşüneyim|Hmm, let me think.|Hmm, dur bir düşüneyim.|kalip
+how should I put it|nasıl desem|He's, how should I put it, different.|O, nasıl desem, biraz farklı.|kalip
+piece of cake|çocuk oyuncağı|The test was a piece of cake.|Sınav çocuk oyuncağıydı.|kalip
+out of the blue|birdenbire, durup dururken|She called me out of the blue.|Durup dururken beni aradı.|kalip
+break the ice|buzları eritmek|He told a joke to break the ice.|Buzları eritmek için bir şaka yaptı.|kalip
+hit the road|yola koyulmak|It's late, let's hit the road.|Geç oldu, yola koyulalım.|kalip
+hit the sack|yatmak, uyumak|I'm beat, I'm gonna hit the sack.|Bittim, yatmaya gidiyorum.|kalip
+call it a day|bugünlük bu kadar demek|We're done, let's call it a day.|İşimiz bitti, bugünlük bu kadar.|kalip
+on the same page|aynı fikirde olmak|Let's make sure we're on the same page.|Aynı şeyi düşündüğümüzden emin olalım.|kalip
+under the weather|keyifsiz, hasta|I'm a bit under the weather today.|Bugün biraz keyifsizim.|kalip
+once in a blue moon|kırk yılda bir|We go out once in a blue moon.|Kırk yılda bir dışarı çıkıyoruz.|kalip
+cost an arm and a leg|servete mal olmak|That car cost an arm and a leg.|O araba servete mal oldu.|kalip
+a piece of work|tam bir baş belası|Your boss is a real piece of work.|Patronun tam bir baş belası.|kalip
+bite the bullet|dişini sıkmak|Just bite the bullet and tell her.|Dişini sık ve ona söyle.|kalip
+get cold feet|son anda korkmak|He got cold feet before the wedding.|Düğünden önce son anda korktu.|kalip
+let the cat out of the bag|ağzından kaçırmak|Who let the cat out of the bag?|Kim ağzından kaçırdı?|kalip
+the last straw|bardağı taşıran son damla|That was the last straw.|Bu bardağı taşıran son damlaydı.|kalip
+spill the beans|ağzındaki baklayı çıkarmak|Come on, spill the beans!|Hadi, anlat artık!|kalip
+no hard feelings|kırgınlık yok|We're cool, no hard feelings.|Aramız iyi, kırgınlık yok.|kalip
+my lips are sealed|ağzım sıkıdır|Don't worry, my lips are sealed.|Merak etme, ağzım sıkıdır.|kalip
+break a leg|bol şans (sahne)|Break a leg tonight!|Bu akşam bol şans!|kalip
+in hot water|başı dertte|He's in hot water with his boss.|Patronuyla arası bozuk, başı dertte.|kalip
+pull someone's leg|biriyle dalga geçmek|Relax, I'm just pulling your leg.|Rahat ol, seninle dalga geçiyorum.|kalip
+keep an eye on|göz kulak olmak|Can you keep an eye on my bag?|Çantama göz kulak olur musun?|kalip
+a long shot|zayıf ihtimal|It's a long shot, but let's try.|Zayıf ihtimal ama deneyelim.|kalip
+by the book|kurallara göre|We do everything by the book.|Her şeyi kurallara göre yapıyoruz.|kalip
+on thin ice|ince buz üstünde, riskte|You're on thin ice, buddy.|Dikkat et dostum, ince buz üstündesin.|kalip
+the elephant in the room|herkesin bildiği ama konuşmadığı konu|Let's talk about the elephant in the room.|Herkesin bildiği ama konuşmadığı konuyu konuşalım.|kalip
+up in the air|belirsiz, havada|Our plans are still up in the air.|Planlarımız hâlâ belirsiz.|kalip
+get the hang of|alışmak, kapmak|You'll get the hang of it.|Zamanla alışırsın.|kalip
+in the middle of nowhere|ıssız bir yerde|We broke down in the middle of nowhere.|Issız bir yerde arabamız bozuldu.|kalip
+out of my mind|aklımı kaçırmak|I'm going out of my mind with worry.|Endişeden aklımı kaçıracağım.|kalip
+sleep on it|bir gece düşünmek|Don't decide now, sleep on it.|Şimdi karar verme, bir gece düşün.|kalip
+it's not rocket science|o kadar da zor değil|Come on, it's not rocket science.|Hadi ama, o kadar da zor değil.|cumle
+a no-brainer|düşünmeye gerek yok|Free pizza? That's a no-brainer.|Bedava pizza mı? Düşünmeye gerek yok.|kalip
+what goes around comes around|ne ekersen onu biçersin|Be nice. What goes around comes around.|İyi ol. Ne ekersen onu biçersin.|kalip
+better late than never|geç olsun güç olmasın|You came! Better late than never.|Geldin! Geç olsun, güç olmasın.|kalip
+long story short|uzun lafın kısası|Long story short, we got married.|Uzun lafın kısası, evlendik.|kalip
+back to square one|başa döndük|The plan failed, back to square one.|Plan tutmadı, başa döndük.|kalip
+the ball is in your court|top sende|I've done my part. The ball's in your court.|Ben üstüme düşeni yaptım. Top sende.|cumle
+figure it out|çözmek, halletmek|Don't worry, we'll figure it out.|Merak etme, bir yolunu buluruz.|kalip
+find out|öğrenmek, ortaya çıkarmak|I need to find out who did this.|Bunu kimin yaptığını öğrenmem lazım.|kalip
+hang up|telefonu kapatmak|Don't hang up on me!|Sakın telefonu yüzüme kapatma!|kalip
+pass out|bayılmak, sızmak|He passed out after the party.|Partiden sonra sızdı kaldı.|kalip
+throw up|kusmak|I think I'm gonna throw up.|Sanırım kusacağım.|kalip
+break up|ayrılmak|They broke up last month.|Geçen ay ayrıldılar.|kalip
+make out|öpüşmek|They were making out in the car.|Arabada öpüşüyorlardı.|kalip
+ask out|çıkma teklif etmek|He finally asked her out.|Sonunda ona çıkma teklif etti.|kalip
+show off|hava atmak|Stop showing off.|Hava atmayı bırak.|kalip
+back off|geri çekil, bulaşma|Back off, this is none of your business.|Bulaşma, bu seni ilgilendirmez.|kalip
+turn down|reddetmek / sesi kısmak|She turned down the offer.|Teklifi reddetti.|kalip
+look up|araştırmak / bakmak|I'll look it up online.|İnternetten bakarım.|kalip
+look out|dikkat et|Look out! A car!|Dikkat et! Araba!|kalip
+watch out|dikkat et|Watch out for that guy.|O adama dikkat et.|kalip
+check out|göz atmak / incelemek|Check out this video.|Şu videoya bir bak.|kalip
+hang around|takılmak, oyalanmak|We just hung around all day.|Bütün gün öylece takıldık.|kalip
+chill out|sakinleşmek|Chill out, it's not a big deal.|Sakin ol, büyütecek bir şey yok.|kalip
+cheer up|neşelen|Cheer up, it's Friday!|Neşelen, bugün cuma!|kalip
+hurry up|acele et|Hurry up, we're late!|Acele et, geç kaldık!|kalip
+shut up|kes sesini / yok artık|Shut up, that's not true!|Yok artık, olamaz!|kalip
+sit down|otur|Sit down and relax.|Otur ve rahatla.|kalip
+stick around|biraz daha kal|Stick around, the fun's just starting.|Biraz daha kal, eğlence yeni başlıyor.|kalip
+run out of|tükenmek, bitmek|We ran out of milk.|Sütümüz bitti.|kalip
+put up with|katlanmak|I can't put up with this anymore.|Buna artık katlanamıyorum.|kalip
+come up with|(fikir) bulmak|She came up with a great idea.|Harika bir fikir buldu.|kalip
+catch up|arayı kapatmak, hasret gidermek|Let's catch up over coffee.|Bir kahve içip hasret giderelim.|kalip
+get along|iyi geçinmek|Do you get along with your sister?|Kız kardeşinle iyi geçinir misin?|kalip
+fall for|aşık olmak / kanmak|I can't believe you fell for that.|Buna kandığına inanamıyorum.|kalip
+go through|yaşamak, atlatmak|She's going through a hard time.|Zor bir dönemden geçiyor.|kalip
+let down|hayal kırıklığına uğratmak|Don't let me down.|Beni hayal kırıklığına uğratma.|kalip
+figure on|hesaba katmak|I didn't figure on rain.|Yağmuru hesaba katmamıştım.|kalip
+drop by|uğramak|I'll drop by after work.|İşten sonra uğrarım.|kalip
+swing by|uğramak (kısa)|Can you swing by the store?|Markete bir uğrayabilir misin?|kalip
+end up|sonunda bir yere varmak|We ended up staying all night.|Sonunda bütün gece kaldık.|kalip
+turn out|ortaya çıkmak, sonuçlanmak|It turned out he was lying.|Meğer yalan söylüyormuş.|kalip
+mess with|bulaşmak, kafa bulmak|Don't mess with me.|Benimle uğraşma.|kalip
+kick out|kapı dışarı etmek|They kicked him out of the bar.|Onu bardan kapı dışarı ettiler.|kalip
+knock out|bayıltmak / çok yormak|That movie knocked me out.|O film beni bayılttı resmen.|kalip
+wrap up|toparlamak, bitirmek|Let's wrap this up.|Hadi şunu toparlayalım.|kalip
+cover for|birinin yerine idare etmek|Can you cover for me tomorrow?|Yarın beni idare edebilir misin?|kalip
+count on|güvenmek|You can count on me.|Bana güvenebilirsin.|kalip
+take it easy|rahat ol, sakin ol|Take it easy, man.|Rahat ol dostum.|kalip
+hold up|bekle bir dakika|Hold up, what did you say?|Dur bir dakika, ne dedin?|kalip
+move on|geride bırakmak|It's time to move on.|Artık geride bırakma zamanı.|kalip
+get away with|yanına kâr kalmak|You won't get away with this.|Bunu yanına bırakmam.|kalip
+look after|bakmak, ilgilenmek|Can you look after my dog?|Köpeğime bakabilir misin?|kalip
+pull over|kenara çekmek|Pull over, I need to get out.|Kenara çek, inmem lazım.|kalip
+zone out|dalıp gitmek|Sorry, I zoned out for a second.|Pardon, bir an dalmışım.|kalip
+sell out|satılmak, tükenmek|The tickets sold out in minutes.|Biletler birkaç dakikada tükendi.|kalip
+let's get out of here|hadi gidelim buradan|This party sucks. Let's get out of here.|Bu parti berbat. Hadi gidelim buradan.|cumle
+what's going on?|neler oluyor?|Hey, what's going on?|Selam, neler oluyor?|cumle
+how's it going?|nasıl gidiyor?|Hey man, how's it going?|Selam dostum, nasıl gidiyor?|cumle
+what's the matter?|sorun ne?|What's the matter? You look sad.|Sorun ne? Üzgün görünüyorsun.|cumle
+what are you up to?|ne yapıyorsun, ne işler?|What are you up to this weekend?|Bu hafta sonu ne yapıyorsun?|cumle
+long time no see|görüşmeyeli uzun zaman oldu|Long time no see! How are you?|Görüşmeyeli çok oldu! Nasılsın?|kalip
+see you around|görüşürüz|See you around, buddy.|Görüşürüz kanka.|kalip
+take care|kendine iyi bak|Bye, take care!|Görüşürüz, kendine iyi bak!|kalip
+catch you later|sonra görüşürüz|Gotta run, catch you later.|Koşmam lazım, sonra görüşürüz.|kalip
+I gotta go|gitmem lazım|Sorry, I gotta go.|Kusura bakma, gitmem lazım.|cumle
+I'm off|ben kaçtım|I'm off, see you tomorrow.|Ben kaçtım, yarın görüşürüz.|cumle
+I'm done|bitirdim / bıktım|I'm done with this job.|Bu işten bıktım.|cumle
+I'm starving|açlıktan ölüyorum|Let's eat, I'm starving.|Yemek yiyelim, açlıktan ölüyorum.|cumle
+I'm beat|çok yorgunum|I'm beat, I'm going to bed.|Çok yorgunum, yatmaya gidiyorum.|cumle
+I'm broke|meteliğe kurşun atıyorum|I can't go, I'm broke.|Gelemem, meteliğe kurşun atıyorum.|cumle
+I'm stuffed|patlayacağım, çok doydum|No dessert for me, I'm stuffed.|Bana tatlı yok, patlayacağım.|cumle
+I'm in trouble|başım belada|If Mom finds out, I'm in trouble.|Annem öğrenirse başım belada.|cumle
+I can't help it|elimde değil|I can't help it, I love chocolate.|Elimde değil, çikolataya bayılıyorum.|cumle
+I can't stand it|dayanamıyorum|I can't stand this noise.|Bu gürültüye dayanamıyorum.|cumle
+I don't buy it|yemem, inanmıyorum|He says he's sick. I don't buy it.|Hasta olduğunu söylüyor. Yemezler.|cumle
+I have no idea|hiçbir fikrim yok|I have no idea where he is.|Nerede olduğu hakkında hiçbir fikrim yok.|cumle
+I didn't mean it|öyle demek istemedim|I'm sorry, I didn't mean it.|Özür dilerim, öyle demek istemedim.|cumle
+I'll be right back|hemen dönerim|Wait here, I'll be right back.|Burada bekle, hemen dönerim.|cumle
+I'm just looking|sadece bakıyorum|Can I help you? I'm just looking.|Yardımcı olabilir miyim? Sadece bakıyorum.|cumle
+it's not a big deal|büyütecek bir şey değil|Relax, it's not a big deal.|Rahat ol, büyütecek bir şey değil.|cumle
+it's not your fault|senin suçun değil|Don't cry, it's not your fault.|Ağlama, senin suçun değil.|cumle
+it's about time|tam zamanı, nihayet|You're here! It's about time.|Geldin! Nihayet.|cumle
+it's a deal|anlaştık|Okay, it's a deal.|Tamam, anlaştık.|cumle
+it doesn't matter|fark etmez|It doesn't matter, forget it.|Fark etmez, unut gitsin.|cumle
+it's no use|faydası yok|It's no use, the door's locked.|Faydası yok, kapı kilitli.|cumle
+it's been a while|epey zaman oldu|Wow, it's been a while.|Vay, epey zaman olmuş.|cumle
+that makes sense|mantıklı|Oh, that makes sense now.|Haa, şimdi mantıklı geldi.|cumle
+that's the spirit|işte bu!|You'll try again? That's the spirit!|Tekrar mı deneyeceksin? İşte bu!|cumle
+that's not the point|mesele o değil|That's not the point.|Mesele o değil.|cumle
+that was close|kıl payı kurtulduk|Phew, that was close.|Oh be, kıl payı kurtulduk.|cumle
+that's what I'm saying|ben de onu diyorum|Exactly, that's what I'm saying.|Aynen, ben de onu diyorum.|cumle
+you look great|harika görünüyorsun|Wow, you look great!|Vay, harika görünüyorsun!|cumle
+you made my day|günümü güzelleştirdin|Thanks, you made my day.|Sağ ol, günümü güzelleştirdin.|cumle
+you don't say|yok canım (alaycı)|It's cold in winter? You don't say.|Kışın hava soğuk mu? Yok canım.|cumle
+you're right|haklısın|You're right, I'm sorry.|Haklısın, özür dilerim.|kalip
+you've got a point|haklılık payın var|Okay, you've got a point.|Tamam, haklılık payın var.|cumle
+you scared me|ödümü kopardın|Don't do that, you scared me!|Bir daha yapma, ödümü kopardın!|cumle
+you're welcome|rica ederim|Thanks! You're welcome.|Teşekkürler! Rica ederim.|kalip
+mind your own business|kendi işine bak|Mind your own business.|Sen kendi işine bak.|cumle
+none of your business|seni ilgilendirmez|Where was I? None of your business.|Nerede miydim? Seni ilgilendirmez.|cumle
+don't get me wrong|yanlış anlama|Don't get me wrong, I like her.|Yanlış anlama, ondan hoşlanıyorum.|cumle
+don't mention it|lafı bile olmaz|Thanks a lot! Don't mention it.|Çok sağ ol! Lafı bile olmaz.|cumle
+don't bother|zahmet etme|Don't bother, I'll do it myself.|Zahmet etme, kendim yaparım.|kalip
+don't push it|zorlama|You got a day off. Don't push it.|Bir gün izin aldın. Zorlama.|cumle
+don't worry about it|hiç dert etme|Don't worry about it, I'll pay.|Hiç dert etme, ben öderim.|cumle
+don't even think about it|aklından bile geçirme|Don't even think about it.|Aklından bile geçirme.|cumle
+let me know|haber ver|Let me know if you need anything.|Bir şeye ihtiyacın olursa haber ver.|kalip
+let's do this|hadi yapalım şunu|Alright, let's do this!|Pekâlâ, hadi yapalım şunu!|cumle
+let it go|boş ver, takma|Just let it go, man.|Boş ver dostum, takma.|kalip
+leave me alone|beni rahat bırak|Leave me alone!|Beni rahat bırak!|cumle
+get lost|kaybol, defol|Get lost, kid.|Kaybol ufaklık.|kalip
+get a life|kendine bir hayat bul|Stop texting me. Get a life.|Bana mesaj atmayı kes. Kendine bir hayat bul.|kalip
+get over it|aş artık, unut|It was years ago, get over it.|Yıllar önceydi, artık aş bunu.|kalip
+give it a shot|bir dene|Just give it a shot.|Bir dene bence.|kalip
+make yourself at home|evinde gibi ol|Come in, make yourself at home.|Gel içeri, evinde gibi ol.|cumle
+help yourself|buyur, kendin al|There's pizza in the kitchen, help yourself.|Mutfakta pizza var, kendin al.|kalip
+keep in touch|görüşelim, bağlantıyı koparmayalım|Keep in touch, okay?|Görüşelim ama, tamam mı?|kalip
+keep it up|böyle devam et|Great work, keep it up!|Harika iş, böyle devam!|kalip
+take your time|acele etme|Take your time, no rush.|Acele etme, hiç acelesi yok.|kalip
+no rush|acelesi yok|Finish it tomorrow, no rush.|Yarın bitirirsin, acelesi yok.|kalip
+in a sec|bir saniyeye|I'll be there in a sec.|Bir saniyeye oradayım.|kalip
+so far so good|şimdilik iyi|How's the new job? So far so good.|Yeni iş nasıl? Şimdilik iyi.|kalip
+same here|ben de|I'm tired. Same here.|Yorgunum. Ben de.|kalip
+me neither|ben de değil|I don't like it. Me neither.|Ben beğenmedim. Ben de beğenmedim.|kalip
+me too|ben de|I'm hungry. Me too.|Acıktım. Ben de.|kalip
+you too|sana da|Have a nice day! You too.|İyi günler! Sana da.|kalip
+good luck|bol şans|Good luck with the interview!|Mülakatında bol şans!|kalip
+bless you|çok yaşa|Achoo! Bless you.|Hapşu! Çok yaşa.|kalip
+cheers|şerefe / sağ ol|Cheers, mate!|Şerefe dostum!|kelime
+hooked|bağımlı, kafayı takmış|I'm totally hooked on this show.|Bu diziye fena bağlandım.|kelime
+pissed|çok sinirli|He's pissed at me.|Bana çok sinirli.|kelime
+wasted|sarhoş, kafası güzel|He was totally wasted last night.|Dün gece zil zurna sarhoştu.|kelime
+hammered|zil zurna sarhoş|We got hammered at the party.|Partide kafayı bulduk.|kelime
+loaded|çok zengin|Her dad is loaded.|Babası çok zengin.|kelime
+lame|sıkıcı, kötü|That joke was so lame.|O şaka çok yavandı.|kelime
+epic|efsane|That party was epic.|O parti efsaneydi.|kelime
+sick|(argo) müthiş|That trick was sick!|O hareket müthişti!|kelime
+legit|gerçek, sağlam|Is this website legit?|Bu site güvenilir mi?|kelime
+shady|şüpheli, güvenilmez|That guy looks shady.|O adam şüpheli görünüyor.|kelime
+clueless|hiçbir şeyden haberi yok|He's totally clueless.|Hiçbir şeyden haberi yok.|kelime
+cheesy|klişe, yapmacık|That movie was so cheesy.|O film çok klişeydi.|kelime
+bummed|moralim bozuk|I'm bummed I missed the show.|Konseri kaçırdığım için moralim bozuk.|kelime
+stoked|çok heyecanlı|I'm so stoked for the trip!|Gezi için çok heyecanlıyım!|kelime
+jerk|pislik, kaba herif|Don't be such a jerk.|Bu kadar kaba olma.|kelime
+loser|ezik|He's such a loser.|Tam bir ezik.|kelime
+nerd|inek, meraklı|I'm a total movie nerd.|Tam bir film meraklısıyım.|kelime
+crush|platonik aşk|I have a crush on her.|Ondan hoşlanıyorum.|kelime
+date|buluşma, randevu|I have a date tonight.|Bu akşam bir randevum var.|kelime
+ex|eski sevgili|I ran into my ex yesterday.|Dün eski sevgilime rastladım.|kelime
+roommate|ev arkadaşı|My roommate is so messy.|Ev arkadaşım çok dağınık.|kelime
+hangover|akşamdan kalmalık|I have a terrible hangover.|Berbat bir akşamdan kalmalığım var.|kelime
+rip-off|kazık|Twenty bucks for this? What a rip-off.|Bunun için yirmi dolar mı? Tam kazık.|kelime
+bucks|dolar (argo)|It costs fifty bucks.|Elli dolar tutuyor.|kelime
+a couple of|birkaç, iki üç|I'll be back in a couple of minutes.|Birkaç dakikaya dönerim.|kalip
+a bunch of|bir sürü|We have a bunch of stuff to do.|Yapacak bir sürü işimiz var.|kalip
+a little bit|birazcık|I'm a little bit nervous.|Biraz gerginim.|kalip
+respawn|yeniden doğmak (oyunda)|I'll respawn in five seconds.|Beş saniye içinde yeniden doğacağım.|kelime
+lag|gecikme, takılma|The game keeps lagging tonight.|Oyun bu akşam sürekli takılıyor.|kelime
+laggy|kasan, gecikmeli|The server is so laggy.|Sunucu fena kasıyor.|kelime
+nerf|zayıflatmak (oyunda)|They nerfed my favorite weapon.|En sevdiğim silahı zayıflattılar.|kelime
+buff|güçlendirmek (oyunda)|The healer got a huge buff.|Şifacı büyük bir güçlendirme aldı.|kelime
+grind|kasmak, durmadan tekrar etmek|I grinded all night to level up.|Seviye atlamak için bütün gece kastım.|kelime
+loot|ganimet, düşen eşya|Grab the loot before you leave.|Çıkmadan önce ganimeti topla.|kelime
+cooldown|bekleme süresi|My ultimate is on cooldown.|Ultim bekleme süresinde.|kelime
+spawn camping|doğma noktasında beklemek|Stop spawn camping, it's lame.|Doğma noktasında beklemeyi bırak, çok ucuz.|kelime
+carry the team|takımı sırtlamak|She carried the team that round.|O raundu takımı tek başına sırtladı.|kalip
+rage quit|sinirlenip oyunu bırakmak|He lost and rage quit.|Kaybedince sinirlenip oyunu bıraktı.|kalip
+GG|iyi oyundu|GG everyone, see you next match.|İyi oyundu herkese, sonraki maçta görüşürüz.|kelime
+AFK|klavye başında değil|Sorry, I was AFK for a minute.|Pardon, bir dakika başında değildim.|kelime
+patch notes|güncelleme notları|Did you read the patch notes?|Güncelleme notlarını okudun mu?|kelime
+level up|seviye atlamak|I finally leveled up!|Sonunda seviye atladım!|kalip
+boss fight|boss savaşı|This boss fight is impossible.|Bu boss savaşı imkânsız.|kelime
+side quest|yan görev|Let's skip the side quests for now.|Şimdilik yan görevleri geçelim.|kelime
+checkpoint|kayıt noktası|I died right before the checkpoint.|Kayıt noktasının hemen önünde öldüm.|kelime
+noob|acemi|Don't worry, I was a noob too.|Dert etme, ben de acemiydim.|kelime
+tryhard|aşırı kasan oyuncu|Chill, don't be such a tryhard.|Rahat ol, bu kadar kasma.|kelime
+clutch|son anda kurtarmak|That was an insane clutch!|Son anda inanılmaz kurtardın!|kelime
+teammate|takım arkadaşı|My teammates left the game.|Takım arkadaşlarım oyundan çıktı.|kelime
+matchmaking|eşleştirme|Matchmaking takes forever today.|Bugün eşleşme çok uzun sürüyor.|kelime
+ranked|dereceli (maç)|Wanna play some ranked?|Biraz dereceli atalım mı?|kelime
+queue up|sıraya girmek, maç aramak|Let's queue up together.|Beraber sıraya girelim.|kalip
+heal|iyileştirmek, can basmak|Can someone heal me?|Biri bana can basabilir mi?|kelime
+low HP|canı az|I'm low HP, cover me!|Canım az, beni koru!|kelime
+on my way|geliyorum, yoldayım|Hold on, I'm on my way.|Bekle, geliyorum.|kalip
+cover me|beni koru|Cover me, I'm going in.|Beni koru, giriyorum.|kalip
+flank|yandan dolanmak|They're trying to flank us.|Yandan dolanmaya çalışıyorlar.|kelime
+push|ilerlemek, saldırmak|Let's push the left side.|Sol taraftan ilerleyelim.|kelime
+fall back|geri çekilmek|Fall back, there are too many!|Geri çekilin, çok kalabalıklar!|kalip
+save point|kayıt noktası|Is there a save point nearby?|Yakınlarda kayıt noktası var mı?|kelime
+unlock|kilidini açmak|You unlock this skin at level 20.|Bu kostümü 20. seviyede açıyorsun.|kelime
+skin|kostüm, görünüm|I bought a new skin.|Yeni bir kostüm aldım.|kelime
+servers are down|sunucular çöktü|Can't play, the servers are down.|Oynayamıyorum, sunucular çökmüş.|cumle
+sign up|kaydolmak|Sign up with your email.|E-postanla kaydol.|kalip
+log in|giriş yapmak|I can't log in to my account.|Hesabıma giriş yapamıyorum.|kalip
+log out|çıkış yapmak|Don't forget to log out.|Çıkış yapmayı unutma.|kalip
+settings|ayarlar|You can change it in the settings.|Bunu ayarlardan değiştirebilirsin.|kelime
+update|güncelleme / güncellemek|Please update the app.|Lütfen uygulamayı güncelle.|kelime
+download|indirmek|Download the file and open it.|Dosyayı indirip aç.|kelime
+upload|yüklemek|Upload your photo here.|Fotoğrafını buraya yükle.|kelime
+terms and conditions|şartlar ve koşullar|Nobody reads the terms and conditions.|Şartlar ve koşulları kimse okumaz.|kelime
+subscribe|abone olmak|Subscribe for more videos.|Daha fazla video için abone ol.|kelime
+unsubscribe|abonelikten çıkmak|Click here to unsubscribe.|Abonelikten çıkmak için buraya tıkla.|kelime
+deadline|son teslim tarihi|The deadline is Friday.|Son teslim tarihi cuma.|kelime
+attachment|ek dosya|Check the attachment in my email.|E-postamdaki eke bak.|kelime
+feedback|geri bildirim|Thanks for your feedback.|Geri bildirimin için teşekkürler.|kelime
+troubleshoot|sorunu gidermek|Let's troubleshoot the connection.|Bağlantı sorununu çözelim.|kelime
+workaround|geçici çözüm|There's a workaround for this bug.|Bu hata için geçici bir çözüm var.|kelime
+issue|sorun, mesele|We fixed the login issue.|Giriş sorununu düzelttik.|kelime
+bug|hata (yazılım)|I found a bug in the game.|Oyunda bir hata buldum.|kelime
+requirement|gereksinim|What are the system requirements?|Sistem gereksinimleri neler?|kelime
+by default|varsayılan olarak|It's turned off by default.|Varsayılan olarak kapalı.|kalip
+optional|isteğe bağlı|This field is optional.|Bu alan isteğe bağlı.|kelime
+required|zorunlu|Your email is required.|E-posta adresin zorunlu.|kelime
+available|mevcut, müsait|The update is available now.|Güncelleme şu an mevcut.|kelime
+provide|sağlamak|Please provide your phone number.|Lütfen telefon numaranı gir.|kelime
+ensure|emin olmak, sağlamak|Ensure the device is charged.|Cihazın şarjlı olduğundan emin ol.|kelime
+however|ancak, fakat|It's cheap. However, it's slow.|Ucuz. Ancak yavaş.|kelime
+therefore|bu yüzden|It failed, therefore we restarted.|Başarısız oldu, bu yüzden yeniden başlattık.|kelime
+regarding|hakkında, ile ilgili|I have a question regarding my order.|Siparişimle ilgili bir sorum var.|kelime
+according to|-e göre|According to the docs, it's free.|Belgelere göre ücretsiz.|kalip
+instead|onun yerine|Use the app instead.|Onun yerine uygulamayı kullan.|kelime
+in order to|-mek için|Restart in order to finish the update.|Güncellemeyi bitirmek için yeniden başlat.|kalip
+as soon as possible|en kısa sürede|Please reply as soon as possible.|Lütfen en kısa sürede cevap ver.|kalip
+FYI|bilgin olsun|FYI, the meeting moved to 3.|Bilgin olsun, toplantı üçe alındı.|kelime
+ASAP|en kısa sürede|I need it ASAP.|Buna acilen ihtiyacım var.|kelime
+password|şifre|I forgot my password.|Şifremi unuttum.|kelime
+reset|sıfırlamak|Reset your password here.|Şifreni buradan sıfırla.|kelime
+account|hesap|Create a free account.|Ücretsiz bir hesap oluştur.|kelime
+profile|profil|Update your profile picture.|Profil fotoğrafını güncelle.|kelime
+notification|bildirim|Turn off notifications.|Bildirimleri kapat.|kelime
+privacy|gizlilik|Check your privacy settings.|Gizlilik ayarlarına bak.|kelime
+free trial|ücretsiz deneme|Start your free trial today.|Ücretsiz denemeni bugün başlat.|kelime
+cancel anytime|istediğin zaman iptal et|It's monthly, cancel anytime.|Aylık, istediğin zaman iptal edebilirsin.|kalip
+loading|yükleniyor|The page is still loading.|Sayfa hâlâ yükleniyor.|kelime
+error|hata|I keep getting an error.|Sürekli hata alıyorum.|kelime
+try again|tekrar dene|Something went wrong, try again.|Bir şeyler ters gitti, tekrar dene.|kalip
+screenshot|ekran görüntüsü|Send me a screenshot.|Bana bir ekran görüntüsü at.|kelime
+link|bağlantı|Click the link in the email.|E-postadaki bağlantıya tıkla.|kelime
+share|paylaşmak|Share it with your friends.|Arkadaşlarınla paylaş.|kelime
+search|aramak|Search for it on Google.|Google'da ara.|kelime
+tab|sekme|I have too many tabs open.|Çok fazla sekmem açık.|kelime
+shortcut|kısayol|What's the shortcut for copy?|Kopyalamanın kısayolu ne?|kelime
+file|dosya|Save the file first.|Önce dosyayı kaydet.|kelime
+folder|klasör|Put it in the shared folder.|Ortak klasöre koy.|kelime
+draft|taslak|I saved it as a draft.|Taslak olarak kaydettim.|kelime
+due date|son tarih|What's the due date?|Son tarih ne zaman?|kelime
+meeting|toplantı|I have a meeting at ten.|Saat onda toplantım var.|kelime
+schedule|program, planlamak|Let's schedule a call.|Bir görüşme ayarlayalım.|kelime
+reminder|hatırlatma|I'll set a reminder.|Bir hatırlatma kurarım.|kelime
+follow up|takip etmek, dönüş yapmak|I'll follow up next week.|Haftaya dönüş yaparım.|kalip
+out of office|ofis dışında|I'm out of office until Monday.|Pazartesiye kadar ofiste değilim.|kalip
+as mentioned|belirtildiği gibi|As mentioned, the office is closed.|Belirtildiği gibi ofis kapalı.|kalip
+please note|lütfen dikkat edin|Please note the new address.|Lütfen yeni adrese dikkat edin.|kalip
+in advance|şimdiden, önceden|Thanks in advance!|Şimdiden teşekkürler!|kalip
+run errands|ufak işleri halletmek|I need to run some errands.|Birkaç ufak işi halletmem lazım.|kalip
+grab groceries|market alışverişi yapmak|I'll grab groceries on the way home.|Eve dönerken market alışverişi yaparım.|kalip
+running late|gecikiyorum|Sorry, I'm running late.|Kusura bakma, biraz gecikiyorum.|kalip
+heads up|önceden haber, uyarı|Just a heads up, it's raining.|Haberin olsun, yağmur yağıyor.|kalip
+take a rain check|başka zamana ertelemek|Can I take a rain check on dinner?|Yemeği başka zamana erteleyebilir miyiz?|kalip
+appointment|randevu|I have a dentist appointment.|Dişçi randevum var.|kelime
+reservation|rezervasyon|I made a reservation for two.|İki kişilik rezervasyon yaptım.|kelime
+refund|para iadesi|Can I get a refund?|Paramı geri alabilir miyim?|kelime
+receipt|fiş, makbuz|Keep the receipt.|Fişi sakla.|kelime
+check in|giriş yapmak (otel vb.)|We can check in at 2 pm.|Saat ikide otele giriş yapabiliriz.|kalip
+checkout|ödeme adımı, kasa|Add it to your cart and go to checkout.|Sepete ekle ve ödemeye geç.|kelime
+to go|paket (götürmek için)|One coffee to go, please.|Bir kahve, paket lütfen.|kalip
+for here|burada (yemek için)|For here or to go?|Burada mı, paket mi?|kalip
+the bill|hesap|Can we get the bill, please?|Hesabı alabilir miyiz lütfen?|kalip
+tip|bahşiş|Don't forget the tip.|Bahşişi unutma.|kelime
+on sale|indirimde|These shoes are on sale.|Bu ayakkabılar indirimde.|kalip
+out of stock|stokta yok|Sorry, it's out of stock.|Kusura bakmayın, stokta kalmadı.|kalip
+rush hour|iş çıkış saati, trafik|Avoid the subway at rush hour.|İş çıkış saatinde metroya binme.|kelime
+commute|işe gidip gelmek|My commute takes an hour.|İşe gidip gelmem bir saat sürüyor.|kelime
+day off|izin günü|I'm taking a day off tomorrow.|Yarın izin alıyorum.|kelime
+weekend plans|hafta sonu planları|Any weekend plans?|Hafta sonu için bir planın var mı?|kelime
+sleep in|geç kalkmak|I'm gonna sleep in on Saturday.|Cumartesi geç kalkacağım.|kalip
+stay up|geç yatmak|I stayed up too late.|Çok geç yattım.|kalip
+work from home|evden çalışmak|I work from home on Fridays.|Cumaları evden çalışıyorum.|kalip
+pick you up|seni almak (arabayla)|I'll pick you up at eight.|Seni sekizde alırım.|kalip
+drop you off|seni bırakmak|I can drop you off at school.|Seni okula bırakabilirim.|kalip
+on the way|yolda|I'm on the way, five minutes.|Yoldayım, beş dakikaya oradayım.|kalip
+no rush at all|hiç acelesi yok|Reply whenever, no rush at all.|Ne zaman istersen cevap ver, hiç acelesi yok.|kalip
+what's the plan?|plan ne?|So, what's the plan for tonight?|Eee, bu akşam plan ne?|cumle
+sounds like a plan|anlaştık, iyi plan|Movie at nine? Sounds like a plan.|Dokuzda film mi? Anlaştık.|cumle
+I'll let you know|sana haber veririm|I'll let you know tomorrow.|Yarın sana haber veririm.|cumle
+keep me posted|beni haberdar et|Keep me posted on the results.|Sonuçlardan beni haberdar et.|kalip
+get back to you|sana dönüş yapmak|I'll get back to you soon.|Sana en kısa sürede dönerim.|kalip
+hang out later|sonra takılmak|Wanna hang out later?|Sonra takılmak ister misin?|kalip
+grab a coffee|kahve içmek|Let's grab a coffee sometime.|Bir ara kahve içelim.|kalip
+I'm full|doydum|No more, thanks. I'm full.|Yeter, teşekkürler. Doydum.|cumle
+leftovers|artık yemek|We're having leftovers tonight.|Bu akşam dünden kalanları yiyoruz.|kelime
+chores|ev işleri|I hate doing chores.|Ev işlerinden nefret ediyorum.|kelime
+laundry|çamaşır|I have to do the laundry.|Çamaşır yıkamam lazım.|kelime
+do the dishes|bulaşık yıkamak|It's your turn to do the dishes.|Bulaşık sırası sende.|kalip
+take out the trash|çöpü çıkarmak|Can you take out the trash?|Çöpü çıkarabilir misin?|kalip
+rent|kira|The rent is due on the first.|Kira ayın birinde ödeniyor.|kelime
+bills|faturalar|I paid all the bills.|Bütün faturaları ödedim.|kelime
+budget|bütçe|We're on a tight budget.|Bütçemiz çok kısıtlı.|kelime
+save up|para biriktirmek|I'm saving up for a new laptop.|Yeni bir laptop için para biriktiriyorum.|kalip
+afford|(parası) yetmek|I can't afford that.|Ona param yetmez.|kelime
+worth it|değer|It's expensive, but worth it.|Pahalı ama değer.|kalip
+not worth it|değmez|Trust me, it's not worth it.|Güven bana, değmez.|kalip
+how much is it?|ne kadar?|How much is it for two?|İki kişi için ne kadar?|cumle
+How have you been?|Nasılsın, ne var ne yok?|Hey, long time! How have you been?|Hey, görüşmeyeli uzun zaman oldu! Nasılsın, ne var ne yok?|cumle
+What have you been up to?|Bu aralar neler yapıyorsun?|So, what have you been up to lately?|Eee, bu aralar neler yapıyorsun?|cumle
+Nice to meet you.|Tanıştığımıza memnun oldum.|Hi, I'm Alex. Nice to meet you.|Selam, ben Alex. Tanıştığımıza memnun oldum.|cumle
+It was nice talking to you.|Seninle konuşmak güzeldi.|Anyway, I gotta run. It was nice talking to you.|Neyse, kaçmam lazım. Seninle konuşmak güzeldi.|cumle
+Say hi to your mom for me.|Annene benden selam söyle.|See you soon! Say hi to your mom for me.|Görüşürüz! Annene benden selam söyle.|cumle
+I'll see you tomorrow.|Yarın görüşürüz.|Okay, I'll see you tomorrow. Don't be late!|Tamam, yarın görüşürüz. Geç kalma!|cumle
+Have a good one.|İyi günler, kolay gelsin.|Thanks for your help. Have a good one!|Yardımın için sağ ol. İyi günler!|cumle
+How was your day?|Günün nasıl geçti?|Hey, you're home! How was your day?|Hey, eve gelmişsin! Günün nasıl geçti?|cumle
+What do you do for a living?|Ne iş yapıyorsun?|So, what do you do for a living?|Peki, ne iş yapıyorsun?|cumle
+Where are you from?|Nerelisin?|Your accent is cool. Where are you from?|Aksanın çok hoş. Nerelisin?|cumle
+Can you give me a hand?|Bana bir el atar mısın?|This box is heavy. Can you give me a hand?|Bu kutu ağır. Bana bir el atar mısın?|cumle
+Can you do me a favor?|Bana bir iyilik yapar mısın?|Can you do me a favor and feed my cat?|Bana bir iyilik yapıp kedimi besler misin?|cumle
+Could you say that again?|Tekrar söyler misin?|Sorry, it's loud here. Could you say that again?|Pardon, burası gürültülü. Tekrar söyler misin?|cumle
+Could you speak a little slower?|Biraz daha yavaş konuşur musun?|Sorry, could you speak a little slower?|Pardon, biraz daha yavaş konuşur musun?|cumle
+What do you mean?|Ne demek istiyorsun?|What do you mean? I don't get it.|Ne demek istiyorsun? Anlamadım.|cumle
+How do you say this in English?|Bunu İngilizce nasıl söylersin?|Wait, how do you say this in English?|Dur, bunu İngilizce nasıl söylersin?|cumle
+Do you mind if I sit here?|Buraya oturmamın sakıncası var mı?|Excuse me, do you mind if I sit here?|Afedersiniz, buraya oturmamın sakıncası var mı?|cumle
+Can I ask you something?|Sana bir şey sorabilir miyim?|Hey, can I ask you something? It's kind of personal.|Hey, sana bir şey sorabilir miyim? Biraz kişisel.|cumle
+Let me know if you need anything.|Bir şeye ihtiyacın olursa haber ver.|I'm right next door. Let me know if you need anything.|Hemen yan kapıdayım. Bir şeye ihtiyacın olursa haber ver.|cumle
+I'd really appreciate it.|Çok sevinirim, minnettar olurum.|If you could help me move, I'd really appreciate it.|Taşınmama yardım edersen çok sevinirim.|cumle
+Thanks for having me.|Beni ağırladığın için teşekkürler.|Dinner was amazing. Thanks for having me!|Yemek harikaydı. Beni ağırladığın için teşekkürler!|cumle
+I can't thank you enough.|Sana ne kadar teşekkür etsem az.|You saved my life. I can't thank you enough.|Hayatımı kurtardın. Sana ne kadar teşekkür etsem az.|cumle
+I'll take care of it.|Ben hallederim.|Don't worry about the tickets. I'll take care of it.|Biletleri dert etme. Ben hallederim.|cumle
+I'm so happy for you.|Senin adına çok sevindim.|You got the job? I'm so happy for you!|İşi aldın mı? Senin adına çok sevindim!|cumle
+I'm sorry to hear that.|Buna çok üzüldüm.|Your dog is sick? I'm sorry to hear that.|Köpeğin hasta mı? Buna çok üzüldüm.|cumle
+I can't believe it.|İnanamıyorum.|We won? I can't believe it!|Kazandık mı? İnanamıyorum!|cumle
+I'm not in the mood.|Hiç havamda değilim.|Let's not go out tonight. I'm not in the mood.|Bu akşam dışarı çıkmayalım. Hiç havamda değilim.|cumle
+I'm so tired of this.|Bundan bıktım artık.|The printer broke again. I'm so tired of this.|Yazıcı yine bozuldu. Bundan bıktım artık.|cumle
+It drives me crazy.|Beni deli ediyor.|He's always late. It drives me crazy.|Hep geç kalıyor. Beni deli ediyor.|cumle
+I'm proud of you.|Seninle gurur duyuyorum.|You finished the marathon? I'm proud of you!|Maratonu bitirdin mi? Seninle gurur duyuyorum!|cumle
+That's so sweet of you.|Ne kadar naziksin.|You brought me soup? That's so sweet of you.|Bana çorba mı getirdin? Ne kadar naziksin.|cumle
+I didn't see that coming.|Bunu hiç beklemiyordum.|They broke up? Wow, I didn't see that coming.|Ayrıldılar mı? Vay, bunu hiç beklemiyordum.|cumle
+You're making me nervous.|Beni geriyorsun.|Stop staring at me. You're making me nervous.|Bana bakıp durma. Beni geriyorsun.|cumle
+I feel much better now.|Şimdi çok daha iyiyim.|Thanks for the tea. I feel much better now.|Çay için sağ ol. Şimdi çok daha iyiyim.|cumle
+I'm kind of busy right now.|Şu an biraz meşgulüm.|Can I call you back? I'm kind of busy right now.|Seni sonra arayabilir miyim? Şu an biraz meşgulüm.|cumle
+I miss you.|Seni özledim.|It's been months. I miss you so much.|Aylar oldu. Seni çok özledim.|cumle
+I'm worried about you.|Senin için endişeleniyorum.|You haven't eaten all day. I'm worried about you.|Bütün gün bir şey yemedin. Senin için endişeleniyorum.|cumle
+I'm really sorry.|Gerçekten çok özür dilerim.|I'm really sorry, I forgot your birthday.|Gerçekten çok özür dilerim, doğum gününü unuttum.|cumle
+It's not that bad.|O kadar da kötü değil.|Relax, it's not that bad. We can fix it.|Rahatla, o kadar da kötü değil. Düzeltebiliriz.|cumle
+It's getting late.|Geç oluyor.|It's getting late. We should head home.|Geç oluyor. Eve gitsek iyi olur.|cumle
+I was just kidding.|Sadece şaka yapıyordum.|Relax, I was just kidding!|Rahatla, sadece şaka yapıyordum!|cumle
+You can't be serious.|Ciddi olamazsın.|You spent all your money? You can't be serious.|Bütün paranı mı harcadın? Ciddi olamazsın.|cumle
+Are you free tonight?|Bu akşam boş musun?|Are you free tonight? Let's grab dinner.|Bu akşam boş musun? Hadi bir şeyler yiyelim.|cumle
+What time works for you?|Sana hangi saat uyar?|Let's meet tomorrow. What time works for you?|Yarın buluşalım. Sana hangi saat uyar?|cumle
+Let's meet at the usual place.|Her zamanki yerde buluşalım.|Let's meet at the usual place at seven.|Saat yedide her zamanki yerde buluşalım.|cumle
+I'll be there in ten minutes.|On dakikaya oradayım.|Traffic is bad, but I'll be there in ten minutes.|Trafik kötü ama on dakikaya oradayım.|cumle
+Something came up.|Bir işim çıktı.|Sorry, I can't come tonight. Something came up.|Kusura bakma, bu akşam gelemiyorum. Bir işim çıktı.|cumle
+Can we do it another time?|Başka zaman yapsak olur mu?|I'm exhausted. Can we do it another time?|Çok yorgunum. Başka zaman yapsak olur mu?|cumle
+Count me in.|Ben de varım, beni de say.|A road trip? Count me in!|Yolculuk mu? Ben de varım!|cumle
+I can't make it.|Gelemeyeceğim, yetişemeyeceğim.|Sorry, I can't make it to the party.|Kusura bakma, partiye gelemeyeceğim.|cumle
+What should we do this weekend?|Bu hafta sonu ne yapalım?|What should we do this weekend? Movies?|Bu hafta sonu ne yapalım? Sinema?|cumle
+Let's play it by ear.|Duruma göre bakarız.|I don't know the plan yet. Let's play it by ear.|Planı henüz bilmiyorum. Duruma göre bakarız.|cumle
+Are we still on for tomorrow?|Yarınki plan hâlâ geçerli mi?|Hey, are we still on for tomorrow?|Hey, yarınki plan hâlâ geçerli mi?|cumle
+Text me when you get home.|Eve varınca mesaj at.|Be careful. Text me when you get home.|Dikkatli ol. Eve varınca mesaj at.|cumle
+Don't wait up for me.|Beni beklemeden yat.|I'll be home late. Don't wait up for me.|Eve geç geleceğim. Beni beklemeden yat.|cumle
+Can I get the check, please?|Hesabı alabilir miyim?|Excuse me, can I get the check, please?|Afedersiniz, hesabı alabilir miyim?|cumle
+I'll have the same.|Ben de aynısından alayım.|That looks good. I'll have the same.|O güzel görünüyor. Ben de aynısından alayım.|cumle
+Can I get a coffee to go?|Paket bir kahve alabilir miyim?|Hi, can I get a large coffee to go?|Merhaba, büyük boy paket bir kahve alabilir miyim?|cumle
+Is this seat taken?|Bu koltuk dolu mu?|Excuse me, is this seat taken?|Afedersiniz, bu koltuk dolu mu?|cumle
+Do you take credit cards?|Kredi kartı geçiyor mu?|Do you take credit cards, or is it cash only?|Kredi kartı geçiyor mu, yoksa sadece nakit mi?|cumle
+Keep the change.|Üstü kalsın.|Here's twenty. Keep the change.|Buyurun yirmi. Üstü kalsın.|cumle
+I'm allergic to nuts.|Kuruyemişe alerjim var.|Does this have peanuts? I'm allergic to nuts.|Bunda yer fıstığı var mı? Kuruyemişe alerjim var.|cumle
+Can I try this on?|Bunu deneyebilir miyim?|I like this jacket. Can I try this on?|Bu ceketi beğendim. Deneyebilir miyim?|cumle
+Do you have this in a smaller size?|Bunun küçük bedeni var mı?|It's too big. Do you have this in a smaller size?|Çok büyük. Bunun küçük bedeni var mı?|cumle
+It's too expensive for me.|Benim için çok pahalı.|I love it, but it's too expensive for me.|Bayıldım ama benim için çok pahalı.|cumle
+Where's the restroom?|Tuvalet nerede?|Excuse me, where's the restroom?|Afedersiniz, tuvalet nerede?|cumle
+Can we get a table for two?|İki kişilik bir masa alabilir miyiz?|Hi, can we get a table for two?|Merhaba, iki kişilik bir masa alabilir miyiz?|cumle
+What do you recommend?|Ne önerirsiniz?|It's my first time here. What do you recommend?|Buraya ilk gelişim. Ne önerirsiniz?|cumle
+This isn't what I ordered.|Bu benim sipariş ettiğim şey değil.|Sorry, this isn't what I ordered.|Pardon, bu benim sipariş ettiğim şey değil.|cumle
+I'm gonna take a shower.|Duş alacağım.|I'm gonna take a quick shower.|Hızlıca bir duş alacağım.|cumle
+Did you lock the door?|Kapıyı kilitledin mi?|Wait, did you lock the door?|Dur, kapıyı kilitledin mi?|cumle
+We're out of milk.|Süt bitmiş.|We're out of milk. Can you grab some?|Süt bitmiş. Biraz alabilir misin?|cumle
+What's for dinner?|Akşam yemeğinde ne var?|I'm starving. What's for dinner?|Açlıktan ölüyorum. Akşam yemeğinde ne var?|cumle
+Can you turn it down?|Sesini kısar mısın?|The TV is too loud. Can you turn it down?|Televizyon çok yüksek. Sesini kısar mısın?|cumle
+I overslept.|Uyuyakaldım.|Sorry I'm late, I overslept.|Geç kaldığım için kusura bakma, uyuyakaldım.|cumle
+My phone is dying.|Telefonumun şarjı bitiyor.|Can I borrow your charger? My phone is dying.|Şarj aletini ödünç alabilir miyim? Telefonumun şarjı bitiyor.|cumle
+I can't find my keys.|Anahtarlarımı bulamıyorum.|Have you seen them? I can't find my keys.|Gördün mü? Anahtarlarımı bulamıyorum.|cumle
+It's your turn.|Sıra sende.|I did the dishes yesterday. It's your turn.|Dün bulaşıkları ben yıkadım. Sıra sende.|cumle
+Who's gonna clean this up?|Bunu kim temizleyecek?|Great party, but who's gonna clean this up?|Parti harikaydı ama bunu kim temizleyecek?|cumle
+I need some fresh air.|Biraz temiz havaya ihtiyacım var.|It's so stuffy in here. I need some fresh air.|İçerisi çok havasız. Biraz temiz havaya ihtiyacım var.|cumle
+I'm going to bed.|Ben yatıyorum.|Good night, I'm going to bed.|İyi geceler, ben yatıyorum.|cumle
+Did you sleep well?|İyi uyudun mu?|Morning! Did you sleep well?|Günaydın! İyi uyudun mu?|cumle
+I'll get back to you on that.|Bu konuda sana dönerim.|Good question. I'll get back to you on that.|Güzel soru. Bu konuda sana dönerim.|cumle
+Can we reschedule?|Başka bir zamana alabilir miyiz?|Something came up. Can we reschedule?|Bir işim çıktı. Başka bir zamana alabilir miyiz?|cumle
+Let's take a short break.|Kısa bir mola verelim.|We've been at it for hours. Let's take a short break.|Saatlerdir uğraşıyoruz. Kısa bir mola verelim.|cumle
+I'm running a bit late.|Biraz gecikiyorum.|Start without me, I'm running a bit late.|Bensiz başlayın, biraz gecikiyorum.|cumle
+Can you send me the file?|Dosyayı bana gönderebilir misin?|Can you send me the file before the meeting?|Toplantıdan önce dosyayı bana gönderebilir misin?|cumle
+I'm working on it.|Üzerinde çalışıyorum.|The report? Don't worry, I'm working on it.|Rapor mu? Merak etme, üzerinde çalışıyorum.|cumle
+Does that make sense?|Anlaşılır mı?|So that's the plan. Does that make sense?|Plan bu. Anlaşılır mı?|cumle
+Let's get started.|Hadi başlayalım.|Everyone's here, so let's get started.|Herkes burada, hadi başlayalım.|cumle
+I didn't get your email.|E-postanı almadım.|Did you send it? I didn't get your email.|Gönderdin mi? E-postanı almadım.|cumle
+Sorry, I was on mute.|Pardon, mikrofonum kapalıydı.|Sorry, I was on mute. Can you hear me now?|Pardon, mikrofonum kapalıydı. Şimdi duyuyor musun?|cumle
+You're breaking up.|Sesin kesik kesik geliyor.|Hello? You're breaking up. Can you call me back?|Alo? Sesin kesik kesik geliyor. Beni geri arar mısın?|cumle
+Can you hear me?|Sesimi duyabiliyor musun?|Hello? Can you hear me?|Alo? Sesimi duyabiliyor musun?|cumle
+I have a lot on my plate.|İşim başımdan aşkın.|I can't help this week. I have a lot on my plate.|Bu hafta yardım edemem. İşim başımdan aşkın.|cumle
+What do you think?|Sen ne düşünüyorsun?|Pizza or sushi? What do you think?|Pizza mı suşi mi? Sen ne düşünüyorsun?|cumle
+I couldn't agree more.|Sonuna kadar katılıyorum.|You're right. I couldn't agree more.|Haklısın. Sonuna kadar katılıyorum.|cumle
+I'm not so sure about that.|Ondan pek emin değilim.|It'll be easy? I'm not so sure about that.|Kolay mı olacak? Ondan pek emin değilim.|cumle
+I see what you mean.|Ne demek istediğini anlıyorum.|I see what you mean, but I still disagree.|Ne demek istediğini anlıyorum ama yine de katılmıyorum.|cumle
+That's a good point.|Güzel bir noktaya değindin.|Hmm, that's a good point. I didn't think of that.|Hmm, güzel bir noktaya değindin. Bunu düşünmemiştim.|cumle
+It depends.|Duruma bağlı.|Will I go? It depends on the weather.|Gidecek miyim? Havaya bağlı.|cumle
+I changed my mind.|Fikrimi değiştirdim.|Actually, I changed my mind. Let's stay home.|Aslında fikrimi değiştirdim. Evde kalalım.|cumle
+Let me think about it.|Bir düşüneyim.|Sounds interesting. Let me think about it.|Kulağa ilginç geliyor. Bir düşüneyim.|cumle
+I'm not sure yet.|Henüz emin değilim.|Am I coming? I'm not sure yet.|Geliyor muyum? Henüz emin değilim.|cumle
+Why didn't you tell me?|Neden bana söylemedin?|You quit your job? Why didn't you tell me?|İşi mi bıraktın? Neden bana söylemedin?|cumle
+What happened?|Ne oldu?|You look upset. What happened?|Üzgün görünüyorsun. Ne oldu?|cumle
+Are you okay?|İyi misin?|You fell pretty hard. Are you okay?|Fena düştün. İyi misin?|cumle
+Is everything all right?|Her şey yolunda mı?|You've been quiet all day. Is everything all right?|Bütün gün sessizdin. Her şey yolunda mı?|cumle
+I'll think of something.|Bir yolunu bulurum.|Don't worry, I'll think of something.|Merak etme, bir yolunu bulurum.|cumle
+You'll get used to it.|Alışırsın.|The first week is hard, but you'll get used to it.|İlk hafta zor ama alışırsın.|cumle
+It's easier said than done.|Söylemesi kolay.|Just relax? It's easier said than done.|Rahatla mı? Söylemesi kolay.|cumle
+What's wrong with you?|Senin derdin ne?|Why are you yelling? What's wrong with you?|Neden bağırıyorsun? Senin derdin ne?|cumle
+Mind if I join you?|Size katılabilir miyim?|That looks fun. Mind if I join you?|Eğlenceli görünüyor. Size katılabilir miyim?|cumle
+Take it or leave it.|İster al ister alma.|Fifty bucks, final offer. Take it or leave it.|Elli dolar, son teklif. İster al ister alma.|cumle
+I'll keep that in mind.|Bunu aklımda tutarım.|Thanks for the tip. I'll keep that in mind.|Tavsiye için sağ ol. Aklımda tutarım.|cumle
+Can you send me the link?|Linki bana atar mısın?|That video sounds funny. Can you send me the link?|O video komik görünüyor. Linki bana atar mısın?|cumle
+My internet is so slow today.|İnternetim bugün çok yavaş.|Sorry for the lag, my internet is so slow today.|Gecikme için kusura bakma, internetim bugün çok yavaş.|cumle
+Did you see my message?|Mesajımı gördün mü?|Hey, did you see my message?|Hey, mesajımı gördün mü?|cumle
+Wanna play a round?|Bir el oynamak ister misin?|I'm bored. Wanna play a round?|Canım sıkıldı. Bir el oynamak ister misin?|cumle
+Wait for me, I'm reloading.|Bekle, şarjör değiştiriyorum.|Don't push yet! Wait for me, I'm reloading.|Daha ilerleme! Bekle, şarjör değiştiriyorum.|cumle
+We almost had them.|Az kalsın yeniyorduk.|Ugh, so close! We almost had them.|Of, çok yakındı! Az kalsın yeniyorduk.|cumle
+One more game, then I'm done.|Bir oyun daha, sonra bırakıyorum.|Okay, one more game, then I'm done.|Tamam, bir oyun daha, sonra bırakıyorum.|cumle
+Turn on your mic.|Mikrofonunu aç.|We can't hear you. Turn on your mic.|Seni duyamıyoruz. Mikrofonunu aç.|cumle
+Can you share your screen?|Ekranını paylaşabilir misin?|I can't see it. Can you share your screen?|Göremiyorum. Ekranını paylaşabilir misin?|cumle
+Did you try restarting it?|Yeniden başlatmayı denedin mi?|It froze again? Did you try restarting it?|Yine mi dondu? Yeniden başlatmayı denedin mi?|cumle
+literally|resmen, kelimenin tam anlamıyla|I literally just got here.|Resmen daha yeni geldim.|kelime
+honestly|açıkçası|Honestly, I don't care.|Açıkçası umurumda değil.|kelime
+definitely|kesinlikle|I'm definitely coming tonight.|Bu akşam kesinlikle geliyorum.|kelime
+probably|muhtemelen|It'll probably rain later.|Sonra muhtemelen yağmur yağar.|kelime
+obviously|belli ki, tabii ki|Obviously, she's mad at me.|Belli ki bana kızgın.|kelime
+apparently|anlaşılan, söylenene göre|Apparently, the store is closed today.|Anlaşılan dükkân bugün kapalı.|kelime
+eventually|eninde sonunda|You'll get it eventually.|Eninde sonunda anlarsın.|kelime
+kinda|biraz, bir nevi|I'm kinda tired.|Biraz yorgunum.|kelime
+super|çok, aşırı|It's super easy.|Çok kolay.|kelime
+gimme|ver bana (give me)|Gimme a second.|Bana bir saniye ver.|kelime
+lemme|izin ver (let me)|Lemme see that.|Şuna bir bakayım.|kelime
+y'all|hepiniz|Are y'all coming tonight?|Bu akşam hepiniz geliyor musunuz?|kelime
+bro|kanka|Bro, you have to see this.|Kanka, bunu görmen lazım.|kelime
+bestie|en yakın arkadaş|Me and my bestie went shopping.|En yakın arkadaşımla alışverişe gittik.|kelime
+exhausted|bitkin, çok yorgun|I'm exhausted after that hike.|O yürüyüşten sonra bitkinim.|kelime
+starving|açlıktan ölmek üzere|Let's eat, I'm starving.|Hadi yiyelim, açlıktan ölüyorum.|kelime
+upset|üzgün, kırgın|Are you upset with me?|Bana kırgın mısın?|kelime
+confused|kafası karışık|I'm a little confused.|Kafam biraz karıştı.|kelime
+embarrassed|mahcup, utanmış|I was so embarrassed.|Çok utandım.|kelime
+relieved|rahatlamış|I'm so relieved it's over.|Bittiğine çok rahatladım.|kelime
+jealous|kıskanç|Are you jealous?|Kıskandın mı?|kelime
+nervous|gergin|I'm nervous about the interview.|Mülakat için gerginim.|kelime
+excited|heyecanlı|I'm so excited for the trip!|Gezi için çok heyecanlıyım!|kelime
+bored|canı sıkılmış|I'm bored. Let's do something.|Canım sıkıldı. Bir şey yapalım.|kelime
+annoying|sinir bozucu|That noise is so annoying.|O ses çok sinir bozucu.|kelime
+hilarious|çok komik|That movie was hilarious.|O film çok komikti.|kelime
+ridiculous|saçma|This price is ridiculous.|Bu fiyat saçma.|kelime
+gorgeous|çok güzel, muhteşem|The view is gorgeous.|Manzara muhteşem.|kelime
+cozy|sıcacık, rahat|This café is so cozy.|Bu kafe çok sıcacık.|kelime
+fancy|şık, lüks|We went to a fancy restaurant.|Lüks bir restorana gittik.|kelime
+messy|dağınık|Sorry, my room is messy.|Kusura bakma, odam dağınık.|kelime
+picky|seçici, titiz|My son is a picky eater.|Oğlum yemek konusunda çok seçici.|kelime
+nosy|meraklı, burnunu sokan|Don't be so nosy.|Bu kadar meraklı olma.|kelime
+clumsy|sakar|I'm so clumsy, I dropped it again.|Çok sakarım, yine düşürdüm.|kelime
+grumpy|huysuz|He's always grumpy in the morning.|Sabahları hep huysuzdur.|kelime
+moody|aksi, dengesiz|She's been moody all week.|Bütün hafta aksiydi.|kelime
+tipsy|çakırkeyif|I'm a little tipsy.|Biraz çakırkeyifim.|kelime
+pricey|pahalıca|That place is a bit pricey.|Orası biraz pahalı.|kelime
+handy|kullanışlı|This app is really handy.|Bu uygulama gerçekten kullanışlı.|kelime
+random|alakasız, rastgele|That was so random.|Bu çok alakasızdı.|kelime
+cringe|utanç verici|That video was so cringe.|O video çok utanç vericiydi.|kelime
+vibe|hava, atmosfer|I love the vibe here.|Buranın havasına bayılıyorum.|kelime
+sus|şüpheli (argo)|That guy is acting kinda sus.|O adam biraz şüpheli davranıyor.|kelime
+lowkey|içten içe, biraz|I lowkey want to stay home.|İçten içe evde kalmak istiyorum.|kelime
+salty|bozulmuş, alınmış|He's still salty about losing.|Kaybettiği için hâlâ bozuk.|kelime
+ghost|birden yazmayı kesmek|She ghosted me after our date.|Buluşmamızdan sonra bana yazmayı kesti.|kelime
+binge|bir oturuşta izlemek|I binged the whole series.|Bütün diziyi bir oturuşta izledim.|kelime
+spoiler|sürprizi bozan bilgi|No spoilers, I haven't seen it yet!|Spoiler verme, daha izlemedim!|kelime
+overrated|abartılmış|Honestly, that movie is overrated.|Açıkçası o film abartılıyor.|kelime
+underrated|hak ettiği değeri görmeyen|This song is so underrated.|Bu şarkı hak ettiği değeri görmüyor.|kelime
+obsessed|kafayı takmış, bayılan|I'm obsessed with this show.|Bu diziye kafayı taktım.|kelime
+hype|heyecan, abartılı ilgi|Is it worth the hype?|Bu kadar heyecana değer mi?|kelime
+flex|hava atmak|He's just flexing his new car.|Yeni arabasıyla hava atıyor.|kelime
+hangry|açlıktan sinirli|Feed me before I get hangry.|Açlıktan sinirlenmeden beni doyur.|kelime
+overthink|fazla kafaya takmak|Don't overthink it.|Fazla kafaya takma.|kelime
+procrastinate|işi ertelemek|Stop procrastinating and start.|Ertelemeyi bırak da başla.|kelime
+nap|şekerleme, kısa uyku|I need a quick nap.|Kısa bir şekerleme yapmam lazım.|kelime
+snack|atıştırmalık|Want a snack?|Atıştırmalık ister misin?|kelime
+takeout|paket yemek|Let's just get takeout tonight.|Bu akşam paket yemek söyleyelim.|kelime
+charger|şarj aleti|Can I borrow your charger?|Şarj aletini ödünç alabilir miyim?|kelime
+selfie|özçekim|Let's take a selfie!|Hadi bir selfie çekelim!|kelime
+deal-breaker|kabul edilemez şey|Smoking is a deal-breaker for me.|Sigara içmek benim için kabul edilemez.|kelime

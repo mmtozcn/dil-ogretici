@@ -5,6 +5,13 @@ struct SettingsPane: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
+            section("Sorular") {
+                Picker("Soru türü", selection: $app.quizMode) {
+                    ForEach(QuizMode.allCases) { Text($0.title).tag($0) }
+                }
+                Text("Quiz, açılır pencere ve menü çubuğundaki kelime bu türden gelir.")
+                    .font(.system(size: 10)).foregroundStyle(Theme.text3)
+            }
             section("Menü çubuğu") {
                 Picker("Göster", selection: $app.menuBarMode) {
                     ForEach(MacAppState.MenuBarMode.allCases) { Text($0.title).tag($0) }

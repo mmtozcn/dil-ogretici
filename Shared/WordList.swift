@@ -5,10 +5,11 @@ enum WordList {
     /// Etkin liste (kullanıcının yapıştırdığı liste ya da varsayılan). Bkz. WordStore.
     static var all: [Word] { WordStore.current }
 
-    /// Uygulamayla gelen varsayılan liste: ilk 80 kalıp + WordListMore.swift + WordListEveryday.swift.
+    /// Uygulamayla gelen varsayılan liste: ilk 80 kalıp + WordListMore.swift + WordListEveryday.swift + WordListSentences.swift.
     static let builtIn: [Word] = {
         var seen = Set<String>()
-        return (starter + WordListParser.parse(moreText).words + WordListParser.parse(everydayText).words)
+        return (starter + WordListParser.parse(moreText).words + WordListParser.parse(everydayText).words
+         + WordListParser.parse(sentencesText).words)
             .filter { seen.insert($0.english.lowercased()).inserted }
             .map { word in
                 var w = word

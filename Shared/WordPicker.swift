@@ -10,9 +10,11 @@ enum WordPicker {
         return Double(s.wrong + 1) * 3 / Double(s.correct + 1)
     }
 
-    static func pick<G: RandomNumberGenerator>(stats: [String: WordStat], avoiding recent: [String],
+    /// Seçilen soru türüne (QuizMode) uyan öğeler.
+    static func pool() -> [Word] { QuizMode.current.filter(WordList.all) }
+
+    static func pick<G: RandomNumberGenerator>(from words: [Word], stats: [String: WordStat], avoiding recent: [String],
                                                using rng: inout G) -> Word {
-        let words = WordList.all
         guard !words.isEmpty else { return WordList.fallback }
         let avoid = Set(recent.suffix(min(10, words.count / 2)))
         var pool = words.filter { !avoid.contains($0.english) }
@@ -32,7 +34,7 @@ enum WordPicker {
     /// Uygulama ve quiz widget'ı için: rastgele seç ve "son gösterilenler"e ekle.
     static func next() -> Word {
         var rng = SystemRandomNumberGenerator()
-        let word = pick(stats: WordStats.all(), avoiding: WordStats.recent, using: &rng)
+        let word = pick(from: pool(), stats: WordStats.all(), avoiding: WordStats.recent, using: &rng)
         WordStats.markShown(word)
         return word
     }
@@ -41,11 +43,12 @@ enum WordPicker {
     static func sequence(count: Int, seed: UInt64) -> [Word] {
         var rng = SplitMix64(seed: seed)
         let stats = WordStats.all()
+        let words = pool()
         var recent: [String] = []
         var result: [Word] = []
         result.reserveCapacity(count)
         for _ in 0..<max(0, count) {
-            let word = pick(stats: stats, avoiding: recent, using: &rng)
+            let word = pick(from: words, stats: stats, avoiding: recent, using: &rng)
             result.append(word)
             recent.append(word.english)
         }

@@ -238,7 +238,7 @@ public class QuizService extends Service {
         row.setGravity(Gravity.CENTER);
         for (int i = 0; i < 2; i++) {
             Button b = bigButton("", 26);
-            LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(dp(330), dp(96));
+            LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(dp(400), dp(96));
             lp.leftMargin = lp.rightMargin = dp(12);
             row.addView(b, lp);
             options[i] = b;
@@ -287,10 +287,15 @@ public class QuizService extends Service {
         current = q;
         answered = false;
 
-        progress.setText("Soru " + (index + 1) + " / " + ROUND + "  ·  Bu ne demek?");
+        boolean sentence = "cumle".equals(q.word.kind);
+        progress.setText("Soru " + (index + 1) + " / " + ROUND + "  ·  " + (sentence ? "Bu cümle ne demek?" : "Bu ne demek?"));
+        int len = q.word.english.length();
+        word.setTextSize(len > 30 ? 36 : len > 18 ? 46 : 64);
         word.setText(q.word.english);
+        int longest = Math.max(q.options[0].length(), q.options[1].length());
         for (int i = 0; i < 2; i++) {
             options[i].setTag(null);
+            options[i].setTextSize(longest > 34 ? 16 : longest > 22 ? 19 : 26);
             options[i].setText(q.options[i]);
             options[i].setBackground(rounded(BTN, BTN_LINE));
             options[i].setVisibility(View.VISIBLE);
@@ -341,6 +346,7 @@ public class QuizService extends Service {
         speaker.stop();
         index = -1;
         progress.setText("Tur bitti");
+        word.setTextSize(64);
         word.setText(score + " / " + ROUND + " doğru");
         for (Button b : options) b.setVisibility(View.GONE);
         listen.setVisibility(View.GONE);

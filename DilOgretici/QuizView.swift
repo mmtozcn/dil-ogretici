@@ -14,6 +14,9 @@ struct QuizView: View {
                 header
                     .padding(.horizontal, 20)
 
+                modePicker
+                    .padding(.horizontal, 20)
+
                 Spacer(minLength: 0)
 
                 VStack(spacing: 18) {
@@ -89,6 +92,35 @@ struct QuizView: View {
         .background(Capsule().fill(Theme.card))
         .overlay(Capsule().strokeBorder(Theme.hairline))
         .shadow(color: Theme.shadow, radius: 6, y: 2)
+    }
+
+    // MARK: Soru türü seçimi
+
+    private var modePicker: some View {
+        HStack(spacing: 6) {
+            ForEach(QuizMode.allCases) { mode in
+                let selected = model.mode == mode
+                Button {
+                    withAnimation(.spring(response: 0.35, dampingFraction: 0.8)) { model.setMode(mode) }
+                } label: {
+                    HStack(spacing: 4) {
+                        Image(systemName: mode.icon).font(.system(size: 11, weight: .bold))
+                        Text(mode.title).font(.system(size: 13, weight: .bold, design: .rounded))
+                    }
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.8)
+                    .foregroundStyle(selected ? .white : Theme.text2)
+                    .frame(maxWidth: .infinity)
+                    .padding(.vertical, 9)
+                    .background(
+                        Capsule().fill(selected ? AnyShapeStyle(Theme.hero) : AnyShapeStyle(Theme.card))
+                    )
+                    .overlay(Capsule().strokeBorder(selected ? Color.clear : Theme.hairline))
+                }
+                .buttonStyle(PressScaleStyle())
+                .accessibilityAddTraits(selected ? .isSelected : [])
+            }
+        }
     }
 
     // MARK: Soru kartı

@@ -39,6 +39,14 @@ final class MacAppState: ObservableObject {
     @Published var doNotDisturb: Bool {
         didSet { defaults.set(doNotDisturb, forKey: "mac.doNotDisturb"); resetPopupSchedule() }
     }
+    /// Soru türü (Karışık / Kelime / Kalıp / Cümle): quiz, açılır pencere ve menü çubuğu kelimesi.
+    @Published var quizMode: QuizMode {
+        didSet {
+            guard quizMode != oldValue else { return }
+            QuizMode.current = quizMode
+            nextMenuWord()
+        }
+    }
     @Published private(set) var launchAtLogin = SMAppService.mainApp.status == .enabled
     @Published private(set) var launchAtLoginError: String?
     @Published private(set) var nextPopupAt: Date?
@@ -62,6 +70,7 @@ final class MacAppState: ObservableObject {
         rotateMinutes = d.object(forKey: "mac.rotateMinutes") as? Int ?? 5
         popupMinutes = d.object(forKey: "mac.popupMinutes") as? Int ?? 30
         doNotDisturb = d.bool(forKey: "mac.doNotDisturb")
+        quizMode = QuizMode.current
 
         scheduleRotation()
         resetPopupSchedule()

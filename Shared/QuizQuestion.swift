@@ -16,10 +16,30 @@ struct QuizQuestion: Codable, Equatable, Hashable {
     var wrongWord: Word { WordList.word(english: wrongEnglish) ?? WordList.fallback }
 
     var prompt: String { reversed ? word.turkish : word.english }
-    var promptLabel: String { reversed ? "İngilizcesi ne?" : "Bu ne demek?" }
+    var promptLabel: String {
+        if reversed { return "İngilizcesi ne?" }
+        return word.kind == .sentence ? "Bu cümle ne demek?" : "Bu ne demek?"
+    }
     private var correctText: String { reversed ? word.english : word.turkish }
     private var wrongText: String { reversed ? wrongWord.english : wrongWord.turkish }
-    var options: [String] { correctIsFirst ? [correctText, wrongText] : [wrongText, correctText] }
+    var options: [String] {
+        let (c, w) = Self.matchStyle(correctText, wrongText, locale: Locale(identifier: reversed ? "en_US" : "tr_TR"))
+        return correctIsFirst ? [c, w] : [w, c]
+    }
+
+    /// İki seçenek aynı biçimde görünsün: sondaki nokta atılır, biri büyük harfle başlıyorsa ikisi de
+    /// büyük harfle başlar. (Yoksa "ben kaçtım" ile "Benim için çok pahalı." yan yana cevabı ele verir.)
+    static func matchStyle(_ a: String, _ b: String, locale: Locale) -> (String, String) {
+        func trimDot(_ s: String) -> String { s.hasSuffix(".") && !s.hasSuffix("..") ? String(s.dropLast()) : s }
+        func startsUpper(_ s: String) -> Bool { s.first?.isUppercase ?? false }
+        func capFirst(_ s: String) -> String {
+            guard let first = s.first else { return s }
+            return String(first).uppercased(with: locale) + s.dropFirst()
+        }
+        var x = trimDot(a), y = trimDot(b)
+        if startsUpper(x) != startsUpper(y) { x = capFirst(x); y = capFirst(y) }
+        return (x, y)
+    }
     var correctOption: Int { correctIsFirst ? 0 : 1 }
     var correctAnswer: String { correctText }
 
@@ -28,7 +48,10 @@ struct QuizQuestion: Codable, Equatable, Hashable {
         let candidates = WordList.all.filter {
             $0.english != word.english && (reversed ? $0.english != word.english : $0.turkish != word.turkish)
         }
-        let wrong = candidates.randomElement() ?? WordList.fallback
+        // Yanlış seçenek aynı türden olsun (cümleye cümle, kelimeye kelime), yoksa cevap belli olur.
+        let kind = word.kind
+        let sameKind = candidates.filter { $0.kind == kind }
+        let wrong = (sameKind.isEmpty ? candidates : sameKind).randomElement() ?? WordList.fallback
         return QuizQuestion(english: word.english, wrongEnglish: wrong.english,
                             reversed: reversed, correctIsFirst: Bool.random())
     }

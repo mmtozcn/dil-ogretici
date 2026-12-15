@@ -76,7 +76,32 @@ struct MenuPanelView: View {
     private var home: some View {
         VStack(spacing: 12) {
             currentWordCard
+            modePicker
             QuizCardView(quiz: quiz)
+        }
+        .onChange(of: app.quizMode) { _, _ in quiz.next() }
+    }
+
+    /// Soru türü seçimi: Karışık / Kelime / Kalıp / Cümle.
+    private var modePicker: some View {
+        HStack(spacing: 4) {
+            ForEach(QuizMode.allCases) { mode in
+                let selected = app.quizMode == mode
+                Button { app.quizMode = mode } label: {
+                    HStack(spacing: 3) {
+                        Image(systemName: mode.icon).font(.system(size: 9, weight: .bold))
+                        Text(mode.title).font(.system(size: 11, weight: .bold, design: .rounded))
+                    }
+                    .foregroundStyle(selected ? Color.white : Theme.text2)
+                    .frame(maxWidth: .infinity)
+                    .padding(.vertical, 6)
+                    .background(Capsule().fill(selected ? AnyShapeStyle(Theme.hero) : AnyShapeStyle(Theme.card)))
+                    .overlay(Capsule().strokeBorder(selected ? Color.clear : Theme.hairline))
+                    .contentShape(Capsule())
+                }
+                .buttonStyle(.plain)
+                .help("\(mode.title) soruları")
+            }
         }
     }
 
@@ -85,7 +110,7 @@ struct MenuPanelView: View {
         let w = app.menuWord
         return VStack(alignment: .leading, spacing: 4) {
             HStack {
-                CapsLabel("Menü çubuğundaki kelime", size: 9)
+                CapsLabel("Menü çubuğundaki \(w.kind.title.lowercased())", size: 9)
                 Spacer()
                 Button { MacSpeaker.shared.speak(w.english) } label: { Image(systemName: "speaker.wave.2.fill") }
                     .buttonStyle(.plain).foregroundStyle(Theme.primary).help("Telaffuz")
