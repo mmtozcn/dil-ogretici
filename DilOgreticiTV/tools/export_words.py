@@ -2,7 +2,7 @@
 """iPhone/Mac uygulamasının varsayılan kelime listesini TV uygulamasına aktarır.
 
 Shared/WordList*.swift ve Shared/ExampleTranslations.swift dosyalarını okur,
-DilOgreticiTV/assets/words.txt dosyasını yazar
+DilOgreticiTV/assets/words.txt ve synonyms.txt dosyalarını yazar
 (satır biçimi: ingilizce|türkçe|örnek|örneğin türkçesi|tür). Tür (kelime/kalip/cumle),
 Shared/WordKind.swift'teki kuralla ve elle düzeltme listesiyle aynı şekilde hesaplanır.
 
@@ -91,6 +91,13 @@ def main():
             tr = example_tr or translations.get(key, "")
             f.write(f"{english}|{turkish}|{example}|{tr}|{kind}\n")
     print(f"{len(seen)} öğe -> {os.path.relpath(OUT, ROOT)}  {counts}")
+
+    # Eş anlamlı gruplar (yanlış şık seçiminde birbirine şık olmazlar): Shared/Distractor.swift → synonyms.txt
+    synonyms_out = os.path.join(os.path.dirname(OUT), "synonyms.txt")
+    lines = [l.strip() for l in swift_text_block(os.path.join(SHARED, "Distractor.swift")) if l.strip()]
+    with open(synonyms_out, "w", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
+    print(f"{len(lines)} eş anlamlı grup -> {os.path.relpath(synonyms_out, ROOT)}")
 
 
 if __name__ == "__main__":

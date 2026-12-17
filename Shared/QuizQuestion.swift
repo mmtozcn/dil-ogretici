@@ -45,13 +45,8 @@ struct QuizQuestion: Codable, Equatable, Hashable {
 
     static func make(for word: Word) -> QuizQuestion {
         let reversed = Double.random(in: 0..<1) < reverseChance
-        let candidates = WordList.all.filter {
-            $0.english != word.english && (reversed ? $0.english != word.english : $0.turkish != word.turkish)
-        }
-        // Yanlış seçenek aynı türden olsun (cümleye cümle, kelimeye kelime), yoksa cevap belli olur.
-        let kind = word.kind
-        let sameKind = candidates.filter { $0.kind == kind }
-        let wrong = (sameKind.isEmpty ? candidates : sameKind).randomElement() ?? WordList.fallback
+        // Yanlış şık aynı türden ve doğru cevaba benzeyen bir öğe olsun (bkz. Distractor), yoksa cevap belli olur.
+        let wrong = Distractor.pick(for: word, reversed: reversed, in: WordList.all) ?? WordList.fallback
         return QuizQuestion(english: word.english, wrongEnglish: wrong.english,
                             reversed: reversed, correctIsFirst: Bool.random())
     }
