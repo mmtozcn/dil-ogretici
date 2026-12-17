@@ -24,8 +24,12 @@ final class Words {
         final Word word;
         final String[] options = new String[2];
         final int correctIndex;
-        Question(Word w, String wrong, Random r) {
+        /** Yanlış şıkkın İngilizcesi; cevaptan sonra gösterilir (iPhone'daki gibi yanlış şık da öğrenilsin). */
+        final String wrongEnglish;
+        Question(Word w, Word wrongWord, Random r) {
             word = w;
+            wrongEnglish = wrongWord.english;
+            String wrong = wrongWord.turkish;
             correctIndex = r.nextInt(2);
             // İki seçenek aynı biçimde görünsün (sondaki nokta yok, büyük/küçük harf aynı), yoksa cevap belli olur.
             String a = trimDot(w.turkish), b = trimDot(wrong);
@@ -102,6 +106,6 @@ final class Words {
             do { other = same.get(random.nextInt(same.size())); }
             while (other.turkish.equalsIgnoreCase(w.turkish) && ++tries < 50);
         }
-        return new Question(w, other.turkish, random);
+        return new Question(w, other, random);
     }
 }

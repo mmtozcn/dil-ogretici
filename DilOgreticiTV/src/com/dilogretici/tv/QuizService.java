@@ -317,7 +317,9 @@ public class QuizService extends Service {
         options[q.correctIndex].setBackground(rounded(OK, OK_LINE));
         options[1 - q.correctIndex].setBackground(rounded(ok ? BTN : BAD, ok ? BTN_LINE : BAD_LINE));
 
-        result.setText(ok ? "✓ Doğru!" : "✗ Doğrusu: " + q.word.turkish);
+        String wrongOpt = q.options[1 - q.correctIndex];
+        String gloss = "\nÖbür şık: " + wrongOpt + " = " + q.wrongEnglish;
+        result.setText((ok ? "✓ Doğru!" : "✗ Doğrusu: " + q.word.turkish) + gloss);
         result.setTextColor(ok ? 0xFF6EE7B7 : 0xFFFCA5A5);
         result.setVisibility(View.VISIBLE);
         if (!q.word.example.isEmpty()) {
