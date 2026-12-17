@@ -10,8 +10,8 @@ enum WordPicker {
         return Double(s.wrong + 1) * 3 / Double(s.correct + 1)
     }
 
-    /// Seçilen soru türüne (QuizMode) uyan öğeler.
-    static func pool() -> [Word] { QuizMode.current.filter(WordList.all) }
+    /// Seçilen soru türüne (QuizMode) ve seviyeye (QuizLevel) uyan öğeler.
+    static func pool() -> [Word] { QuizFilter.pool(WordList.all) }
 
     static func pick<G: RandomNumberGenerator>(from words: [Word], stats: [String: WordStat], avoiding recent: [String],
                                                using rng: inout G) -> Word {

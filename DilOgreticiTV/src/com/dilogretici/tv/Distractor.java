@@ -99,6 +99,7 @@ final class Distractor {
         List<String> otherT = reversed ? t.tr : t.en, otherC = reversed ? c.tr : c.en;
         double s = 0;
         s += t.question == c.question ? 3 : -3;
+        if (!t.word.level.isEmpty() && t.word.level.equals(c.word.level)) s += 1.5; // aynı seviyeden şık
         s -= 0.6 * Math.abs(shownT.size() - shownC.size());
         s += 1.5 * common(shownT, shownC);
         s += 1.0 * common(otherT, otherC);

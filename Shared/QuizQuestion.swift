@@ -17,8 +17,8 @@ struct QuizQuestion: Codable, Equatable, Hashable {
 
     var prompt: String { reversed ? word.turkish : word.english }
     var promptLabel: String {
-        if reversed { return "İngilizcesi ne?" }
-        return word.kind == .sentence ? "Bu cümle ne demek?" : "Bu ne demek?"
+        let base = reversed ? "İngilizcesi ne?" : (word.kind == .sentence ? "Bu cümle ne demek?" : "Bu ne demek?")
+        return word.level.map { "\(base) · \($0.code)" } ?? base
     }
     private var correctText: String { reversed ? word.english : word.turkish }
     private var wrongText: String { reversed ? wrongWord.english : wrongWord.turkish }
