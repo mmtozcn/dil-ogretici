@@ -88,6 +88,23 @@ enum WordListParser {
         """
     }
 
+    /// Boş (yeni oluşturulmuş) bir liste için AI'dan sıfırdan liste isteyen hazır metin.
+    static func aiPromptNew(listName: String) -> String {
+        """
+        Bir İngilizce öğrenme uygulaması için "\(listName)" adlı yeni bir kelime listesi hazırla.
+        Format: her satır `ingilizce | türkçe | örnek cümle | örnek cümlenin türkçesi`
+        İsteğim: [BURAYA NE İSTEDİĞİNİ YAZ, örn. "yazılımcı olarak iş yerinde en çok kullanılan 200 kelime, kalıp ve cümle"]
+        Kurallar:
+        - Sadece bu formatta, açıklama yazmadan, satırları döndür.
+        - Her satırda tam olarak üç | işareti olsun; cümlelerin içinde | kullanma.
+        - Tek kelimeler, kısa kalıplar (2-4 kelime) ve tam cümleler karışık olsun; cümleler nokta ya da soru işaretiyle bitsin.
+        - Çok basit (A1 seviyesi) kelimeleri ekleme.
+        - Gerçek kullanımda sık geçen ifadeler seç; Türkçe anlam doğal ve konuşma dilinde olsun.
+        - Son bölüm, örnek cümlenin doğal Türkçe çevirisi olsun.
+        - Aynı İngilizce kelimeyi iki kez yazma. En az 50 satır olsun.
+        """
+    }
+
     private static func stripListMarker(_ line: String) -> String {
         var s = Substring(line)
         if s.hasPrefix("- ") || s.hasPrefix("* ") || s.hasPrefix("• ") { s = s.dropFirst(2) }

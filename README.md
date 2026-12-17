@@ -29,6 +29,7 @@ Hepsi aynı sözlüğü kullanır: 2.392 öğe (1.901 kelime, 321 kalıp, 170 c�
 - 🔊 İngilizce telaffuz, puan, seri, günlük hedef halkası ve kelime bazında istatistikler.
 - Akşam hatırlatıcısı (varsayılan 20:00); günlük hedef tutunca o günün bildirimi silinir.
 - **Liste** sekmesi: listeyi kopyala, bir yapay zekâya düzenlet, geri yapıştır. Biçim her satırda `ingilizce | türkçe | örnek cümle | cümlenin türkçesi`.
+- **Birden fazla liste**: hazır "Genel" listenin yanında kendi listelerini (ör. "Mesleki İngilizce") oluşturabilirsin. Yeni liste boş başlar; "AI için istek kopyala" ile bir yapay zekâdan içerik iste, cevabı yapıştır. Quiz ve widget'lar seçili listeden sorar (listede 10 öğe olana kadar Genel'den). Listeler adlandırılabilir ve silinebilir; istatistikler listeler arasında ortaktır. Mac panelinin Liste bölümünde de aynısı var (Mac verisi iPhone'dan ayrı).
 - Kilit ekranı widget'ı: iOS widget'ı her ekran açılışında yenilemeye izin vermediği için her dakika yeni kelime gösteren bir zaman çizelgesi kullanır. Dokununca hemen sonraki kelimeye geçer.
 - Quiz widget'ı (küçük/orta): uygulamayı açmadan widget içinde cevaplanır.
 
