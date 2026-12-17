@@ -19,6 +19,11 @@ import java.util.Set;
 final class Distractor {
     static final int TOP_COUNT = 3;
     private static final Locale TR = new Locale("tr", "TR");
+    /** Ortak olması anlamın aynı olduğunu göstermeyen yardımcı kelimeler (Distractor.swift ile aynı). */
+    static final Set<String> HELPER_WORDS = new HashSet<>(Arrays.asList(
+            "etmek", "olmak", "yapmak", "vermek", "edilmek", "olan", "eden", "için", "gibi", "kadar", "daha",
+            "bir", "şey", "şeyi", "şeyler"));
+
     static final Set<String> QUESTION_PARTICLES = new HashSet<>(Arrays.asList(
         "mi", "mı", "mu", "mü", "misin", "mısın", "musun", "müsün", "miyim", "mıyım", "muyum", "müyüm",
         "miyiz", "mıyız", "muyuz", "müyüz", "misiniz", "mısınız", "musunuz", "müsünüz", "mıdır", "midir"));
@@ -55,7 +60,7 @@ final class Distractor {
             en = tokens(w.english, false);
             tr = tokens(w.turkish, true);
             trLong = new HashSet<>();
-            for (String t : tr) if (t.codePointCount(0, t.length()) >= 4) trLong.add(t);
+            for (String t : tr) if (t.codePointCount(0, t.length()) >= 4 && !HELPER_WORDS.contains(t)) trLong.add(t);
             senses = senses(w.turkish);
             boolean q = w.english.endsWith("?") || w.turkish.endsWith("?");
             for (String t : tr) if (QUESTION_PARTICLES.contains(t)) q = true;

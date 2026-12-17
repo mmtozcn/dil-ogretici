@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """iPhone/Mac uygulamasının varsayılan kelime listesini TV uygulamasına aktarır.
 
-Shared/WordList*.swift ve Shared/ExampleTranslations.swift dosyalarını okur,
+Shared/Sozluk/*.swift sözlük dosyalarını (Shared/WordList.swift'teki sırayla) okur,
 DilOgreticiTV/assets/words.txt ve synonyms.txt dosyalarını yazar
 (satır biçimi: ingilizce|türkçe|örnek|örneğin türkçesi|tür). Tür (kelime/kalip/cumle),
 Shared/WordKind.swift'teki kuralla ve elle düzeltme listesiyle aynı şekilde hesaplanır.
@@ -58,24 +58,24 @@ def kind_overrides():
 
 def main():
     words = []
-    starter = open(os.path.join(SHARED, "WordList.swift"), encoding="utf-8").read()
-    for m in re.finditer(r'Word\(english: "((?:[^"\\]|\\.)*)", turkish: "((?:[^"\\]|\\.)*)", example: "((?:[^"\\]|\\.)*)"', starter):
-        words.append(tuple(g.replace('\\"', '"') for g in m.groups()) + ("",))
-    for name in ("WordListMore.swift", "WordListEveryday.swift", "WordListSentences.swift"):
-        for line in swift_text_block(os.path.join(SHARED, name)):
+    # Bölüm sırası WordList.sections ile aynı: "homeText, peopleText, ..." adları WordList.swift'ten okunur.
+    wordlist = open(os.path.join(SHARED, "WordList.swift"), encoding="utf-8").read()
+    order = re.findall(r"(\w+Text)", wordlist.split("sections: [String] = [")[1].split("]")[0])
+    blocks = {}
+    sozluk = os.path.join(SHARED, "Sozluk")
+    for name in sorted(os.listdir(sozluk)):
+        if not name.endswith(".swift"):
+            continue
+        text = open(os.path.join(sozluk, name), encoding="utf-8").read()
+        for m in re.finditer(r'static let (\w+Text) = """(.*?)"""', text, re.S):
+            blocks[m.group(1)] = m.group(2).split("\n")
+    for key in order:
+        for line in blocks[key]:
             line = line.strip()
             if not line or line.startswith("#") or "|" not in line:
                 continue
             parts = [p.strip() for p in line.split("|")]
             words.append((parts[0], parts[1], parts[2] if len(parts) > 2 else "", parts[3] if len(parts) > 3 else ""))
-
-    translations = {}
-    for line in swift_text_block(os.path.join(SHARED, "ExampleTranslations.swift")):
-        line = line.strip()
-        if not line or line.startswith("#") or "|" not in line:
-            continue
-        key, value = line.split("|", 1)
-        translations[key.strip().lower()] = value.strip()
 
     overrides = kind_overrides()
     counts = {}
@@ -88,7 +88,7 @@ def main():
             seen.add(key)
             kind = overrides.get(normalize(english)) or guess_kind(normalize(english))
             counts[kind] = counts.get(kind, 0) + 1
-            tr = example_tr or translations.get(key, "")
+            tr = example_tr
             f.write(f"{english}|{turkish}|{example}|{tr}|{kind}\n")
     print(f"{len(seen)} öğe -> {os.path.relpath(OUT, ROOT)}  {counts}")
 
