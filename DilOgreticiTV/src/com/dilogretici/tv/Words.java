@@ -56,6 +56,13 @@ final class Words {
                 }
             }
         } catch (Exception ignored) { }
+        List<String> synonyms = new ArrayList<>();
+        try (BufferedReader r = new BufferedReader(new InputStreamReader(
+                c.getAssets().open("synonyms.txt"), StandardCharsets.UTF_8))) {
+            String line;
+            while ((line = r.readLine()) != null) synonyms.add(line);
+        } catch (Exception ignored) { }
+        Distractor.loadSynonyms(synonyms);
         cache = list;
         return list;
     }
@@ -72,12 +79,14 @@ final class Words {
     static Question next(Context c) {
         List<Word> list = pool(c, Prefs.mode(c));
         Word w = list.get(random.nextInt(list.size()));
-        // Yanlış seçenek aynı türden olsun (cümleye cümle), yoksa cevap belli olur.
-        List<Word> same = pool(c, w.kind);
-        Word other;
-        int tries = 0;
-        do { other = same.get(random.nextInt(same.size())); }
-        while (other.turkish.equalsIgnoreCase(w.turkish) && ++tries < 50);
+        // Yanlış seçenek aynı türden ve doğru cevaba benzeyen bir öğe (bkz. Distractor), yoksa cevap belli olur.
+        Word other = Distractor.pick(w, false, all(c), random);
+        if (other == null) {
+            List<Word> same = pool(c, w.kind);
+            int tries = 0;
+            do { other = same.get(random.nextInt(same.size())); }
+            while (other.turkish.equalsIgnoreCase(w.turkish) && ++tries < 50);
+        }
         return new Question(w, other.turkish, random);
     }
 }

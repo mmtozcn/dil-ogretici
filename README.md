@@ -9,7 +9,7 @@ Günlük konuşmada, filmlerde, oyunlarda ve internette sık geçen İngilizce k
 | **Mac** | `DilOgreticiMac/` | Menü çubuğunda dönen kelime, tıklayınca quiz paneli, ara ara sağ üstte beliren quiz |
 | **TV** (Google TV / Android TV) | `DilOgreticiTV/` | Film izlerken belirli aralıklarla filmi duraklatıp tam ekran 5 soruluk tur |
 
-Hepsi aynı listeyi kullanır: 681 öğe (226 kelime, 263 kalıp, 192 cümle), her biri örnek cümle ve cümlenin Türkçesiyle (`Shared/`).
+Hepsi aynı sözlüğü kullanır: 2.431 öğe (1.973 kelime, 290 kalıp, 168 cümle), her biri örnek cümle ve cümlenin Türkçesiyle (`Shared/Sozluk/`).
 
 **Soru türü:** Karışık, Kelime, Kalıp ya da Cümle seçilebilir; sorular (ve kilit ekranı/menü çubuğu kelimesi) seçilen türden gelir. iPhone'da quiz ekranının üstünden (widget'lar da aynı ayarı kullanır), Mac'te panelden ya da Ayarlar'dan, TV'de ayar ekranındaki "Soru türü" düğmesinden değiştirilir.
 
@@ -58,10 +58,9 @@ Android Studio gerekmez; düz Java ve Android SDK araçlarıyla derlenir. Derlem
 
 ## Kelime listesi
 
-- `Shared/WordList.swift`: ilk 80 konuşma kalıbı (gonna, figure out, my bad…).
-- `Shared/WordListMore.swift`, `Shared/WordListEveryday.swift`: ek kalıplar; oyun, internet/teknoloji ve günlük hayat.
-- `Shared/WordListSentences.swift`: günlük konuşmada kullanılan tam cümleler ve tek kelimeler.
-- `Shared/ExampleTranslations.swift`: örnek cümlelerin doğal Türkçe çevirileri.
+- Kaynak: İngilizcede en sık kullanılan kelime listelerinin en güvenilir ikisinin kesişimi, [NGSL 1.2](https://www.newgeneralservicelist.com/) (New General Service List) ve [Oxford 3000](https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000). Çok temel A1 kelimeleri ve dil bilgisi kelimeleri (zamir, artikel) çıkarıldı, A2–B2 kelimeler günlük hayat kategorilerine ayrıldı; bu kelimelerle kurulan kalıplar ve hazır cümleler eklendi.
+- `Shared/WordList.swift`: bölümlerin sırası ve listeyi birleştiren kod.
+- `Shared/Sozluk/`: sözlük dosyaları. `SozlukEv` (ev, yemek, alışveriş, para, giyim), `SozlukInsan` (ilişkiler, duygular, karakter, beden, sağlık), `SozlukIs` (iş, okul, teknoloji, belgeler), `SozlukDunya` (şehir, seyahat, doğa, haberler, eğlence ve spor), `SozlukFiil` (genel fiiller), `SozlukSifat` (sıfat, zarf, bağlaç), `SozlukGenel` (zaman, miktar, soyut isimler), `SozlukKalip` (phrasal verb ve kalıplar), `SozlukCumle` (günlük cümleler). Her satır `ingilizce | türkçe | örnek | örneğin türkçesi`.
 - `Shared/WordKind.swift`: tür (kelime / kalıp / cümle) İngilizcesinden tahmin edilir: tek kelime → kelime, `. ? !` ile biten ya da özneyle başlayan → cümle, gerisi kalıp. Tahminin tutmadığı öğeler aynı dosyadaki düzeltme listesindedir. Kendi yapıştırdığın listeye de aynı kural uygulanır.
 - TV uygulaması listeyi `DilOgreticiTV/assets/words.txt` dosyasından okur. Liste değişince güncellemek için:
   ```bash

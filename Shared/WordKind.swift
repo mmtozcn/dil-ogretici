@@ -57,35 +57,8 @@ enum WordKind: String, Codable, CaseIterable, Identifiable {
 
     /// Kuralın yanlış tahmin ettiği öğeler: `ingilizce | kelime/kalip/cumle`
     static let overridesText = """
-    patch notes | kelime
-    boss fight | kelime
-    side quest | kelime
-    save point | kelime
-    spawn camping | kelime
-    low HP | kelime
-    due date | kelime
-    free trial | kelime
-    rush hour | kelime
-    day off | kelime
-    weekend plans | kelime
-    terms and conditions | kelime
-    right? | kalip
-    Shut up! | kalip
-    what the hell | kalip
-    you got it | kalip
-    I'm sorry? | kalip
-    come again? | kalip
-    how should I put it | kalip
-    what goes around comes around | kalip
     do the dishes | kalip
-    mind your own business | cumle
-    none of your business | cumle
-    make yourself at home | cumle
-    leave me alone | cumle
-    the ball is in your court | cumle
-    servers are down | cumle
-    sounds good | cumle
-    sounds like a plan | cumle
+    do the laundry | kalip
     """
 }
 
