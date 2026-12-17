@@ -14,8 +14,11 @@ struct QuizView: View {
                 header
                     .padding(.horizontal, 20)
 
-                modePicker
-                    .padding(.horizontal, 20)
+                VStack(spacing: 8) {
+                    modePicker
+                    levelPicker
+                }
+                .padding(.horizontal, 20)
 
                 Spacer(minLength: 0)
 
@@ -121,6 +124,36 @@ struct QuizView: View {
                 .accessibilityAddTraits(selected ? .isSelected : [])
             }
         }
+    }
+
+    // MARK: Seviye seçimi
+
+    /// Karışık ya da tek seviye (Elementary A2 … Advanced C1). Soru türü seçimiyle birlikte çalışır.
+    private var levelPicker: some View {
+        Menu {
+            Picker("Seviye", selection: Binding(get: { model.level }, set: { model.setLevel($0) })) {
+                ForEach(QuizLevel.allCases) { level in
+                    Text(level.title).tag(level)
+                }
+            }
+        } label: {
+            HStack(spacing: 6) {
+                Image(systemName: "chart.bar.fill").font(.system(size: 11, weight: .bold))
+                Text("Seviye: \(model.level.title)")
+                    .font(.system(size: 13, weight: .bold, design: .rounded))
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.8)
+                Image(systemName: "chevron.up.chevron.down").font(.system(size: 10, weight: .bold))
+            }
+            .foregroundStyle(model.level == .mixed ? Theme.text2 : .white)
+            .frame(maxWidth: .infinity)
+            .padding(.vertical, 9)
+            .background(
+                Capsule().fill(model.level == .mixed ? AnyShapeStyle(Theme.card) : AnyShapeStyle(Theme.hero))
+            )
+            .overlay(Capsule().strokeBorder(model.level == .mixed ? Theme.hairline : Color.clear))
+        }
+        .accessibilityLabel("Seviye: \(model.level.title)")
     }
 
     // MARK: Soru kartı

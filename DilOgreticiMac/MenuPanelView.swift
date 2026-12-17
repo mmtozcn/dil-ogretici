@@ -77,9 +77,11 @@ struct MenuPanelView: View {
         VStack(spacing: 12) {
             currentWordCard
             modePicker
+            levelPicker
             QuizCardView(quiz: quiz)
         }
         .onChange(of: app.quizMode) { _, _ in quiz.next() }
+        .onChange(of: app.quizLevel) { _, _ in quiz.next() }
     }
 
     /// Soru türü seçimi: Karışık / Kelime / Kalıp / Cümle.
@@ -101,6 +103,27 @@ struct MenuPanelView: View {
                 }
                 .buttonStyle(.plain)
                 .help("\(mode.title) soruları")
+            }
+        }
+    }
+
+    /// Seviye seçimi: Karışık ya da Elementary (A2) … Advanced (C1).
+    private var levelPicker: some View {
+        HStack(spacing: 4) {
+            ForEach(QuizLevel.allCases) { level in
+                let selected = app.quizLevel == level
+                Button { app.quizLevel = level } label: {
+                    Text(level.shortTitle)
+                        .font(.system(size: 11, weight: .bold, design: .rounded))
+                        .foregroundStyle(selected ? Color.white : Theme.text2)
+                        .frame(maxWidth: .infinity)
+                        .padding(.vertical, 5)
+                        .background(Capsule().fill(selected ? AnyShapeStyle(Theme.hero) : AnyShapeStyle(Theme.card)))
+                        .overlay(Capsule().strokeBorder(selected ? Color.clear : Theme.hairline))
+                        .contentShape(Capsule())
+                }
+                .buttonStyle(.plain)
+                .help(level.title)
             }
         }
     }

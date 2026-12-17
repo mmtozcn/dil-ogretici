@@ -5,33 +5,20 @@ import Foundation
 extension WordList {
     static let generalText = """
     # Zaman
-    moment | an | Wait a moment, please. | Bir dakika bekleyin lütfen.
-    period | dönem, süre | It was a difficult period. | Zor bir dönemdi.
     phase | evre, aşama | It's just a phase. | Sadece geçici bir dönem.
     decade | on yıl | I've lived here for a decade. | On yıldır burada yaşıyorum.
-    century | yüzyıl | The house is a century old. | Ev yüz yıllık.
-    past | geçmiş | Forget the past. | Geçmişi unut.
-    present | şimdiki zaman / hediye | Live in the present. | Ânı yaşa.
-    future | gelecek | What are your plans for the future? | Gelecek için planların neler?
     occasion | özel gün, durum | It's a special occasion. | Özel bir gün.
     session | oturum, seans | The training session lasts an hour. | Antrenman seansı bir saat sürüyor.
     pace | tempo, hız | Walk at your own pace. | Kendi hızında yürü.
     speed | hız | What's the speed limit here? | Burada hız sınırı kaç?
     timing | zamanlama | Great timing! | Harika zamanlama!
-    weekend | hafta sonu | Any plans for the weekend? | Hafta sonu için planın var mı?
-    midnight | gece yarısı | The party went on until midnight. | Parti gece yarısına kadar sürdü.
 
     # Miktar ve ölçü
     amount | miktar | That's a huge amount of money. | Bu çok büyük bir para.
     quantity | miktar, adet | We need a large quantity. | Büyük bir miktara ihtiyacımız var.
-    number | sayı, numara | What's your phone number? | Telefon numaran ne?
     bit | biraz, parça | I'm a bit tired. | Biraz yorgunum.
-    piece | parça | Can I have a piece of cake? | Bir parça kek alabilir miyim?
-    part | parça, kısım / rol | This is the best part. | En güzel kısmı bu.
     bunch | demet, bir sürü | I have a bunch of things to do. | Yapacak bir sürü işim var.
     dozen | düzine | A dozen eggs, please. | Bir düzine yumurta lütfen.
-    pair | çift | I bought a new pair of shoes. | Yeni bir çift ayakkabı aldım.
-    half | yarım, yarı | I'll be there in half an hour. | Yarım saate oradayım.
     percentage | yüzde, oran | What percentage of people agree? | İnsanların yüzde kaçı katılıyor?
     average | ortalama | On average, I sleep seven hours. | Ortalama yedi saat uyuyorum.
     maximum | en fazla, azami | The maximum speed is 120. | Azami hız 120.
@@ -43,17 +30,12 @@ extension WordList {
     scale | ölçek / terazi | On a scale of 1 to 10, how was it? | 1'den 10'a kadar puanlasan nasıldı?
     length | uzunluk | What's the length of the room? | Odanın uzunluğu ne kadar?
     depth | derinlik | What's the depth of the pool? | Havuzun derinliği ne kadar?
-    mile | mil | It's about two miles from here. | Buradan yaklaşık iki mil.
     inch | inç | Move it an inch to the left. | Bir inç sola kaydır.
-    pound | pound (para, ağırlık) | It costs five pounds. | Beş pound.
     volume | ses düzeyi / hacim / cilt | Turn the volume down. | Sesi kıs.
     extent | ölçü, derece, boyut | To some extent, you're right. | Bir dereceye kadar haklısın.
 
     # Fikir ve düşünce
-    idea | fikir | That's a great idea! | Bu harika bir fikir!
-    opinion | görüş, fikir | In my opinion, it's too expensive. | Bence çok pahalı.
     view | görüş / manzara | The view from here is amazing. | Buradan manzara harika.
-    reason | sebep, neden | What's the reason? | Sebebi ne?
     purpose | amaç | What's the purpose of this meeting? | Bu toplantının amacı ne?
     intention | niyet | I had no intention of hurting you. | Seni incitmek gibi bir niyetim yoktu.
     belief | inanç | It's a common belief. | Yaygın bir inanç.
@@ -74,25 +56,21 @@ extension WordList {
     image | resim, imaj | The image is blurry. | Görüntü bulanık.
     truth | gerçek, doğruluk | Tell me the truth. | Bana doğruyu söyle.
     reality | gerçeklik | Face reality. | Gerçeklerle yüzleş.
-    fact | gerçek, olgu | That's a fact. | Bu bir gerçek.
     proof | kanıt | Do you have any proof? | Hiç kanıtın var mı?
     mystery | gizem | It's a mystery to me. | Benim için bir gizem.
     magic | sihir | It works like magic. | Sihir gibi çalışıyor.
     spirit | ruh, moral | Keep your spirits up! | Moralini yüksek tut!
     soul | ruh | Bless your soul. | Allah senden razı olsun.
     concentration | konsantrasyon | This job needs concentration. | Bu iş konsantrasyon istiyor.
-    interest | ilgi / faiz | Thanks for your interest. | İlginiz için teşekkürler.
     concern | endişe / ilgilendirmek | That's not your concern. | Bu seni ilgilendirmez.
 
     # Durum ve olay
-    situation | durum | It's a difficult situation. | Zor bir durum.
     condition | durum, koşul | The car is in good condition. | Araba iyi durumda.
     circumstance | koşul, şart | Under the circumstances, it's okay. | Bu şartlar altında sorun değil.
     state | durum, hal / eyalet | Look at the state of this room! | Şu odanın haline bak!
     status | durum, statü | Check your order status. | Sipariş durumunu kontrol et.
     position | pozisyon, konum | Get in position! | Yerlerinize!
     case | durum, vaka / kılıf | In that case, I'll come. | O zaman ben gelirim.
-    event | etkinlik, olay | The event starts at seven. | Etkinlik yedide başlıyor.
     incident | olay | Was anyone hurt in the incident? | Olayda yaralanan oldu mu?
     accident | kaza | I had a car accident. | Araba kazası geçirdim.
     adventure | macera | Let's go on an adventure! | Hadi bir maceraya atılalım!
@@ -105,7 +83,6 @@ extension WordList {
     protection | koruma | Wear sunglasses for protection. | Korunmak için güneş gözlüğü tak.
     trouble | dert, sıkıntı | Are you in trouble? | Başın dertte mi?
     difficulty | zorluk | I had difficulty finding the place. | Yeri bulmakta zorlandım.
-    problem | sorun | No problem! | Sorun değil!
     conflict | çatışma, anlaşmazlık | There's a conflict in my schedule. | Programımda bir çakışma var.
     pressure | baskı, basınç | I work well under pressure. | Baskı altında iyi çalışırım.
     effect | etki | The medicine had no effect. | İlacın hiçbir etkisi olmadı.
@@ -126,7 +103,6 @@ extension WordList {
     technique | teknik | It's a simple breathing technique. | Basit bir nefes tekniği.
     system | sistem | The system is down. | Sistem çöktü.
     structure | yapı | The structure of the building is strong. | Binanın yapısı sağlam.
-    model | model | What model is your car? | Araban hangi model?
     standard | standart, seviye | The food here is high standard. | Buradaki yemekler yüksek kalitede.
     option | seçenek | You have two options. | İki seçeneğin var.
     alternative | alternatif, seçenek | Is there an alternative? | Bir alternatif var mı?
@@ -165,9 +141,6 @@ extension WordList {
     property | mülk / özellik | This is private property. | Burası özel mülk.
     possession | eşya, sahip olunan şey | Keep your possessions with you. | Eşyalarını yanında tut.
     stuff | şey(ler), eşya | Where's all my stuff? | Bütün eşyalarım nerede?
-    thing | şey | What's that thing? | O şey ne?
-    object | nesne, cisim | There's a strange object in the sky. | Gökyüzünde tuhaf bir cisim var.
-    member | üye | Are you a member? | Üye misiniz?
     leadership | liderlik | He showed great leadership. | Büyük bir liderlik gösterdi.
     leader | lider | Who's the leader of the group? | Grubun lideri kim?
     hero | kahraman | You're my hero! | Sen benim kahramanımsın!
@@ -193,7 +166,6 @@ extension WordList {
     beauty | güzellik | Beauty is in the eye of the beholder. | Güzellik bakanın gözündedir.
     appearance | görünüş, ortaya çıkma | Don't judge by appearance. | Görünüşe göre yargılama.
     death | ölüm | His death was a shock. | Ölümü şok ediciydi.
-    die | ölmek | My phone is about to die. | Telefonum ölmek üzere.
     cancer | kanser | She beat cancer. | Kanseri yendi.
     agreement | anlaşma | We reached an agreement. | Bir anlaşmaya vardık.
     arrangement | düzenleme, ayarlama | We made arrangements for the trip. | Gezi için ayarlamaları yaptık.
@@ -207,8 +179,6 @@ extension WordList {
     grant | burs, hibe / vermek | She got a grant to study abroad. | Yurt dışında okumak için burs aldı.
     sponsor | sponsor | Who's the sponsor of the event? | Etkinliğin sponsoru kim?
     estate | mülk, arazi / emlak | He works in real estate. | Emlak sektöründe çalışıyor.
-    land | arazi, kara / inmek | The plane landed on time. | Uçak zamanında indi.
-    country | ülke / kırsal | Which country are you from? | Hangi ülkedensin?
     department | bölüm, departman | Which department do you work in? | Hangi departmanda çalışıyorsun?
     institution | kurum | It's a respected institution. | Saygın bir kurum.
     association | dernek, ilişki | She joined a local association. | Yerel bir derneğe katıldı.
@@ -234,14 +204,11 @@ extension WordList {
     theme | tema | What's the theme of the party? | Partinin teması ne?
     term | terim / dönem | What does this term mean? | Bu terim ne anlama geliyor?
     expression | ifade, deyim | That's a common expression. | Yaygın bir ifade.
-    statement | açıklama, ifade | The police made a statement. | Polis bir açıklama yaptı.
-    description | tarif, betimleme | Read the product description. | Ürün açıklamasını oku.
     introduction | giriş, tanıştırma | The introduction is too long. | Giriş kısmı çok uzun.
     conclusion | sonuç (çıkarım) | What's your conclusion? | Vardığın sonuç ne?
     outline | taslak, ana hatlar | Give me a quick outline. | Bana kısaca ana hatlarını anlat.
     passage | pasaj, metin parçası / koridor | Read the passage and answer. | Metni oku ve cevapla.
     sequence | sıra, dizi | Put them in the right sequence. | Onları doğru sıraya koy.
-    chart | çizelge, grafik | Look at the chart. | Grafiğe bak.
     column | sütun, köşe yazısı | Write your name in the first column. | Adını ilk sütuna yaz.
     sheet | sayfa (kâğıt), çarşaf | Give me a sheet of paper. | Bana bir sayfa kâğıt ver.
     tape | bant | Do you have some tape? | Biraz bandın var mı?
@@ -266,23 +233,18 @@ extension WordList {
     loss | kayıp | Sorry for your loss. | Başınız sağ olsun.
     # Diğer sık kelimeler
     active | aktif, hareketli | My grandma is still very active. | Büyükannem hâlâ çok hareketli.
-    air | hava | Let's get some fresh air. | Biraz temiz hava alalım.
     adopt | evlat edinmek, sahiplenmek | We adopted a dog from the shelter. | Barınaktan bir köpek sahiplendik.
     brief | kısa | Let's keep it brief. | Kısa tutalım.
     cell | hücre / cep telefonu | Call me on my cell. | Beni cep telefonumdan ara.
     chip | cips / çip | Do you want some chips? | Biraz cips ister misin?
     discipline | disiplin | Learning a language takes discipline. | Dil öğrenmek disiplin ister.
-    even | bile / çift (sayı) | Even my dad liked it. | Babam bile beğendi.
-    far | uzak, çok daha | Is it far? | Uzak mı?
     further | daha ileri, daha fazla | Call me if you need further help. | Daha fazla yardıma ihtiyacın olursa ara.
     figure | rakam / figür, şekil | Sales figures are up. | Satış rakamları yükseldi.
-    foot | ayak / fit (ölçü) | My foot hurts. | Ayağım ağrıyor.
     low | alçak, düşük | The battery is low. | Şarj azaldı.
     less | daha az | I should eat less sugar. | Daha az şeker yemeliyim.
     react | tepki vermek | How did he react? | Nasıl tepki verdi?
     simply | sadece, basitçe | I simply forgot. | Sadece unuttum.
     unknown | bilinmeyen | The cause is still unknown. | Sebebi hâlâ bilinmiyor.
-    yeah | evet (konuşma dili) | Yeah, sure. Why not? | Evet, tabii. Neden olmasın?
     overall | genel olarak, toplam | Overall, it was a good trip. | Genel olarak iyi bir geziydi.
     round | tur, yuvarlak / ısmarlama (içki) | This round is on me. | Bu tur benden.
     mixture | karışım | It's a mixture of milk and honey. | Süt ve bal karışımı.

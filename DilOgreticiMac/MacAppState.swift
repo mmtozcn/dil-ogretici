@@ -47,6 +47,14 @@ final class MacAppState: ObservableObject {
             nextMenuWord()
         }
     }
+    /// Seviye (Karışık ya da Elementary A2 … Advanced C1): quiz, açılır pencere ve menü çubuğu kelimesi.
+    @Published var quizLevel: QuizLevel {
+        didSet {
+            guard quizLevel != oldValue else { return }
+            QuizLevel.current = quizLevel
+            nextMenuWord()
+        }
+    }
     @Published private(set) var launchAtLogin = SMAppService.mainApp.status == .enabled
     @Published private(set) var launchAtLoginError: String?
     @Published private(set) var nextPopupAt: Date?
@@ -71,6 +79,7 @@ final class MacAppState: ObservableObject {
         popupMinutes = d.object(forKey: "mac.popupMinutes") as? Int ?? 30
         doNotDisturb = d.bool(forKey: "mac.doNotDisturb")
         quizMode = QuizMode.current
+        quizLevel = QuizLevel.current
 
         scheduleRotation()
         resetPopupSchedule()

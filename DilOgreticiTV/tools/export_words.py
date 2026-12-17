@@ -3,7 +3,7 @@
 
 Shared/Sozluk/*.swift sözlük dosyalarını (Shared/WordList.swift'teki sırayla) okur,
 DilOgreticiTV/assets/words.txt ve synonyms.txt dosyalarını yazar
-(satır biçimi: ingilizce|türkçe|örnek|örneğin türkçesi|tür). Tür (kelime/kalip/cumle),
+(satır biçimi: ingilizce|türkçe|örnek|örneğin türkçesi|tür|seviye). Tür (kelime/kalip/cumle),
 Shared/WordKind.swift'teki kuralla ve elle düzeltme listesiyle aynı şekilde hesaplanır.
 
 Kullanım (repo kökünden):  python3 DilOgreticiTV/tools/export_words.py
@@ -77,6 +77,11 @@ def main():
             parts = [p.strip() for p in line.split("|")]
             words.append((parts[0], parts[1], parts[2] if len(parts) > 2 else "", parts[3] if len(parts) > 3 else ""))
 
+    levels = {}
+    for line in swift_text_block(os.path.join(SHARED, "Sozluk", "Seviyeler.swift")):
+        parts = [p.strip() for p in line.split("|")]
+        if len(parts) == 2:
+            levels[normalize(parts[0])] = parts[1]
     overrides = kind_overrides()
     counts = {}
     seen = set()
@@ -89,7 +94,8 @@ def main():
             kind = overrides.get(normalize(english)) or guess_kind(normalize(english))
             counts[kind] = counts.get(kind, 0) + 1
             tr = example_tr
-            f.write(f"{english}|{turkish}|{example}|{tr}|{kind}\n")
+            level = levels.get(normalize(english), "")
+            f.write(f"{english}|{turkish}|{example}|{tr}|{kind}|{level}\n")
     print(f"{len(seen)} öğe -> {os.path.relpath(OUT, ROOT)}  {counts}")
 
     # Eş anlamlı gruplar (yanlış şık seçiminde birbirine şık olmazlar): Shared/Distractor.swift → synonyms.txt

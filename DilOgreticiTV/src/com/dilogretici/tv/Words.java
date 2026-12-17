@@ -15,7 +15,9 @@ final class Words {
         final String english, turkish, example, exampleTR;
         /** kelime, kalip ya da cumle (export_words.py yazar). */
         final String kind;
-        Word(String e, String t, String x, String xt, String k) { english = e; turkish = t; example = x; exampleTR = xt; kind = k; }
+        /** A2, B1, B1+, B2, C1 ya da "" (seviyesiz). */
+        final String level;
+        Word(String e, String t, String x, String xt, String k, String l) { english = e; turkish = t; example = x; exampleTR = xt; kind = k; level = l; }
     }
 
     static final class Question {
@@ -52,7 +54,8 @@ final class Words {
                 String[] p = line.split("\\|", -1);
                 if (p.length >= 2 && !p[0].isEmpty()) {
                     list.add(new Word(p[0].trim(), p[1].trim(), p.length > 2 ? p[2].trim() : "", p.length > 3 ? p[3].trim() : "",
-                        p.length > 4 && !p[4].trim().isEmpty() ? p[4].trim() : "kalip"));
+                        p.length > 4 && !p[4].trim().isEmpty() ? p[4].trim() : "kalip",
+                        p.length > 5 ? p[5].trim() : ""));
                 }
             }
         } catch (Exception ignored) { }
@@ -76,8 +79,20 @@ final class Words {
         return out.size() >= 2 ? out : list;
     }
 
+    /** Seçili tür ve seviyedeki öğeler. İkisine uyan yoksa önce seviye, sonra tür gevşetilir (QuizFilter ile aynı). */
+    static List<Word> pool(Context c, String kind, String level) {
+        List<Word> byKind = pool(c, kind);
+        if (level == null || level.equals(Prefs.LEVEL_MIXED)) return byKind;
+        List<Word> both = new ArrayList<>();
+        for (Word w : byKind) if (w.level.equals(level)) both.add(w);
+        if (both.size() >= 2) return both;
+        List<Word> byLevel = new ArrayList<>();
+        for (Word w : all(c)) if (w.level.equals(level)) byLevel.add(w);
+        return byLevel.size() >= 2 ? byLevel : byKind;
+    }
+
     static Question next(Context c) {
-        List<Word> list = pool(c, Prefs.mode(c));
+        List<Word> list = pool(c, Prefs.mode(c), Prefs.level(c));
         Word w = list.get(random.nextInt(list.size()));
         // Yanlış seçenek aynı türden ve doğru cevaba benzeyen bir öğe (bkz. Distractor), yoksa cevap belli olur.
         Word other = Distractor.pick(w, false, all(c), random);

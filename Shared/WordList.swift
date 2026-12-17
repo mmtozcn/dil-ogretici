@@ -2,9 +2,9 @@ import Foundation
 
 /// Günlük İngilizce sözlüğü. Kaynak: İngilizcede en sık kullanılan kelime listelerinin en güvenilir
 /// ikisinin kesişimi: NGSL 1.2 (New General Service List, ~2.800 kelime, 273 milyon kelimelik derlemden)
-/// ve Oxford 3000 (Oxford English Corpus sıklığı + öğrenen için önem). Çok temel A1 kelimeleri
-/// (the, dog, house gibi) ve dil bilgisi kelimeleri (zamir, artikel) çıkarıldı; A2–B2 kelimeler
-/// günlük hayat kategorilerine ayrıldı, bu kelimelerle kurulan kalıplar ve cümleler eklendi.
+/// ve Oxford 3000 (Oxford English Corpus sıklığı + öğrenen için önem), ileri seviye için Oxford 5000'in
+/// C1 kelimeleri. A1 öğeler (çok temel) ve dil bilgisi kelimeleri (zamir, artikel) yok; A2–C1 kelimeler
+/// günlük hayat kategorilerine ayrıldı, kalıplar ve cümleler eklendi. Seviyeler: Sozluk/Seviyeler.swift.
 /// Dosyalar Shared/Sozluk/ klasöründe. Her satır `ingilizce | türkçe | örnek | örneğin türkçesi`.
 /// Tür (kelime / kalıp / cümle) İngilizcesinden tahmin edilir, bkz. WordKind.swift.
 enum WordList {
@@ -15,7 +15,7 @@ enum WordList {
     /// (TV listesi de bu sırayla üretilir: DilOgreticiTV/tools/export_words.py)
     static let sections: [String] = [
         homeText, peopleText, workText, worldText, verbsText, adjectivesText, generalText,
-        phrasesText, sentencesText,
+        phrasesText, sentencesText, advancedText, advancedPhrasesText, advancedSentencesText,
     ]
 
     /// Uygulamayla gelen varsayılan liste.
