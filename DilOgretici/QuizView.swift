@@ -10,36 +10,46 @@ struct QuizView: View {
         ZStack {
             Theme.background.ignoresSafeArea()
 
-            VStack(spacing: 18) {
-                header
+            // Ekrana sığarsa eskisi gibi ortalanır, sığmazsa kaydırılabilir. "Sonraki" düğmesi hep altta görünür.
+            GeometryReader { geo in
+                ScrollView(.vertical) {
+                    VStack(spacing: 0) {
+                        header
+                            .padding(.bottom, 16)
+
+                        VStack(spacing: 10) {
+                            modePicker
+                            levelPicker
+                        }
+
+                        Spacer(minLength: 24)
+
+                        VStack(spacing: 16) {
+                            screenCard
+                            options
+                        }
+                        .id(model.question)
+                        .transition(.asymmetric(insertion: .push(from: .trailing), removal: .push(from: .trailing)))
+
+                        feedback
+                            .frame(minHeight: 96, alignment: .top)
+                            .padding(.top, 22)
+
+                        Spacer(minLength: 16)
+                    }
                     .padding(.horizontal, 20)
-
-                VStack(spacing: 8) {
-                    modePicker
-                    levelPicker
+                    .padding(.top, 12)
+                    .frame(minHeight: geo.size.height)
                 }
-                .padding(.horizontal, 20)
-
-                Spacer(minLength: 0)
-
-                VStack(spacing: 18) {
-                    screenCard
-                    options
-                }
-                .padding(.horizontal, 20)
-                .id(model.question)
-                .transition(.asymmetric(insertion: .push(from: .trailing), removal: .push(from: .trailing)))
-
-                feedback
-                    .frame(minHeight: 96, alignment: .top)
-                    .padding(.horizontal, 20)
-
-                Spacer(minLength: 0)
-
+                .scrollBounceBehavior(.basedOnSize)
+            }
+            .safeAreaInset(edge: .bottom) {
                 nextButton
                     .padding(.horizontal, 20)
+                    .padding(.top, 10)
+                    .padding(.bottom, 12)
+                    .background(Theme.background.opacity(0.95).ignoresSafeArea(edges: .bottom))
             }
-            .padding(.vertical, 12)
         }
         .onAppear { model.refreshDaily() }
         .onChange(of: scenePhase) { _, phase in
@@ -280,7 +290,7 @@ struct QuizView: View {
     @ViewBuilder
     private var feedback: some View {
         if model.isAnswered {
-            VStack(spacing: 10) {
+            VStack(spacing: 14) {
                 HStack(spacing: 6) {
                     Image(systemName: model.isCorrect ? "checkmark.circle.fill" : "xmark.circle.fill")
                     Text(model.isCorrect ? "Doğru!" : "Doğrusu: \(model.question.correctAnswer)")
@@ -289,7 +299,7 @@ struct QuizView: View {
                 .foregroundStyle(model.isCorrect ? Theme.mint : Theme.coral)
 
                 // İki şıkkın da anlamı, aynı biçimde alt alta: önce doğru, sonra yanlış şık.
-                VStack(spacing: 3) {
+                VStack(spacing: 6) {
                     meaningLine(model.current, icon: "checkmark", color: Theme.mint)
                     meaningLine(model.question.wrongWord, icon: "xmark", color: Theme.coral)
                 }

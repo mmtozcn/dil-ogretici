@@ -54,7 +54,7 @@ struct QuizCardView: View {
     }
 
     private var feedback: some View {
-        VStack(alignment: .leading, spacing: 4) {
+        VStack(alignment: .leading, spacing: 6) {
             HStack(spacing: 6) {
                 Image(systemName: quiz.isCorrect ? "checkmark.circle.fill" : "xmark.circle.fill")
                     .foregroundStyle(quiz.isCorrect ? Theme.mint : Theme.coral)
