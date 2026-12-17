@@ -5,12 +5,8 @@ import Foundation
 extension WordList {
     static let phrasesText = """
     # Kalıplar: günlük rutin
-    wake up | uyanmak | I wake up at seven every day. | Her gün yedide uyanırım.
-    get up | kalkmak (yataktan) | I don't want to get up. | Kalkmak istemiyorum.
     get dressed | giyinmek | Get dressed, we're leaving. | Giyin, çıkıyoruz.
-    take a shower | duş almak | I'm going to take a shower. | Duş alacağım.
     brush your teeth | dişlerini fırçalamak | Don't forget to brush your teeth. | Dişlerini fırçalamayı unutma.
-    have breakfast | kahvaltı yapmak | Let's have breakfast together. | Birlikte kahvaltı yapalım.
     make the bed | yatağı toplamak | Make your bed before school. | Okuldan önce yatağını topla.
     do the dishes | bulaşıkları yıkamak | It's your turn to do the dishes. | Bulaşık sırası sende.
     do the laundry | çamaşır yıkamak | I do the laundry on Sundays. | Çamaşırları pazar günleri yıkarım.
@@ -23,14 +19,12 @@ extension WordList {
     turn up | sesini açmak / gelmek | Turn up the music! | Müziğin sesini aç!
     turn down | sesini kısmak / reddetmek | Turn it down, please. | Sesini kıs lütfen.
     plug in | prize takmak | Plug in the charger. | Şarj aletini prize tak.
-    go to bed | yatmak | I usually go to bed at eleven. | Genelde on birde yatarım.
     fall asleep | uykuya dalmak | I fell asleep on the sofa. | Kanepede uyuyakaldım.
     stay up | uyumamak, geç yatmak | We stayed up all night. | Bütün gece uyumadık.
     oversleep | uyuyakalmak | I overslept and missed the bus. | Uyuyakaldım ve otobüsü kaçırdım.
     run late | geç kalmak üzere olmak | Sorry, I'm running late. | Kusura bakma, biraz gecikiyorum.
     on time | zamanında | The train was on time. | Tren zamanındaydı.
     in time | vaktinde, yetişerek | We got there just in time. | Tam vaktinde yetiştik.
-    at home | evde | I'm staying at home tonight. | Bu akşam evdeyim.
     day off | izin günü | Tomorrow is my day off. | Yarın izinliyim.
 
     # Kalıplar: yemek ve alışveriş
@@ -38,7 +32,6 @@ extension WordList {
     grab a bite | bir şeyler atıştırmak | Want to grab a bite? | Bir şeyler atıştıralım mı?
     order in | eve yemek söylemek | Let's just order in. | Eve yemek söyleyelim.
     run out of | tükenmek, bitmek | We've run out of milk. | Sütümüz bitti.
-    go shopping | alışverişe gitmek | Let's go shopping on Saturday. | Cumartesi alışverişe gidelim.
     try on | denemek (kıyafet) | Can I try this on? | Bunu deneyebilir miyim?
     pay for | -in parasını ödemek | I'll pay for dinner. | Akşam yemeğini ben öderim.
     pay back | borcu geri ödemek | I'll pay you back tomorrow. | Yarın borcumu öderim.
@@ -113,20 +106,13 @@ extension WordList {
     no worries | dert etme, sorun değil | No worries, I'll do it. | Dert etme, ben yaparım.
     my bad | benim hatam | Oops, my bad. | Pardon, benim hatam.
     fair enough | makul, peki | Fair enough, you win. | Peki, sen kazandın.
-    good luck | bol şans | Good luck with your exam! | Sınavında bol şans!
     take care | kendine iyi bak | Bye, take care! | Görüşürüz, kendine iyi bak!
-    see you later | sonra görüşürüz | See you later, guys. | Sonra görüşürüz millet.
     long time no see | görüşmeyeli uzun zaman oldu | Hey! Long time no see! | Hey! Görüşmeyeli uzun zaman oldu!
     what's up | naber | Hey, what's up? | Hey, naber?
     how come | nasıl oluyor da, neden | How come you're not ready? | Nasıl oluyor da hazır değilsin?
     so far | şimdiye kadar | So far, so good. | Şimdiye kadar her şey yolunda.
     no idea | hiçbir fikrim yok | No idea, sorry. | Hiçbir fikrim yok, kusura bakma.
-    of course | tabii ki | Of course you can come. | Tabii ki gelebilirsin.
     sure thing | tabii, ne demek | Sure thing, I'll send it now. | Tabii, hemen gönderiyorum.
-    no problem | sorun değil | No problem at all. | Hiç sorun değil.
-    excuse me | afedersiniz, pardon | Excuse me, is this seat taken? | Afedersiniz, bu koltuk dolu mu?
-    thanks a lot | çok teşekkürler | Thanks a lot for your help. | Yardımın için çok teşekkürler.
-    you're welcome | rica ederim | You're welcome, anytime. | Rica ederim, her zaman.
     after all | ne de olsa, sonuçta | After all, he's your brother. | Ne de olsa o senin kardeşin.
     at least | en azından | At least nobody got hurt. | En azından kimse yaralanmadı.
     at first | ilk başta | At first, I didn't like it. | İlk başta beğenmedim.
@@ -145,7 +131,6 @@ extension WordList {
     as soon as possible | en kısa zamanda | Call me as soon as possible. | Beni en kısa zamanda ara.
     in the end | sonunda | In the end, everything worked out. | Sonunda her şey yoluna girdi.
     on the other hand | öte yandan | On the other hand, it's cheaper. | Öte yandan daha ucuz.
-    for example | örneğin | I love fruit, for example apples. | Meyve severim, örneğin elma.
     such as | gibi | I like sports such as tennis. | Tenis gibi sporları severim.
     according to | -e göre | According to the news, it'll snow. | Haberlere göre kar yağacak.
     instead of | yerine | Let's walk instead of taking a taxi. | Taksi yerine yürüyelim.
@@ -209,9 +194,6 @@ extension WordList {
     set off | yola çıkmak | We set off early in the morning. | Sabah erkenden yola çıktık.
     get lost | kaybolmak / defol | We got lost in the old town. | Eski şehirde kaybolduk.
     look around | etrafa bakmak, gezinmek | We're just looking around. | Sadece bakınıyoruz.
-    look for | aramak | I'm looking for the station. | İstasyonu arıyorum.
-    go back | geri dönmek | Let's go back home. | Eve geri dönelim.
-    come back | geri gelmek | When are you coming back? | Ne zaman geri geliyorsun?
     get back | geri dönmek (varmak) | What time did you get back? | Saat kaçta döndün?
     get home | eve varmak | Text me when you get home. | Eve varınca mesaj at.
     give someone a ride | birini arabayla bırakmak | Can you give me a ride? | Beni bırakabilir misin?
@@ -224,8 +206,6 @@ extension WordList {
     round trip | gidiş dönüş | A round trip ticket, please. | Gidiş dönüş bir bilet lütfen.
     one way | tek yön | It's a one way street. | Tek yönlü bir sokak.
     on foot | yürüyerek | It's ten minutes on foot. | Yürüyerek on dakika.
-    next to | yanında | The bank is next to the pharmacy. | Banka eczanenin yanında.
-    in front of | önünde | I'll wait in front of the cinema. | Sinemanın önünde beklerim.
     far from | -den uzak | It's not far from here. | Buradan uzak değil.
     close to | -e yakın | We live close to the sea. | Denize yakın oturuyoruz.
 

@@ -2,11 +2,18 @@ import SwiftUI
 import UIKit
 import WidgetKit
 
-/// "Liste" sekmesi: kelime listesini kopyala → bir AI'da düzenlet → geri yapıştır.
+/// "Liste" sekmesi: listeler arasında seç / yeni liste oluştur; seçili listeyi kopyala → bir AI'da düzenlet → geri yapıştır.
 struct WordListView: View {
-    @State private var words: [Word] = WordList.all
+    @State private var words: [Word] = WordStore.activeWords
+    @State private var lists: [WordStore.ListInfo] = WordStore.lists
+    @State private var active: WordStore.ListInfo = WordStore.active
     @State private var isCustom = WordStore.isCustom
     @State private var canUndo = WordStore.canUndo
+    @State private var newListName = ""
+    @State private var askNewList = false
+    @State private var renaming: WordStore.ListInfo?
+    @State private var renameText = ""
+    @State private var deleting: WordStore.ListInfo?
     @State private var search = ""
     @State private var preview: ListPreview?
     @State private var toast: String?
@@ -24,19 +31,81 @@ struct WordListView: View {
         NavigationStack {
             List {
                 Section {
-                    LabeledContent("Kelime sayısı", value: "\(words.count)")
-                    LabeledContent("Kaynak", value: isCustom ? "Senin listen" : "Varsayılan liste")
-                    Button {
-                        UIPasteboard.general.string = WordListParser.aiPrompt(for: words)
-                        show("İstek ve liste kopyalandı. AI'ya yapıştır, isteğini yaz.")
-                    } label: {
-                        Label("Listeyi AI için kopyala", systemImage: "doc.on.doc")
+                    ForEach(lists) { list in
+                        Button {
+                            WordStore.setActive(list.id)
+                            listChanged("\(list.name) seçildi.")
+                        } label: {
+                            HStack {
+                                VStack(alignment: .leading, spacing: 2) {
+                                    Text(list.name)
+                                        .font(.system(size: 17, weight: .semibold, design: .rounded))
+                                        .foregroundStyle(Theme.text)
+                                    Text(listSubtitle(list))
+                                        .font(.caption).foregroundStyle(Theme.text3)
+                                }
+                                Spacer()
+                                if list.id == active.id {
+                                    Image(systemName: "checkmark.circle.fill").foregroundStyle(Theme.primary)
+                                }
+                            }
+                            .contentShape(Rectangle())
+                        }
+                        .buttonStyle(.plain)
+                        .swipeActions(edge: .trailing, allowsFullSwipe: false) {
+                            if !list.isGeneral {
+                                Button(role: .destructive) { deleting = list } label: { Label("Sil", systemImage: "trash") }
+                                Button { renameText = list.name; renaming = list } label: { Label("Adını değiştir", systemImage: "pencil") }
+                                    .tint(.indigo)
+                            }
+                        }
+                        .contextMenu {
+                            if !list.isGeneral {
+                                Button { renameText = list.name; renaming = list } label: { Label("Adını değiştir", systemImage: "pencil") }
+                                Button(role: .destructive) { deleting = list } label: { Label("Sil", systemImage: "trash") }
+                            }
+                        }
                     }
                     Button {
-                        UIPasteboard.general.string = WordListParser.format(words)
-                        show("Liste kopyalandı.")
+                        newListName = ""
+                        askNewList = true
                     } label: {
-                        Label("Sadece listeyi kopyala", systemImage: "list.bullet.clipboard")
+                        Label("Yeni liste oluştur", systemImage: "plus.circle.fill")
+                    }
+                } header: {
+                    SectionHeader("Listeler")
+                } footer: {
+                    Text("Quiz ve widget'lar seçili listeden sorar. Listeye dokunarak seç; kendi listelerini sola kaydırarak yeniden adlandırabilir ya da silebilirsin. İstatistiklerin listeler arasında ortaktır.")
+                }
+                .listRowBackground(Theme.card)
+
+                Section {
+                    LabeledContent("Kelime sayısı", value: "\(words.count)")
+                    if active.isGeneral {
+                        LabeledContent("Kaynak", value: isCustom ? "Senin düzenlemen" : "Varsayılan liste")
+                    }
+                    if words.count < WordStore.minimumCount {
+                        Text(words.isEmpty
+                             ? "Bu liste henüz boş. AI ile içerik oluşturup yapıştırana kadar quiz Genel listeden sorar."
+                             : "En az \(WordStore.minimumCount) kelime olana kadar quiz Genel listeden sorar.")
+                            .font(.footnote).foregroundStyle(.orange)
+                    }
+                    Button {
+                        UIPasteboard.general.string = words.isEmpty
+                            ? WordListParser.aiPromptNew(listName: active.name)
+                            : WordListParser.aiPrompt(for: words)
+                        show(words.isEmpty ? "İstek kopyalandı. AI'ya yapıştır, ne istediğini yaz."
+                                           : "İstek ve liste kopyalandı. AI'ya yapıştır, isteğini yaz.")
+                    } label: {
+                        Label(words.isEmpty ? "AI için istek kopyala" : "Listeyi AI için kopyala", systemImage: "doc.on.doc")
+                    }
+                    if !words.isEmpty {
+                        Button {
+                            UIPasteboard.general.string = WordListParser.format(words)
+                            show("Liste kopyalandı.")
+                        } label: {
+                            Label("Sadece listeyi kopyala", systemImage: "list.bullet.clipboard")
+                        }
                     }
                     PasteButton(payloadType: String.self) { strings in
                         let text = strings.joined(separator: "\n")
@@ -44,7 +113,7 @@ struct WordListView: View {
                     }
                     .labelStyle(.titleAndIcon)
                 } header: {
-                    SectionHeader("Listeyi düzenle")
+                    SectionHeader("\(active.name) listesini düzenle")
                 } footer: {
                     Text("1) \"Listeyi AI için kopyala\"ya bas. 2) ChatGPT, Claude gibi bir AI'ya yapıştır, köşeli parantezli yere ne istediğini yaz (\"50 yeni kalıp ekle\" gibi). 3) AI'nın cevabını kopyala ve \"Yapıştır\"a bas. Uygulamadan önce neyin değişeceğini görürsün.")
                 }
@@ -64,7 +133,7 @@ struct WordListView: View {
                             Button(role: .destructive) {
                                 confirmReset = true
                             } label: {
-                                Label("Varsayılan listeye dön", systemImage: "arrow.counterclockwise")
+                                Label("Genel listeyi varsayılana döndür", systemImage: "arrow.counterclockwise")
                             }
                         }
                     }
@@ -99,10 +168,41 @@ struct WordListView: View {
                 ListPreviewView(preview: item) {
                     WordStore.apply(item.result.words)
                     preview = nil
-                    listChanged("Yeni liste uygulandı: \(item.result.words.count) kelime.")
+                    listChanged("\(active.name) güncellendi: \(item.result.words.count) kelime.")
                 } onCancel: {
                     preview = nil
                 }
+            }
+            .alert("Yeni liste", isPresented: $askNewList) {
+                TextField("Ör. Mesleki İngilizce", text: $newListName)
+                Button("Oluştur") {
+                    let info = WordStore.create(name: newListName)
+                    listChanged("\(info.name) oluşturuldu. Şimdi \"AI için istek kopyala\" ile doldur.")
+                }
+                Button("Vazgeç", role: .cancel) {}
+            } message: {
+                Text("Liste boş başlar ve hemen seçilir. İçeriğini AI ile oluşturup yapıştırırsın.")
+            }
+            .alert("Adını değiştir", isPresented: Binding(get: { renaming != nil }, set: { if !$0 { renaming = nil } })) {
+                TextField("Liste adı", text: $renameText)
+                Button("Kaydet") {
+                    if let list = renaming { WordStore.rename(list.id, to: renameText) }
+                    renaming = nil
+                    listChanged("Liste adı değişti.")
+                }
+                Button("Vazgeç", role: .cancel) { renaming = nil }
+            }
+            .confirmationDialog(deleting.map { "\($0.name) silinsin mi?" } ?? "",
+                                isPresented: Binding(get: { deleting != nil }, set: { if !$0 { deleting = nil } }),
+                                titleVisibility: .visible) {
+                Button("Sil", role: .destructive) {
+                    if let list = deleting { WordStore.delete(list.id) }
+                    deleting = nil
+                    listChanged("Liste silindi.")
+                }
+                Button("Vazgeç", role: .cancel) { deleting = nil }
+            } message: {
+                Text("Bu liste geri getirilemez. İstatistiklerin kaybolmaz.")
             }
             .confirmationDialog("Varsayılan listeye dönülsün mü?", isPresented: $confirmReset, titleVisibility: .visible) {
                 Button("Varsayılana dön", role: .destructive) {
@@ -111,7 +211,7 @@ struct WordListView: View {
                 }
                 Button("Vazgeç", role: .cancel) {}
             } message: {
-                Text("Senin listen silinir; istersen \"Son değişikliği geri al\" ile geri getirebilirsin. İstatistiklerin kaybolmaz.")
+                Text("Genel listede yaptığın değişiklik silinir; istersen \"Son değişikliği geri al\" ile geri getirebilirsin. İstatistiklerin kaybolmaz.")
             }
             .overlay(alignment: .bottom) {
                 if let toast {
@@ -133,8 +233,16 @@ struct WordListView: View {
         preview = ListPreview(result: result, diff: diff)
     }
 
+    private func listSubtitle(_ list: WordStore.ListInfo) -> String {
+        let count = WordStore.count(of: list.id)
+        if list.isGeneral { return "\(count) öğe · uygulamayla gelen" }
+        return count == 0 ? "Boş" : "\(count) öğe"
+    }
+
     private func reload() {
-        words = WordList.all
+        words = WordStore.activeWords
+        lists = WordStore.lists
+        active = WordStore.active
         isCustom = WordStore.isCustom
         canUndo = WordStore.canUndo
     }

@@ -18,6 +18,21 @@ final class Prefs {
         }
     }
 
+    static final String LEVEL_MIXED = "karisik";
+    /** Seviyeler, sırayla: karışık, A2, B1, B1+, B2, C1 (iPhone/Mac'teki QuizLevel ile aynı). */
+    static final String[] LEVELS = {LEVEL_MIXED, "A2", "B1", "B1+", "B2", "C1"};
+
+    static String levelTitle(String l) {
+        switch (l) {
+            case "A2": return "Elementary (A2)";
+            case "B1": return "Pre-intermediate (B1)";
+            case "B1+": return "Intermediate (B1+)";
+            case "B2": return "Upper-intermediate (B2)";
+            case "C1": return "Advanced (C1)";
+            default: return "Karışık";
+        }
+    }
+
     private static SharedPreferences p(Context c) {
         return c.getSharedPreferences("dilogretici", Context.MODE_PRIVATE);
     }
@@ -30,6 +45,9 @@ final class Prefs {
 
     static String mode(Context c) { return p(c).getString("mode", MODE_MIXED); }
     static void setMode(Context c, String v) { p(c).edit().putString("mode", v).apply(); }
+
+    static String level(Context c) { return p(c).getString("level", LEVEL_MIXED); }
+    static void setLevel(Context c, String v) { p(c).edit().putString("level", v).apply(); }
 
     static long nextAt(Context c) { return p(c).getLong("nextAt", 0); }
     static void setNextAt(Context c, long v) { p(c).edit().putLong("nextAt", v).apply(); }

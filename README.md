@@ -9,7 +9,9 @@ Günlük konuşmada, filmlerde, oyunlarda ve internette sık geçen İngilizce k
 | **Mac** | `DilOgreticiMac/` | Menü çubuğunda dönen kelime, tıklayınca quiz paneli, ara ara sağ üstte beliren quiz |
 | **TV** (Google TV / Android TV) | `DilOgreticiTV/` | Film izlerken belirli aralıklarla filmi duraklatıp tam ekran 5 soruluk tur |
 
-Hepsi aynı sözlüğü kullanır: 2.431 öğe (1.973 kelime, 290 kalıp, 168 cümle), her biri örnek cümle ve cümlenin Türkçesiyle (`Shared/Sozluk/`).
+Hepsi aynı sözlüğü kullanır: 2.392 öğe (1.901 kelime, 321 kalıp, 170 cümle), her biri seviyesi, örnek cümlesi ve cümlenin Türkçesiyle (`Shared/Sozluk/`).
+
+**Seviye:** Karışık ya da tek seviye seçilebilir: Elementary (A2), Pre-intermediate (B1), Intermediate (B1+), Upper-intermediate (B2), Advanced (C1). Soru türü seçimiyle birlikte çalışır (ör. sadece B2 kalıplar). A1 öğe yok. iPhone'da quiz ekranındaki "Seviye" düğmesinden, Mac'te paneldeki seviye düğmelerinden ya da Ayarlar'dan, TV'de ayar ekranındaki "Seviye" düğmesinden değiştirilir.
 
 **Soru türü:** Karışık, Kelime, Kalıp ya da Cümle seçilebilir; sorular (ve kilit ekranı/menü çubuğu kelimesi) seçilen türden gelir. iPhone'da quiz ekranının üstünden (widget'lar da aynı ayarı kullanır), Mac'te panelden ya da Ayarlar'dan, TV'de ayar ekranındaki "Soru türü" düğmesinden değiştirilir.
 
@@ -27,6 +29,7 @@ Hepsi aynı sözlüğü kullanır: 2.431 öğe (1.973 kelime, 290 kalıp, 168 c�
 - 🔊 İngilizce telaffuz, puan, seri, günlük hedef halkası ve kelime bazında istatistikler.
 - Akşam hatırlatıcısı (varsayılan 20:00); günlük hedef tutunca o günün bildirimi silinir.
 - **Liste** sekmesi: listeyi kopyala, bir yapay zekâya düzenlet, geri yapıştır. Biçim her satırda `ingilizce | türkçe | örnek cümle | cümlenin türkçesi`.
+- **Birden fazla liste**: hazır "Genel" listenin yanında kendi listelerini (ör. "Mesleki İngilizce") oluşturabilirsin. Yeni liste boş başlar; "AI için istek kopyala" ile bir yapay zekâdan içerik iste, cevabı yapıştır. Quiz ve widget'lar seçili listeden sorar (listede 10 öğe olana kadar Genel'den). Listeler adlandırılabilir ve silinebilir; istatistikler listeler arasında ortaktır. Mac panelinin Liste bölümünde de aynısı var (Mac verisi iPhone'dan ayrı).
 - Kilit ekranı widget'ı: iOS widget'ı her ekran açılışında yenilemeye izin vermediği için her dakika yeni kelime gösteren bir zaman çizelgesi kullanır. Dokununca hemen sonraki kelimeye geçer.
 - Quiz widget'ı (küçük/orta): uygulamayı açmadan widget içinde cevaplanır.
 
@@ -58,7 +61,8 @@ Android Studio gerekmez; düz Java ve Android SDK araçlarıyla derlenir. Derlem
 
 ## Kelime listesi
 
-- Kaynak: İngilizcede en sık kullanılan kelime listelerinin en güvenilir ikisinin kesişimi, [NGSL 1.2](https://www.newgeneralservicelist.com/) (New General Service List) ve [Oxford 3000](https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000). Çok temel A1 kelimeleri ve dil bilgisi kelimeleri (zamir, artikel) çıkarıldı, A2–B2 kelimeler günlük hayat kategorilerine ayrıldı; bu kelimelerle kurulan kalıplar ve hazır cümleler eklendi.
+- Kaynak: İngilizcede en sık kullanılan kelime listelerinin en güvenilir ikisinin kesişimi, [NGSL 1.2](https://www.newgeneralservicelist.com/) (New General Service List) ve [Oxford 3000](https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000). Çok temel A1 kelimeleri ve dil bilgisi kelimeleri (zamir, artikel) çıkarıldı, A2–B2 kelimeler günlük hayat kategorilerine ayrıldı; bu kelimelerle kurulan kalıplar ve hazır cümleler eklendi. İleri seviye (C1) için Oxford 5000'in C1 kelimeleri, deyimler ve cümleler eklendi (`SozlukIleri`).
+- `Shared/Sozluk/Seviyeler.swift`: her öğenin seviyesi. Kelimelerde Oxford 3000/5000 seviyesi; B1 kelimeler sıklığa göre B1 ve B1+ olarak ikiye ayrıldı. Kalıp ve cümlelerin seviyesi elle verildi. `Shared/WordLevel.swift`: seviye ve seviye seçimi.
 - `Shared/WordList.swift`: bölümlerin sırası ve listeyi birleştiren kod.
 - `Shared/Sozluk/`: sözlük dosyaları. `SozlukEv` (ev, yemek, alışveriş, para, giyim), `SozlukInsan` (ilişkiler, duygular, karakter, beden, sağlık), `SozlukIs` (iş, okul, teknoloji, belgeler), `SozlukDunya` (şehir, seyahat, doğa, haberler, eğlence ve spor), `SozlukFiil` (genel fiiller), `SozlukSifat` (sıfat, zarf, bağlaç), `SozlukGenel` (zaman, miktar, soyut isimler), `SozlukKalip` (phrasal verb ve kalıplar), `SozlukCumle` (günlük cümleler). Her satır `ingilizce | türkçe | örnek | örneğin türkçesi`.
 - `Shared/WordKind.swift`: tür (kelime / kalıp / cümle) İngilizcesinden tahmin edilir: tek kelime → kelime, `. ? !` ile biten ya da özneyle başlayan → cümle, gerisi kalıp. Tahminin tutmadığı öğeler aynı dosyadaki düzeltme listesindedir. Kendi yapıştırdığın listeye de aynı kural uygulanır.

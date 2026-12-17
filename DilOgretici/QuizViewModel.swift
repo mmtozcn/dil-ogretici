@@ -27,6 +27,9 @@ final class QuizViewModel: ObservableObject {
     /// Soru türü (Karışık / Kelime / Kalıp / Cümle). Widget'lar da aynı ayarı kullanır.
     @Published private(set) var mode = QuizMode.current
 
+    /// Seviye (Karışık ya da Elementary A2 … Advanced C1). Widget'lar da aynı ayarı kullanır.
+    @Published private(set) var level = QuizLevel.current
+
     init() {
         question = QuizQuestion.next()
     }
@@ -35,6 +38,15 @@ final class QuizViewModel: ObservableObject {
         guard newMode != mode else { return }
         mode = newMode
         QuizMode.current = newMode
+        UISelectionFeedbackGenerator().selectionChanged()
+        next()
+        WidgetCenter.shared.reloadAllTimelines()
+    }
+
+    func setLevel(_ newLevel: QuizLevel) {
+        guard newLevel != level else { return }
+        level = newLevel
+        QuizLevel.current = newLevel
         UISelectionFeedbackGenerator().selectionChanged()
         next()
         WidgetCenter.shared.reloadAllTimelines()

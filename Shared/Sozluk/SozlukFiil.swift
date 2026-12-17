@@ -5,7 +5,6 @@ import Foundation
 extension WordList {
     static let verbsText = """
     # Fiiller: düşünmek, bilmek, karar vermek
-    understand | anlamak | I don't understand the question. | Soruyu anlamıyorum.
     realize | fark etmek | I didn't realize it was so late. | Bu kadar geç olduğunu fark etmemişim.
     recognize | tanımak | I didn't recognize you with short hair! | Kısa saçla seni tanıyamadım!
     notice | fark etmek | Did you notice anything strange? | Tuhaf bir şey fark ettin mi?
@@ -18,24 +17,16 @@ extension WordList {
     doubt | şüphe, şüphe etmek | I doubt he'll come. | Geleceğinden şüpheliyim.
     suspect | şüphelenmek, şüpheli | I suspect he's lying. | Yalan söylediğinden şüpheleniyorum.
     consider | düşünmek, göz önünde bulundurmak | Have you considered moving abroad? | Yurt dışına taşınmayı düşündün mü?
-    decide | karar vermek | I can't decide what to wear. | Ne giyeceğime karar veremiyorum.
     decision | karar | It was a tough decision. | Zor bir karardı.
-    choose | seçmek | Choose whatever you like. | Ne istersen seç.
     choice | seçim, tercih | You have no choice. | Başka seçeneğin yok.
     select | seçmek | Select a language from the list. | Listeden bir dil seç.
-    prefer | tercih etmek | I prefer tea to coffee. | Çayı kahveye tercih ederim.
     intend | niyet etmek | I didn't intend to hurt you. | Seni incitmek istememiştim.
-    guess | tahmin etmek | Guess who I saw today! | Bil bakalım bugün kimi gördüm!
     predict | tahmin etmek, öngörmek | Nobody could predict the result. | Kimse sonucu tahmin edemezdi.
     estimate | tahmin, tahmin etmek | It's only a rough estimate. | Sadece kaba bir tahmin.
     calculate | hesaplamak | Let me calculate the total. | Toplamı hesaplayayım.
     count | saymak | Count to ten. | Ona kadar say.
     measure | ölçmek, önlem | Measure the window before you buy curtains. | Perde almadan önce pencereyi ölç.
-    compare | karşılaştırmak | Don't compare yourself to others. | Kendini başkalarıyla kıyaslama.
     judge | yargılamak, hakem | Don't judge people by their looks. | İnsanları görünüşlerine göre yargılama.
-    believe | inanmak | I can't believe it! | İnanamıyorum!
-    imagine | hayal etmek | Imagine living by the sea. | Deniz kenarında yaşadığını hayal et.
-    forget | unutmak | Don't forget your keys. | Anahtarlarını unutma.
     ignore | görmezden gelmek | Just ignore him. | Onu görmezden gel.
     focus | odaklanmak | I need to focus on my work. | İşime odaklanmam lazım.
     identify | tanımlamak, teşhis etmek | Can you identify the man in the photo? | Fotoğraftaki adamı teşhis edebilir misin?
@@ -44,7 +35,6 @@ extension WordList {
     investigate | soruşturmak, araştırmak | The police are investigating. | Polis soruşturuyor.
     examine | incelemek, muayene etmek | The doctor examined my leg. | Doktor bacağımı muayene etti.
     observe | gözlemlemek | Just sit and observe. | Sadece otur ve gözlemle.
-    check | kontrol etmek | Check your answers. | Cevaplarını kontrol et.
     determine | belirlemek | We need to determine the cause. | Sebebini belirlememiz lazım.
     define | tanımlamak | How would you define success? | Başarıyı nasıl tanımlarsın?
     interpret | yorumlamak | How do you interpret this? | Bunu nasıl yorumluyorsun?
@@ -57,7 +47,6 @@ extension WordList {
     suggest | önermek | What do you suggest? | Ne önerirsin?
     recommend | tavsiye etmek | Can you recommend a good restaurant? | İyi bir restoran tavsiye edebilir misin?
     advise | tavsiye etmek, öğüt vermek | I'd advise you to wait. | Beklemeni tavsiye ederim.
-    advice | tavsiye, öğüt | Can I give you some advice? | Sana bir tavsiye verebilir miyim?
     warn | uyarmak | I warned you! | Seni uyarmıştım!
     complain | şikâyet etmek | Stop complaining. | Şikâyet etmeyi bırak.
     complaint | şikâyet | I want to make a complaint. | Şikâyette bulunmak istiyorum.
@@ -68,8 +57,6 @@ extension WordList {
     announce | duyurmak, ilan etmek | They announced their engagement. | Nişanlandıklarını duyurdular.
     declare | beyan etmek, ilan etmek | Do you have anything to declare? | Beyan edecek bir şeyiniz var mı?
     express | ifade etmek | It's hard to express how I feel. | Nasıl hissettiğimi ifade etmek zor.
-    describe | tarif etmek, betimlemek | Can you describe the man? | Adamı tarif edebilir misin?
-    discuss | tartışmak, konuşmak | Let's discuss it tomorrow. | Yarın konuşalım.
     discussion | tartışma, görüşme | We had a long discussion. | Uzun bir görüşme yaptık.
     debate | tartışma, münazara | There's a big debate about it. | Bu konuda büyük bir tartışma var.
     communicate | iletişim kurmak | We communicate mostly by text. | Çoğunlukla mesajla iletişim kuruyoruz.
@@ -85,28 +72,17 @@ extension WordList {
     accept | kabul etmek | I accept your apology. | Özrünü kabul ediyorum.
     approve | onaylamak | My boss approved the plan. | Patronum planı onayladı.
     appreciate | takdir etmek, minnettar olmak | I really appreciate it. | Gerçekten minnettarım.
-    thank | teşekkür etmek | I can't thank you enough. | Sana ne kadar teşekkür etsem az.
     greet | selamlamak, karşılamak | She greeted us at the door. | Bizi kapıda karşıladı.
-    call | aramak, çağırmak | Call me later. | Sonra beni ara.
-    answer | cevap, cevaplamak | Answer the phone! | Telefona bak!
 
     # Fiiller: yapmak ve hareket
     allow | izin vermek | Dogs aren't allowed inside. | Köpeklerin içeri girmesine izin yok.
-    let | izin vermek, bırakmak | Let me help you. | Sana yardım edeyim.
     avoid | kaçınmak | Try to avoid the city center. | Şehir merkezinden kaçınmaya çalış.
     prevent | önlemek | Wash your hands to prevent infection. | Enfeksiyonu önlemek için ellerini yıka.
     protect | korumak | Sunscreen protects your skin. | Güneş kremi cildini korur.
-    prepare | hazırlamak, hazırlanmak | I need to prepare for the meeting. | Toplantıya hazırlanmam lazım.
     arrange | ayarlamak, düzenlemek | I'll arrange a taxi for you. | Senin için bir taksi ayarlarım.
     attempt | denemek, girişim | He failed on his first attempt. | İlk denemesinde başarısız oldu.
-    try | denemek, çalışmak | Try this cake. | Bu keki dene.
     continue | devam etmek | Please continue. | Lütfen devam edin.
-    stop | durmak, durdurmak | Stop the car! | Arabayı durdur!
-    finish | bitirmek | Did you finish your work? | İşini bitirdin mi?
-    complete | tamamlamak, tam | The house is almost complete. | Ev neredeyse tamamlandı.
-    create | yaratmak, oluşturmak | Create a new account. | Yeni bir hesap oluştur.
     develop | geliştirmek | They develop mobile games. | Mobil oyunlar geliştiriyorlar.
-    build | inşa etmek | They're building a new hospital. | Yeni bir hastane inşa ediyorlar.
     construct | inşa etmek, kurmak | The bridge was constructed in 1990. | Köprü 1990'da inşa edildi.
     destroy | yok etmek, mahvetmek | The fire destroyed the house. | Yangın evi yok etti.
     damage | hasar, zarar vermek | The storm damaged the roof. | Fırtına çatıya zarar verdi.
@@ -119,8 +95,6 @@ extension WordList {
     reveal | ortaya çıkarmak, açıklamak | She revealed her secret. | Sırrını açıkladı.
     replace | değiştirmek, yerine koymak | We need to replace the battery. | Pili değiştirmemiz lazım.
     remove | çıkarmak, kaldırmak | Remove your shoes, please. | Ayakkabılarınızı çıkarın lütfen.
-    add | eklemek | Add some sugar. | Biraz şeker ekle.
-    include | içermek, dahil etmek | Breakfast is included. | Kahvaltı dahil.
     contain | içermek | Does this contain nuts? | Bunda fındık fıstık var mı?
     involve | içermek, dahil etmek | The job involves a lot of travel. | İş çok seyahat gerektiriyor.
     consist | oluşmak | The team consists of five people. | Ekip beş kişiden oluşuyor.
@@ -128,16 +102,13 @@ extension WordList {
     divide | bölmek | Divide the cake into eight pieces. | Keki sekiz parçaya böl.
     split | bölmek, paylaşmak / ayrılmak | Let's split the bill. | Hesabı bölüşelim.
     separate | ayırmak, ayrı | Keep them separate. | Onları ayrı tut.
-    join | katılmak | Do you want to join us? | Bize katılmak ister misin?
     attend | katılmak (etkinlik) | I can't attend the meeting. | Toplantıya katılamıyorum.
     participate | katılmak (yer almak) | Everyone has to participate. | Herkes katılmak zorunda.
-    own | sahip olmak, kendi | Do you own a car? | Araban var mı?
     possess | sahip olmak | He possesses a rare talent. | Nadir bir yeteneğe sahip.
     gain | kazanmak, almak | I gained two kilos. | İki kilo aldım.
     obtain | elde etmek | Where did you obtain this information? | Bu bilgiyi nereden edindin?
     acquire | edinmek | He acquired a taste for coffee. | Kahveye alıştı.
     receive | almak (gelen) | Did you receive my message? | Mesajımı aldın mı?
-    send | göndermek | Send me a photo. | Bana bir fotoğraf gönder.
     provide | sağlamak | The hotel provides free Wi-Fi. | Otel ücretsiz Wi-Fi sağlıyor.
     offer | teklif etmek, teklif | Can I offer you a drink? | Sana bir içecek ikram edebilir miyim?
     serve | servis etmek, hizmet etmek | Dinner is served at eight. | Akşam yemeği sekizde servis ediliyor.
@@ -147,15 +118,10 @@ extension WordList {
     settle | yerleşmek / halletmek | Let's settle this now. | Bunu şimdi halledelim.
     resolve | çözmek, karara bağlamak | The issue was resolved quickly. | Sorun hızla çözüldü.
     maintain | sürdürmek, bakımını yapmak | It's hard to maintain an old car. | Eski bir arabanın bakımı zor.
-    keep | tutmak, saklamak, devam etmek | Keep going! | Devam et!
     remain | kalmak | Please remain seated. | Lütfen oturmaya devam edin.
-    stay | kalmak | Can you stay for dinner? | Akşam yemeğine kalabilir misin?
-    leave | ayrılmak, bırakmak | Don't leave me here. | Beni burada bırakma.
-    return | dönmek, iade etmek | I'll return the book tomorrow. | Kitabı yarın iade ederim.
     reach | ulaşmak, uzanmak | I can't reach the top shelf. | En üst rafa yetişemiyorum.
     approach | yaklaşmak, yaklaşım | A man approached me on the street. | Sokakta bir adam bana yaklaştı.
     enter | girmek | Knock before you enter. | Girmeden önce kapıyı çal.
-    follow | takip etmek, izlemek | Follow me. | Beni takip et.
     lead | yol göstermek, liderlik etmek | You lead, I'll follow. | Sen önden git, ben takip ederim.
     accompany | eşlik etmek | Children must be accompanied by an adult. | Çocuklara bir yetişkin eşlik etmeli.
     gather | toplanmak, toplamak | We gathered around the fire. | Ateşin etrafında toplandık.
@@ -163,7 +129,6 @@ extension WordList {
     pick | seçmek / toplamak | Pick a card. | Bir kart seç.
     grab | kapmak, hızlıca almak | Grab your coat, let's go. | Montunu kap, gidelim.
     hold | tutmak | Hold my hand. | Elimi tut.
-    carry | taşımak | Can you carry this bag? | Bu çantayı taşıyabilir misin?
     lift | kaldırmak, asansör | I can't lift this box. | Bu kutuyu kaldıramıyorum.
     drop | düşürmek, bırakmak | I dropped my phone. | Telefonumu düşürdüm.
     pull | çekmek | Pull the door, don't push. | Kapıyı çek, itme.
@@ -181,20 +146,15 @@ extension WordList {
     roll | yuvarlanmak, yuvarlamak | The ball rolled under the car. | Top arabanın altına yuvarlandı.
     slide | kaymak | The kids slid down the hill. | Çocuklar tepeden aşağı kaydı.
     slip | kaymak, kayıp düşmek | I slipped on the ice. | Buzda kaydım.
-    fall | düşmek | Don't fall! | Düşme!
     rise | yükselmek, doğmak | Prices keep rising. | Fiyatlar artmaya devam ediyor.
     raise | yükseltmek, kaldırmak / büyütmek | Raise your hand if you know. | Biliyorsan elini kaldır.
     lay | yatırmak, sermek | Lay the baby on the bed. | Bebeği yatağa yatır.
-    sit | oturmak | Sit down, please. | Oturun lütfen.
-    stand | ayakta durmak / katlanmak | I can't stand this music. | Bu müziğe katlanamıyorum.
     rest | dinlenmek, geri kalan | Get some rest. | Biraz dinlen.
-    move | hareket etmek, taşınmak | We're moving next month. | Gelecek ay taşınıyoruz.
     stretch | esnemek, germek | Stretch before you run. | Koşmadan önce esneme yap.
     float | yüzmek (su üstünde), süzülmek | Wood floats on water. | Tahta suda yüzer.
     flow | akmak, akış | The river flows into the sea. | Nehir denize akar.
     spread | yaymak, yayılmak | The news spread fast. | Haber hızla yayıldı.
     empty | boş, boşaltmak | The fridge is empty. | Buzdolabı bomboş.
-    open | açmak, açık | Open the window. | Pencereyi aç.
     shut | kapatmak | Shut the door! | Kapıyı kapat!
     cover | örtmek, kapsamak | Cover your mouth when you cough. | Öksürürken ağzını kapat.
     stick | yapıştırmak / takılmak | Stick the photo on the wall. | Fotoğrafı duvara yapıştır.
@@ -202,7 +162,6 @@ extension WordList {
     load | yüklemek, yük | The page won't load. | Sayfa yüklenmiyor.
     pile | yığın, yığmak | There's a pile of clothes on the bed. | Yatakta bir yığın kıyafet var.
     mark | işaretlemek, iz | Mark the date on your calendar. | Tarihi takvimine işaretle.
-    point | işaret etmek / nokta | Don't point at people. | İnsanları parmakla gösterme.
     display | sergilemek, ekran | Prices are displayed in euros. | Fiyatlar euro olarak gösteriliyor.
     transfer | aktarmak, transfer | I transferred the money yesterday. | Parayı dün havale ettim.
     convert | dönüştürmek, çevirmek | Convert the file to PDF. | Dosyayı PDF'ye dönüştür.
@@ -217,27 +176,17 @@ extension WordList {
     decrease | azalmak, düşüş | The number of visitors decreased. | Ziyaretçi sayısı azaldı.
     reduce | azaltmak | Reduce the speed. | Hızı azalt.
     decline | düşmek, reddetmek | She declined the invitation. | Daveti kibarca reddetti.
-    grow | büyümek, yetiştirmek | You've grown so much! | Ne kadar büyümüşsün!
     affect | etkilemek | The weather affects my mood. | Hava ruh halimi etkiliyor.
     influence | etkilemek, etki | My dad influenced me a lot. | Babam beni çok etkiledi.
     cause | neden olmak, sebep | What caused the accident? | Kazaya ne sebep oldu?
     lead to | yol açmak | Stress can lead to illness. | Stres hastalığa yol açabilir.
-    result | sonuç | The results are in. | Sonuçlar çıktı.
-    happen | olmak, meydana gelmek | What happened? | Ne oldu?
     occur | meydana gelmek, aklına gelmek | It never occurred to me. | Hiç aklıma gelmedi.
     appear | görünmek, ortaya çıkmak | He appeared out of nowhere. | Birden ortaya çıktı.
     disappear | kaybolmak, ortadan kaybolmak | My keys just disappeared. | Anahtarlarım resmen kayboldu.
     emerge | ortaya çıkmak | New problems emerged. | Yeni sorunlar ortaya çıktı.
     exist | var olmak | Do ghosts exist? | Hayaletler var mı?
     seem | gibi görünmek | You seem tired. | Yorgun görünüyorsun.
-    look | bakmak, görünmek | You look great! | Harika görünüyorsun!
-    sound | gibi gelmek, ses | That sounds like fun. | Kulağa eğlenceli geliyor.
-    feel | hissetmek | How do you feel today? | Bugün nasıl hissediyorsun?
     smell | koku, kokmak | Something smells good! | Bir şey güzel kokuyor!
-    hear | duymak | Can you hear me? | Beni duyabiliyor musun?
-    listen | dinlemek | Listen to me. | Beni dinle.
-    watch | izlemek | Watch your step. | Adımına dikkat et.
-    see | görmek | I see what you mean. | Ne demek istediğini anlıyorum.
     suffer | acı çekmek | He suffers from back pain. | Sırt ağrısı çekiyor.
     struggle | mücadele etmek, zorlanmak | I'm struggling with math. | Matematikte zorlanıyorum.
     hesitate | tereddüt etmek | Don't hesitate to call me. | Beni aramaktan çekinme.
@@ -251,7 +200,6 @@ extension WordList {
     accuse | suçlamak | Are you accusing me? | Beni mi suçluyorsun?
     punish | cezalandırmak | Don't punish the kids. | Çocukları cezalandırma.
     reward | ödül, ödüllendirmek | There's a reward for finding the dog. | Köpeği bulana ödül var.
-    enjoy | keyif almak | Enjoy your meal! | Afiyet olsun!
     entertain | eğlendirmek, ağırlamak | The kids entertained themselves. | Çocuklar kendi kendilerine eğlendi.
     amaze | hayrete düşürmek | You never cease to amaze me. | Beni şaşırtmaya devam ediyorsun.
     inspire | ilham vermek | Her story inspired me. | Onun hikâyesi bana ilham verdi.
@@ -261,11 +209,9 @@ extension WordList {
     confuse | kafasını karıştırmak | These instructions confuse me. | Bu talimatlar kafamı karıştırıyor.
     disturb | rahatsız etmek | Do not disturb. | Rahatsız etmeyin.
     interrupt | sözünü kesmek | Sorry to interrupt. | Sözünü kestiğim için kusura bakma.
-    wait | beklemek | Wait for me! | Beni bekle!
     hurry | acele etmek | Hurry up! | Acele et!
     cope | başa çıkmak | How do you cope with stress? | Stresle nasıl başa çıkıyorsun?
     require | gerektirmek | This job requires patience. | Bu iş sabır gerektiriyor.
-    need | ihtiyaç duymak | I need a coffee. | Bir kahveye ihtiyacım var.
     lack | eksiklik, eksik olmak | He lacks confidence. | Özgüveni eksik.
     ensure | sağlamak, garanti etmek | Please ensure the door is locked. | Lütfen kapının kilitli olduğundan emin olun.
     guarantee | garanti, garanti etmek | I can't guarantee anything. | Hiçbir şeyi garanti edemem.
@@ -276,7 +222,6 @@ extension WordList {
     compete | yarışmak, rekabet etmek | Ten teams will compete. | On takım yarışacak.
     challenge | meydan okumak, zorluk | I challenge you to a race. | Seni yarışa davet ediyorum.
     encounter | karşılaşmak | We encountered some problems. | Bazı sorunlarla karşılaştık.
-    face | yüzleşmek, yüz | You have to face your fears. | Korkularınla yüzleşmelisin.
     pursue | peşinden gitmek | Pursue your dreams. | Hayallerinin peşinden git.
     seek | aramak (resmi) | She's seeking a new job. | Yeni bir iş arıyor.
     establish | kurmak | The company was established in 1990. | Şirket 1990'da kuruldu.
@@ -284,7 +229,6 @@ extension WordList {
     operate | çalıştırmak / ameliyat etmek | Can you operate this machine? | Bu makineyi kullanabilir misin?
     function | çalışmak, işlev | The app doesn't function offline. | Uygulama çevrimdışı çalışmıyor.
     conduct | yürütmek, yönetmek | They conducted a survey. | Bir anket yürüttüler.
-    run | koşmak / işletmek / çalışmak | She runs a small café. | Küçük bir kafe işletiyor.
     release | yayınlamak, serbest bırakmak | The album will be released in May. | Albüm mayısta çıkacak.
     publish | yayımlamak | She published her first book. | İlk kitabını yayımladı.
     invent | icat etmek | Who invented the telephone? | Telefonu kim icat etti?
@@ -339,7 +283,5 @@ extension WordList {
     trap | tuzak, kapana kıstırmak | We were trapped in the elevator. | Asansörde mahsur kaldık.
     melt | erimek | The ice cream is melting. | Dondurma eriyor.
     flash | yanıp sönmek, flaş | The light is flashing. | Işık yanıp sönüyor.
-    wash | yıkamak | Wash your hands. | Ellerini yıka.
-    clean | temizlemek, temiz | Clean your room! | Odanı temizle!
     """
 }

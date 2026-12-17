@@ -46,6 +46,7 @@ enum Distractor {
         let otherT = reversed ? t.tr : t.en, otherC = reversed ? c.tr : c.en
         var s = 0.0
         s += t.isQuestion == c.isQuestion ? 3 : -3
+        if let a = t.level, a == c.level { s += 1.5 }   // aynı seviyeden şık: ileri seviyede kolay şık gelmesin
         s -= 0.6 * Double(abs(shownT.count - shownC.count))
         s += 1.5 * Double(Set(shownT).intersection(shownC).count)
         s += 1.0 * Double(Set(otherT).intersection(otherC).count)
@@ -83,6 +84,7 @@ enum Distractor {
         let index: Int
         let key: String
         let kind: WordKind
+        let level: WordLevel?
         let en: [String]
         let tr: [String]
         let trLong: Set<String>
@@ -97,6 +99,7 @@ enum Distractor {
             self.index = index
             key = WordKind.normalize(word.english)
             kind = word.kind
+            level = word.level
             en = Distractor.tokens(word.english, turkish: false)
             tr = Distractor.tokens(word.turkish, turkish: true)
             trLong = Set(tr.filter { $0.count >= 4 && !Distractor.helperWords.contains($0) })

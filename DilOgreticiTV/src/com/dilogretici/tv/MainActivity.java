@@ -16,7 +16,7 @@ import android.widget.TextView;
 /** TV'deki ayar ekranı: aç/kapat, sıklık, şimdi dene, skor. */
 public class MainActivity extends Activity {
     private TextView status;
-    private Button toggle, interval, mode, speech, pause;
+    private Button toggle, interval, mode, level, speech, pause;
 
     private int dp(float v) {
         return Math.round(TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_DIP, v, getResources().getDisplayMetrics()));
@@ -89,6 +89,13 @@ public class MainActivity extends Activity {
             Prefs.setMode(this, next);
             refresh();
         });
+        level = button(root, "", () -> {
+            String cur = Prefs.level(this), next = Prefs.LEVELS[0];
+            for (int i = 0; i < Prefs.LEVELS.length; i++)
+                if (Prefs.LEVELS[i].equals(cur)) next = Prefs.LEVELS[(i + 1) % Prefs.LEVELS.length];
+            Prefs.setLevel(this, next);
+            refresh();
+        });
         speech = button(root, "", () -> { Prefs.setSpeech(this, !Prefs.speech(this)); refresh(); });
         pause = button(root, "", () -> { Prefs.setPause(this, !Prefs.pause(this)); refresh(); });
         button(root, "Şimdi bir soru göster", () -> {
@@ -124,10 +131,11 @@ public class MainActivity extends Activity {
         toggle.setText(Prefs.enabled(this) ? "Quiz: AÇIK (kapatmak için bas)" : "Quiz: KAPALI (açmak için bas)");
         interval.setText("Sıklık: " + Prefs.intervalMinutes(this) + " dakikada bir");
         mode.setText("Soru türü: " + Prefs.modeTitle(Prefs.mode(this)) + "  (değiştirmek için bas)");
+        level.setText("Seviye: " + Prefs.levelTitle(Prefs.level(this)) + "  (değiştirmek için bas)");
         speech.setText("Sesli okuma: " + (Prefs.speech(this) ? "AÇIK" : "KAPALI"));
         pause.setText("Soru çıkınca filmi duraklat: " + (Prefs.pause(this) ? "AÇIK" : "KAPALI"));
         String perm = Settings.canDrawOverlays(this) ? "" : "\n⚠ Ekran üstü gösterme izni yok";
         status.setText("Doğru: " + Prefs.correct(this) + "   Yanlış: " + Prefs.wrong(this)
-            + "   Seri: " + Prefs.streak(this) + "\n" + Words.all(this).size() + " öğe  ·  bu türde " + Words.pool(this, Prefs.mode(this)).size() + perm);
+            + "   Seri: " + Prefs.streak(this) + "\n" + Words.all(this).size() + " öğe  ·  seçime uyan " + Words.pool(this, Prefs.mode(this), Prefs.level(this)).size() + perm);
     }
 }

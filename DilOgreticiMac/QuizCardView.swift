@@ -54,7 +54,7 @@ struct QuizCardView: View {
     }
 
     private var feedback: some View {
-        VStack(alignment: .leading, spacing: 4) {
+        VStack(alignment: .leading, spacing: 6) {
             HStack(spacing: 6) {
                 Image(systemName: quiz.isCorrect ? "checkmark.circle.fill" : "xmark.circle.fill")
                     .foregroundStyle(quiz.isCorrect ? Theme.mint : Theme.coral)
@@ -71,6 +71,11 @@ struct QuizCardView: View {
             Text("\(quiz.word.english) = \(quiz.word.turkish)")
                 .font(.system(size: 11, weight: .semibold))
                 .foregroundStyle(Theme.primary)
+            // Yanlış şıkkın da anlamı, doğrusunun altında aynı biçimde (ör. "ölüm" ile "ölmek").
+            let wrong = quiz.question.wrongWord
+            Text("\(wrong.english) = \(wrong.turkish)")
+                .font(.system(size: 11, weight: .semibold))
+                .foregroundStyle(Theme.coral)
             HStack(alignment: .firstTextBaseline, spacing: 6) {
                 Text("“\(quiz.word.example)”")
                     .font(.system(size: 11)).italic()

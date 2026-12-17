@@ -10,33 +10,46 @@ struct QuizView: View {
         ZStack {
             Theme.background.ignoresSafeArea()
 
-            VStack(spacing: 18) {
-                header
+            // Ekrana sığarsa eskisi gibi ortalanır, sığmazsa kaydırılabilir. "Sonraki" düğmesi hep altta görünür.
+            GeometryReader { geo in
+                ScrollView(.vertical) {
+                    VStack(spacing: 0) {
+                        header
+                            .padding(.bottom, 16)
+
+                        VStack(spacing: 10) {
+                            modePicker
+                            levelPicker
+                        }
+
+                        Spacer(minLength: 24)
+
+                        VStack(spacing: 16) {
+                            screenCard
+                            options
+                        }
+                        .id(model.question)
+                        .transition(.asymmetric(insertion: .push(from: .trailing), removal: .push(from: .trailing)))
+
+                        feedback
+                            .frame(minHeight: 96, alignment: .top)
+                            .padding(.top, 22)
+
+                        Spacer(minLength: 16)
+                    }
                     .padding(.horizontal, 20)
-
-                modePicker
-                    .padding(.horizontal, 20)
-
-                Spacer(minLength: 0)
-
-                VStack(spacing: 18) {
-                    screenCard
-                    options
+                    .padding(.top, 12)
+                    .frame(minHeight: geo.size.height)
                 }
-                .padding(.horizontal, 20)
-                .id(model.question)
-                .transition(.asymmetric(insertion: .push(from: .trailing), removal: .push(from: .trailing)))
-
-                feedback
-                    .frame(minHeight: 96, alignment: .top)
-                    .padding(.horizontal, 20)
-
-                Spacer(minLength: 0)
-
+                .scrollBounceBehavior(.basedOnSize)
+            }
+            .safeAreaInset(edge: .bottom) {
                 nextButton
                     .padding(.horizontal, 20)
+                    .padding(.top, 10)
+                    .padding(.bottom, 12)
+                    .background(Theme.background.opacity(0.95).ignoresSafeArea(edges: .bottom))
             }
-            .padding(.vertical, 12)
         }
         .onAppear { model.refreshDaily() }
         .onChange(of: scenePhase) { _, phase in
@@ -121,6 +134,36 @@ struct QuizView: View {
                 .accessibilityAddTraits(selected ? .isSelected : [])
             }
         }
+    }
+
+    // MARK: Seviye seçimi
+
+    /// Karışık ya da tek seviye (Elementary A2 … Advanced C1). Soru türü seçimiyle birlikte çalışır.
+    private var levelPicker: some View {
+        Menu {
+            Picker("Seviye", selection: Binding(get: { model.level }, set: { model.setLevel($0) })) {
+                ForEach(QuizLevel.allCases) { level in
+                    Text(level.title).tag(level)
+                }
+            }
+        } label: {
+            HStack(spacing: 6) {
+                Image(systemName: "chart.bar.fill").font(.system(size: 11, weight: .bold))
+                Text("Seviye: \(model.level.title)")
+                    .font(.system(size: 13, weight: .bold, design: .rounded))
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.8)
+                Image(systemName: "chevron.up.chevron.down").font(.system(size: 10, weight: .bold))
+            }
+            .foregroundStyle(model.level == .mixed ? Theme.text2 : .white)
+            .frame(maxWidth: .infinity)
+            .padding(.vertical, 9)
+            .background(
+                Capsule().fill(model.level == .mixed ? AnyShapeStyle(Theme.card) : AnyShapeStyle(Theme.hero))
+            )
+            .overlay(Capsule().strokeBorder(model.level == .mixed ? Theme.hairline : Color.clear))
+        }
+        .accessibilityLabel("Seviye: \(model.level.title)")
     }
 
     // MARK: Soru kartı
@@ -247,13 +290,19 @@ struct QuizView: View {
     @ViewBuilder
     private var feedback: some View {
         if model.isAnswered {
-            VStack(spacing: 10) {
+            VStack(spacing: 14) {
                 HStack(spacing: 6) {
                     Image(systemName: model.isCorrect ? "checkmark.circle.fill" : "xmark.circle.fill")
                     Text(model.isCorrect ? "Doğru!" : "Doğrusu: \(model.question.correctAnswer)")
                 }
                 .font(.system(size: 16, weight: .bold, design: .rounded))
                 .foregroundStyle(model.isCorrect ? Theme.mint : Theme.coral)
+
+                // İki şıkkın da anlamı, aynı biçimde alt alta: önce doğru, sonra yanlış şık.
+                VStack(spacing: 6) {
+                    meaningLine(model.current, icon: "checkmark", color: Theme.mint)
+                    meaningLine(model.question.wrongWord, icon: "xmark", color: Theme.coral)
+                }
 
                 if !model.current.example.isEmpty {
                     HStack(alignment: .bottom, spacing: 10) {
@@ -283,6 +332,20 @@ struct QuizView: View {
             }
             .transition(.move(edge: .bottom).combined(with: .opacity))
         }
+    }
+
+    private func meaningLine(_ word: Word, icon: String, color: Color) -> some View {
+        HStack(spacing: 6) {
+            Image(systemName: icon)
+                .font(.system(size: 11, weight: .heavy))
+                .foregroundStyle(color)
+            Text("\(word.english) = \(word.turkish)")
+                .font(.system(size: 14, weight: .semibold, design: .rounded))
+                .foregroundStyle(Theme.text2)
+                .lineLimit(2)
+                .minimumScaleFactor(0.8)
+        }
+        .multilineTextAlignment(.center)
     }
 
     private var nextButton: some View {
