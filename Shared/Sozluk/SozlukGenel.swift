@@ -296,5 +296,5 @@ extension WordList {
     deeply | derinden | I'm deeply sorry. | Çok derinden üzgünüm.
     heavily | yoğun bir şekilde, şiddetle | It's raining heavily. | Şiddetli yağmur yağıyor.
     primary | birincil, ilk / ilkokul | My kids go to primary school. | Çocuklarım ilkokula gidiyor.
-        """
+    """
 }
