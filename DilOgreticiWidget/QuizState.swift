@@ -14,7 +14,7 @@ struct QuizState: Codable, Equatable {
     var answeredCount = 0
     var streak = 0
 
-    static let advanceDelay: TimeInterval = 3
+    static let advanceDelay: TimeInterval = 1.5
     private static let key = "quizWidgetState.v2"
 
     var isAnswered: Bool { chosen != nil }

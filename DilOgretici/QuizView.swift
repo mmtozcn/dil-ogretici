@@ -194,23 +194,12 @@ struct QuizView: View {
                 }
             }
             .frame(width: 32, height: 32)
-            VStack(alignment: .leading, spacing: 3) {
-                Text(text)
-                    .font(.system(size: 19, weight: .semibold, design: .rounded))
-                    .foregroundStyle(state.text)
-                    .minimumScaleFactor(0.7)
-                    .lineLimit(2)
-                // Cevaptan sonra yanlış şıkkın da anlamı: Türkçeyse İngilizcesi, İngilizceyse Türkçesi.
-                if model.isAnswered && index == model.question.wrongOption {
-                    Text("= \(model.question.wrongGloss)")
-                        .font(.system(size: 14, weight: .medium, design: .rounded))
-                        .foregroundStyle(Theme.text2)
-                        .lineLimit(2)
-                        .minimumScaleFactor(0.8)
-                        .transition(.opacity)
-                }
-            }
-            .multilineTextAlignment(.leading)
+            Text(text)
+                .font(.system(size: 19, weight: .semibold, design: .rounded))
+                .foregroundStyle(state.text)
+                .multilineTextAlignment(.leading)
+                .minimumScaleFactor(0.7)
+                .lineLimit(2)
             Spacer(minLength: 0)
         }
         .padding(.horizontal, 16)
@@ -222,7 +211,7 @@ struct QuizView: View {
                 .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).strokeBorder(state.border, lineWidth: 1.5))
                 .shadow(color: state.glow == .clear ? Theme.shadow : state.glow, radius: 14, y: state.glow == .clear ? 4 : 0)
         )
-        .opacity(state.dimmed ? 0.7 : 1)
+        .opacity(state.dimmed ? 0.45 : 1)
     }
 
     private struct OptionLook {
@@ -266,6 +255,12 @@ struct QuizView: View {
                 .font(.system(size: 16, weight: .bold, design: .rounded))
                 .foregroundStyle(model.isCorrect ? Theme.mint : Theme.coral)
 
+                // İki şıkkın da anlamı, aynı biçimde alt alta: önce doğru, sonra yanlış şık.
+                VStack(spacing: 3) {
+                    meaningLine(model.current, icon: "checkmark", color: Theme.mint)
+                    meaningLine(model.question.wrongWord, icon: "xmark", color: Theme.coral)
+                }
+
                 if !model.current.example.isEmpty {
                     HStack(alignment: .bottom, spacing: 10) {
                         VStack(alignment: .leading, spacing: 4) {
@@ -294,6 +289,20 @@ struct QuizView: View {
             }
             .transition(.move(edge: .bottom).combined(with: .opacity))
         }
+    }
+
+    private func meaningLine(_ word: Word, icon: String, color: Color) -> some View {
+        HStack(spacing: 6) {
+            Image(systemName: icon)
+                .font(.system(size: 11, weight: .heavy))
+                .foregroundStyle(color)
+            Text("\(word.english) = \(word.turkish)")
+                .font(.system(size: 14, weight: .semibold, design: .rounded))
+                .foregroundStyle(Theme.text2)
+                .lineLimit(2)
+                .minimumScaleFactor(0.8)
+        }
+        .multilineTextAlignment(.center)
     }
 
     private var nextButton: some View {
