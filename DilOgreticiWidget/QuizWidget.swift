@@ -16,7 +16,7 @@ struct QuizProvider: TimelineProvider {
         completion(context.isPreview ? placeholder(in: context) : QuizEntry(date: Date(), state: QuizState.load()))
     }
 
-    /// Cevaplandıysa iki giriş: cevaplı hâli şimdi, sonraki soru 1,5 sn sonra. Yoksa tek giriş.
+    /// Cevaplandıysa iki giriş: cevaplı hâli şimdi, sonraki soru 3 sn sonra (yanlış şıkkın anlamı da okunsun). Yoksa tek giriş.
     func getTimeline(in context: Context, completion: @escaping (Timeline<QuizEntry>) -> Void) {
         let now = Date()
         let stored = QuizState.load()
@@ -167,12 +167,22 @@ struct QuizWidgetView: View {
                     }
                 }
                 .frame(width: badge, height: badge)
-                Text(text.isEmpty ? "—" : text)
-                    .font(.system(size: fontSize, weight: .semibold, design: .rounded))
-                    .foregroundStyle(look.text)
-                    .multilineTextAlignment(.leading)
-                    .lineLimit(2)
-                    .minimumScaleFactor(0.5)
+                VStack(alignment: .leading, spacing: 1) {
+                    Text(text.isEmpty ? "—" : text)
+                        .font(.system(size: fontSize, weight: .semibold, design: .rounded))
+                        .foregroundStyle(look.text)
+                        .lineLimit(2)
+                        .minimumScaleFactor(0.5)
+                    // Cevaptan sonra yanlış şıkkın anlamı (şık Türkçeyse İngilizcesi, İngilizceyse Türkçesi).
+                    if state.chosen != nil && index == state.question.wrongOption {
+                        Text("= \(state.question.wrongGloss)")
+                            .font(.system(size: fontSize * 0.8, weight: .medium, design: .rounded))
+                            .foregroundStyle(look.text.opacity(0.85))
+                            .lineLimit(1)
+                            .minimumScaleFactor(0.6)
+                    }
+                }
+                .multilineTextAlignment(.leading)
                 Spacer(minLength: 0)
             }
             .padding(.horizontal, 7)
@@ -182,7 +192,7 @@ struct QuizWidgetView: View {
                     .fill(look.fill)
                     .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous).strokeBorder(look.border, lineWidth: 1))
             )
-            .opacity(look.dimmed ? 0.45 : 1)
+            .opacity(look.dimmed ? 0.7 : 1)
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)

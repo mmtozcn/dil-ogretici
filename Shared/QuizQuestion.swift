@@ -42,6 +42,10 @@ struct QuizQuestion: Codable, Equatable, Hashable {
     }
     var correctOption: Int { correctIsFirst ? 0 : 1 }
     var correctAnswer: String { correctText }
+    var wrongOption: Int { correctIsFirst ? 1 : 0 }
+    /// Yanlış şıkkın öbür dildeki karşılığı (şık Türkçeyse İngilizcesi, İngilizceyse Türkçesi).
+    /// Cevaptan sonra gösterilir: yanlış şık da öğrenilsin (ör. "ölüm" ile "ölmek" farkı).
+    var wrongGloss: String { reversed ? wrongWord.turkish : wrongWord.english }
 
     static func make(for word: Word) -> QuizQuestion {
         let reversed = Double.random(in: 0..<1) < reverseChance

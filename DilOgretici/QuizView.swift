@@ -194,12 +194,23 @@ struct QuizView: View {
                 }
             }
             .frame(width: 32, height: 32)
-            Text(text)
-                .font(.system(size: 19, weight: .semibold, design: .rounded))
-                .foregroundStyle(state.text)
-                .multilineTextAlignment(.leading)
-                .minimumScaleFactor(0.7)
-                .lineLimit(2)
+            VStack(alignment: .leading, spacing: 3) {
+                Text(text)
+                    .font(.system(size: 19, weight: .semibold, design: .rounded))
+                    .foregroundStyle(state.text)
+                    .minimumScaleFactor(0.7)
+                    .lineLimit(2)
+                // Cevaptan sonra yanlış şıkkın da anlamı: Türkçeyse İngilizcesi, İngilizceyse Türkçesi.
+                if model.isAnswered && index == model.question.wrongOption {
+                    Text("= \(model.question.wrongGloss)")
+                        .font(.system(size: 14, weight: .medium, design: .rounded))
+                        .foregroundStyle(Theme.text2)
+                        .lineLimit(2)
+                        .minimumScaleFactor(0.8)
+                        .transition(.opacity)
+                }
+            }
+            .multilineTextAlignment(.leading)
             Spacer(minLength: 0)
         }
         .padding(.horizontal, 16)
@@ -211,7 +222,7 @@ struct QuizView: View {
                 .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).strokeBorder(state.border, lineWidth: 1.5))
                 .shadow(color: state.glow == .clear ? Theme.shadow : state.glow, radius: 14, y: state.glow == .clear ? 4 : 0)
         )
-        .opacity(state.dimmed ? 0.45 : 1)
+        .opacity(state.dimmed ? 0.7 : 1)
     }
 
     private struct OptionLook {

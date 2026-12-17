@@ -71,6 +71,11 @@ struct QuizCardView: View {
             Text("\(quiz.word.english) = \(quiz.word.turkish)")
                 .font(.system(size: 11, weight: .semibold))
                 .foregroundStyle(Theme.primary)
+            // Yanlış şıkkın da anlamı, ayrımı görmek için (ör. "ölüm" ile "ölmek").
+            let wrong = quiz.question.wrongWord
+            Text("Öbür şık: \(wrong.english) = \(wrong.turkish)")
+                .font(.system(size: 11, weight: .semibold))
+                .foregroundStyle(Theme.text2)
             HStack(alignment: .firstTextBaseline, spacing: 6) {
                 Text("“\(quiz.word.example)”")
                     .font(.system(size: 11)).italic()
